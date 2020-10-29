@@ -35,30 +35,69 @@
                         </span>
                         <span class="text"><p>Menú</p></span>
                     </span>
-                    <span class="iconCorreo" onclick="activeMenu(1)">
+                    <span class="iconCorreo" onclick="activeMenu(2)">
                         <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
                         <span class="text"><p>Envíanos un <br>Mensajes</p></span>
                     </span>
-                    <span class="iconCell" onclick="activeMenu(2)">
+                    <span class="iconCell" onclick="activeMenu(3)">
                         <img src="{{asset(url('img/general/iconCell.svg'))}}">
                         <span class="text"><p>Llámanos</p></span>
                     </span>
-                    <span class="iconInstagram" onclick="activeMenu(3)">
+                    <span class="iconInstagram" onclick="activeMenu(4)">
                         <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
                         <span class="text"><p>Siguenos en <br> Instagram</p></span>
                     </span>
-                    <span class="iconFacebook" onclick="activeMenu(4)">
+                    <span class="iconFacebook" onclick="activeMenu(5)">
                         <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
                         <span class="text"><p>Siguenos en <br> Facebook</p></span>
                     </span>
-                    <span class="iconWhatsapp" onclick="activeMenu(5)">
+                    <span class="iconWhatsapp" onclick="activeMenu(6)">
                         <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
                         <span class="text"><p>Chatea con <br>un asesor</p></span>
                     </span>
                 </div>
                 <div class="fatherList">
+                    <img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">
                     <div class="content">
-
+                        <ul>
+                            <li class="item"><a href="#">Herramientas Web</a></li>
+                            <li class="item"><a href="#">Desarrollo de Apps</a></li>
+                            <li class="item"><a href="#">Marketing digital</a></li>
+                            <li class="item"><a href="#">Diseño web</a></li>
+                            <li class="item"><a href="#">Motion graphic</a></li>
+                        </ul>
+                    </div>
+                    <div class="contMenuInter">
+                        <div class="contIconMenu">
+                            <span class="iconBurger" onclick="activeMenu(1)">
+                                <span class="icon">
+                                    <span class="element1"></span>
+                                    <span class="element2"></span>
+                                    <span class="element3"></span>
+                                </span>
+                                <span class="text"><p>Menú</p></span>
+                            </span>
+                            <span class="iconCorreo" onclick="activeMenu(2)">
+                                <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
+                                <span class="text"><p>Envíanos un <br>Mensajes</p></span>
+                            </span>
+                            <span class="iconCell" onclick="activeMenu(3)">
+                                <img src="{{asset(url('img/general/iconCell.svg'))}}">
+                                <span class="text"><p>Llámanos</p></span>
+                            </span>
+                            <span class="iconInstagram" onclick="activeMenu(4)">
+                                <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
+                                <span class="text"><p>Siguenos en <br> Instagram</p></span>
+                            </span>
+                            <span class="iconFacebook" onclick="activeMenu(5)">
+                                <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
+                                <span class="text"><p>Siguenos en <br> Facebook</p></span>
+                            </span>
+                            <span class="iconWhatsapp" onclick="activeMenu(6)">
+                                <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
+                                <span class="text"><p>Chatea con <br>un asesor</p></span>
+                            </span>
+                        </div>
                     </div>
                 </div>
             </nav>
@@ -75,18 +114,21 @@
 </body>
 <script src="{{ asset('js/app.js') }}"></script>
 <script>
-    var contIconMenu = $('.contIconMenu > span')
+    var contIconMenu = $('.contIconMenu > span');
+    var contMenuInter = $('.contMenuInter .contIconMenu > span');
     function activeMenu(t) {
         if ($('.iconBurger').hasClass('cerrarMenu')){
             $('.iconBurger').removeClass('cerrarMenu');
             $('#nav').removeClass('active');
             $(contIconMenu).each(function(i) {
                 $('#nav').removeClass('item'+ (i+1));
-            })
+            });
+            $(contMenuInter).removeClass('active');
         } else {
             $('.iconBurger').addClass('cerrarMenu');
             $('#nav').addClass('active');
             $('#nav').addClass('item'+ t);
+            $(contMenuInter[t-1]).addClass('active');
         }
     }
 </script>

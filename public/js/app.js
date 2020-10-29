@@ -43189,9 +43189,7 @@ function bannerAnimate1() {
     animateCapa5.onfinish = function () {
       animateCapa5Paso3();
     };
-  }
-
-  function animateCapa5Paso3() {} //Paso5
+  } //Paso5
 
 
   var animateCapa4 = capa4.animate([{

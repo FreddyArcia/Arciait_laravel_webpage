@@ -243,9 +243,7 @@ function bannerAnimate1() {
             animateCapa5Paso3()
         };
     }
-    function animateCapa5Paso3() {
 
-    }
 
 
     //Paso5

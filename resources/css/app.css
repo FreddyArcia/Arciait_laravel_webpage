@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap&subset=latin-ext');
 *{box-sizing: border-box;list-style: none;font-style: unset;outline-style: none;font-family: Poppins, sans-serif;text-decoration: none;margin:0;padding: 0;border-width: 0;line-height: 1.1;font-size: 100%;font: inherit;vertical-align: baseline;}
-body{width: 100%;display: block;position: relative;font-family:Poppins, sans-serif;overflow-x: hidden;}
+body{width: 100%;display: block;position: relative;font-family:Poppins, sans-serif;overflow-x: hidden;transition: background-color .5s ease;}
 section{background: transparent;}
 html {-webkit-text-size-adjust: 100%;}
 div{position: relative; z-index: 1;}
@@ -60,7 +60,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
 .W85{width: calc(85% - 3px);}
 .W90{width: calc(90% - 3px);}
 .W95{width: calc(95% - 3px);}
-.W100{width: calc(100% - 0px);}
+.W100{width: calc(100%);}
 .contCampo.W33 {width: calc(33.333% - 3px);}
 .contCampo.W25 {width: calc(25% - 4px);}
 .contCampo.W50 {width: calc(50% - 3px);}
@@ -70,7 +70,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
 .sectionBoxed{
     display: block;
     position: relative;
-    width: calc(100% - 0px);
+    width: calc(100% - 60px);
     max-width: 1200px;
     margin: 100px auto 100px;
     height: auto;
@@ -129,14 +129,14 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     font-size: 0;
     display: block;
     padding: 0 0 25px 45px;
-    width: calc(100% - 0px);
+    width: calc(100%);
     transition: .5s ease;
     font-weight: 200;
 }
 .contentBlock.hoverBox.linck:hover label.text{
     font-size: 22px;
 }
-.contentBlock.hoverBox.linck span.iconoFlecha {
+.contentBlock.hoverBox.linck .iconoFlecha {
     position: absolute;
     left: -77px;
     bottom: 15px;
@@ -231,10 +231,10 @@ li, span, label, p, a {
 .column p:nth-last-child(1){
     margin-bottom: 0;
 }
-p.dark , h1.dark , h2.dark , h3.dark  {
+.dark p, .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6, .dark a, .dark b, .dark em, .dark small, .dark span{
     color: #ffffff;
 }
-p.light , h1.light , h2.light , h3.light  {
+.light p, .light h1, .light h2, .light h3, .light h4, .light h5, .light h6, .light a, .light label {
     color: #323232;
 }
 p.p1 span, p.p1 a {
@@ -253,9 +253,9 @@ p.p1 span, p.p1 a {
     border-radius: 100px;
     z-index: 9;
 }
-span.mascaraHeader {
+.mascaraHeader {
     position: fixed;
-    width: calc(100% - 30px);
+    width: calc(100% - 0px);
     height: 50px;
     background: transparent;
     border-bottom: 0 solid transparent;
@@ -263,31 +263,33 @@ span.mascaraHeader {
     border-left: 60px solid #212529;
     border-right: 60px solid #212529;
     top: -30px;
-    left: -30px;
+    left: 0px;
     z-index: 9;
     border-radius: 100px 100px 0 0;
 }
-span.mascaraHeader:after {
+.mascaraHeader:after {
     background: #212529;
     content: '';
     position: fixed;
     left: 0;
     top: 0;
     width: 30px;
-    height: calc(100vh - 0px);
+    height: calc(100vh);
 }
-span.mascaraHeader:before {
+
+.mascaraHeader:before {
     background: #212529;
     content: '';
     position: fixed;
     right: 0;
     top: 0;
     width: 30px;
-    height: calc(100vh - 0px);
+    height: calc(100vh);
 }
-span.mascaraFooter {
+
+.mascaraFooter {
     position: fixed;
-    width: calc(100% - 0px);
+    width: calc(100%);
     height: 50px;
     background: transparent;
     border-top: 0px solid transparent;
@@ -295,11 +297,10 @@ span.mascaraFooter {
     border-left: 60px solid #212529;
     border-right: 60px solid #212529;
     bottom: -30px;
-    left: -30px;
+    left: 0px;
     z-index: 9;
     border-radius: 0 0 100px 100px;
     background: linear-gradient(0deg, #21252944, #21252900);
-    backdrop-filter: blur(0px);
 }
 
 
@@ -353,7 +354,7 @@ span.mascaraFooter {
 }
 
 .animateExample, .animateExampleDos {
-    transform: translate(-100vw, 0px);
+    transform: translate(-100vw, 0);
 }
 
 
@@ -364,7 +365,7 @@ header#header.dark.noTransparent {
 header#header.light.noTransparent    {
     background: #ffffff;
 }
-/*menú*/
+/*menu*/
 .header {
     height: 100px;
     width: calc(100% - 60px);
@@ -444,20 +445,20 @@ nav#nav div.contIconMenu > span {
     cursor: pointer;
     transition: opacity .5s ease;
 }
-nav#nav div.contIconMenu > span.iconBurger > span.icon {
+div.contIconMenu > span.iconBurger span.icon {
     width: 30px;
     height: 4px;
     display: block;
     background: transparent;
 }
-nav#nav div.contIconMenu > span > img {
+div.contIconMenu > span > img {
     display: block;
     height: 100%;
     width: auto;
     filter: brightness(1);
     transition: .5s ease;
 }
-nav#nav div.contIconMenu > span span.element1, nav#nav div.contIconMenu > span span.element2, nav#nav div.contIconMenu > span span.element3 {
+div.contIconMenu span.icon span.element1, div.contIconMenu span.icon span.element2, div.contIconMenu span.icon span.element3 {
     background: #505559;
     width: 30px;
     height: 4px;
@@ -466,14 +467,14 @@ nav#nav div.contIconMenu > span span.element1, nav#nav div.contIconMenu > span s
     transition: .5s ease;
 }
 
-nav#nav div.contIconMenu > span span.element3 {
+div.contIconMenu span.icon span.element3 {
     transform: rotate(0deg) translate(0, -10px);
 }
 #nav.active span.iconBurger span.element3 {
     transform: rotate(45deg) translate(-3px, -7px);
     width: 10px;
 }
-nav#nav div.contIconMenu > span span.element1 {
+div.contIconMenu span.icon span.element1 {
     transform: rotate(0deg) translate(0, 10px);
 }
 #nav.active span.iconBurger span.element1 {
@@ -481,7 +482,7 @@ nav#nav div.contIconMenu > span span.element1 {
     width: 10px;
 }
 
-nav#nav div.contIconMenu > span span.element2::after, nav#nav div.contIconMenu > span span.element2::before  {
+div.contIconMenu span.icon span.element2::after, div.contIconMenu span.icon span.element2::before  {
     content: '';
     background: #571D80;
     position: absolute;
@@ -491,97 +492,28 @@ nav#nav div.contIconMenu > span span.element2::after, nav#nav div.contIconMenu >
     display: inline-block;
     transition: .5s ease;
 }
-nav#nav div.contIconMenu > span span.element2::after {
+div.contIconMenu span.icon span.element2::after {
     right: 0;
     width: calc(40% - 2px);
     background: #DD3416;
 }
-nav#nav.dark div.contIconMenu > span span, nav#nav.dark div.contIconMenu > span span::after, nav#nav.dark div.contIconMenu > span span::before{
+nav#nav.dark div.contIconMenu span.icon span, nav#nav.dark div.contIconMenu span.icon span::after, nav#nav.dark div.contIconMenu span.icon span::before{
     background: #f5f5f5;
 }
-nav#nav.dark div.contIconMenu > span span::after {
+nav#nav.dark div.contIconMenu span.icon span::after {
     opacity: .5;
 }
 nav#nav.dark div.contIconMenu > span > img {
     filter: brightness(3);
 }
-nav#nav div.contIconMenu > span span.element2 {
-    background: transparent;
+div.contIconMenu span.icon span.element2 {
+    background: transparent !important;
     transform: rotate(0deg);
 }
 #nav.active span.iconBurger span.element2 {
     transform: rotate(-45deg);
 }
 
-nav#nav div.contIconMenu span span.text {
-    background: transparent;
-    position: relative;
-    padding: 10px;
-    border-radius: 154px;
-    z-index: -1;
-    line-height: 1;
-    font-size: 0;
-    left: auto;
-    opacity: 1;
-    transform: rotate(-30deg) scale(0);
-    transition: .5s ease;
-    overflow: hidden;
-}
-nav#nav .fatherList {
-    background: #f5f5f5;
-    width: calc(100% + 0px);
-    height: 0;
-    position: relative;
-    top: -25px;
-    z-index: 0;
-    transition: .5s ease;
-    box-shadow: 0 0 30px rgba(0,0,0,.1), -4px 0 10px rgba(0,0,0,.1);
-}
-body#body.dark nav#nav .fatherList {
-    background: #212529;
-}
-nav#nav.active .fatherList {
-    height: calc(100vh - 60px);
-}
-nav#nav div.contIconMenu span span.text p {
-    max-width: 100px;
-    font-size: 1em; margin: 0; line-height: 1.2;
-}
-nav#nav div.contIconMenu > span:hover span.text,
-nav#nav.active div.contIconMenu > span.iconBurger span.text {
-    max-width: 100px;
-    opacity: 1;
-    transform: rotate(0deg) scale(1);
-    font-size: 13px;
-}
-nav#nav.active div.contIconMenu > span.iconBurger span.text p {
-    font-size: 0;
-}
-nav#nav.active div.contIconMenu > span.iconBurger span.text p::after {
-    content: 'Cerrar';
-    display: inline-block;
-    font-size: 13px;
-}
-nav#nav.active div.contIconMenu > span.iconBurger ~ span {
-    overflow: hidden;
-    width: 0;
-    min-width: 0;
-}
-.inter {
-    position: absolute;
-    width: 100%;
-    top: 30%;
-    z-index: 0;
-}
-.inter img {
-    filter: opacity(.6) blur(100px) invert(1);
-    width: 100%;
-}
-.inter.dos img {
-    filter: opacity(.6) blur(100px) invert(0);
-    transform: rotate(180deg);
-    width: 100%;
-}
 .iconBurger:hover + span,
 .iconCorreo:hover + span,
 .iconCell:hover + span,
@@ -607,8 +539,253 @@ nav#nav.active div.contIconMenu > span.iconBurger ~ span {
 .iconBurger:hover + span + span + span + span + span{
     opacity: .04;
 }
+
+nav#nav span.text {
+    background: transparent;
+    position: relative;
+    padding: 10px;
+    border-radius: 154px;
+    z-index: -1;
+    line-height: 1;
+    font-size: 0;
+    left: auto;
+    opacity: 1;
+    transform: rotate(-30deg) scale(0);
+    transition: .5s ease;
+    overflow: hidden;
+}
+nav#nav .fatherList {
+    background: #f5f5f5;
+    width: calc(100%);
+    height: 0;
+    position: relative;
+    top: -25px;
+    z-index: 0;
+    transition: .5s ease;
+    box-shadow: 0 0 30px rgba(0,0,0,.1), -4px 0 10px rgba(0,0,0,.1);
+    overflow: hidden;
+}
+.fatherList .content {
+    padding: 120px 30px 30px;
+    height: calc(100% - 80px);
+}
+body#body.dark nav#nav .fatherList {
+    background: #212529;
+}
+nav#nav.active .fatherList {
+    height: calc(100vh - 60px);
+}
+div.contIconMenu span span.text p {
+    max-width: 100px;
+    font-size: 1em; margin: 0; line-height: 1.2;
+}
+nav#nav div.contIconMenu > span:hover span.text,
+nav#nav.active div.contIconMenu > span.iconBurger span.text {
+    max-width: 100px;
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+    font-size: 13px;
+}
+nav#nav.active div.contIconMenu > span.iconBurger span.text p {
+    font-size: 0;
+}
+nav#nav.active div.contIconMenu > span.iconBurger span.text p::after {
+    content: 'Cerrar';
+    display: inline-block;
+    font-size: 13px;
+}
+nav#nav.active div.contIconMenu > span.iconBurger ~ span {
+    overflow: hidden;
+    width: 0;
+    min-width: 0;
+}
+.fatherList .content ul li {
+    padding: 5px 0;
+}
+.fatherList .content ul li a {
+    padding: 12px 30px;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .5s ease;
+    position: relative;
+    transform: skew(0deg, 0deg);
+}
+.fatherList .content ul li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 2px;
+    transition: transform .5s cubic-bezier(0.75, -0.9, 0.23, 2.1);
+    transform: skew(-6deg, 5deg) translate(0, 0);
+}
+.fatherList .content ul li a::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 4px;
+    width: 100%;
+    height: 0%;
+    opacity: 0;
+    transition: transform .5s cubic-bezier(0.75, -0.9, 0.23, 2.1), opacity .5s ease, height .4s ease;
+    transform: skew(0deg, 5deg);
+    z-index: -1;
+}
+.fatherList .content ul li:nth-child(2n) a::after {
+    transform: skew(0deg, -5deg);
+}
+.fatherList .content ul li:hover a::after {
+    transform: skew(-6deg, -0deg);
+    opacity: 1;
+    height: 100%;
+}
+.fatherList .content ul li:hover:nth-child(2n) a::after {
+    transform: skew(6deg, 0deg);
+}
+.fatherList .content ul li:hover a::before {
+    transform: skew(-6deg, -0deg) translate(-7px, 7px);
+}
+.fatherList .content ul li:hover:nth-child(2n) a::before {
+    transform: skew(6deg, -0deg) translate(-7px, -7px);
+}
+
+.fatherList .content ul li:nth-child(1):hover a {
+    color: #fff;
+}
+.fatherList .content ul li:nth-child(1) a::after,
+.fatherList .content ul li:nth-child(1) a::before {
+    background-color: yellowgreen;
+}
+
+.fatherList .content ul li:nth-child(2):hover a {
+    color: #fff;
+}
+.fatherList .content ul li:nth-child(2) a::after,
+.fatherList .content ul li:nth-child(2) a::before{
+    background-color: darkturquoise;
+}
+
+.fatherList .content ul li:nth-child(3):hover a {
+    color: #fff;
+}
+.fatherList .content ul li:nth-child(3) a::after,
+.fatherList .content ul li:nth-child(3) a::before {
+    background-color: blueviolet;
+}
+
+.fatherList .content ul li:nth-child(4):hover a {
+    color: #fff;
+}
+.fatherList .content ul li:nth-child(4) a::after,
+.fatherList .content ul li:nth-child(4) a::before {
+    background-color: #d50;
+}
+
+.fatherList .content ul li:nth-child(5):hover a {
+    color: #fff;
+}
+.fatherList .content ul li:nth-child(5) a::after,
+.fatherList .content ul li:nth-child(5) a::before {
+    background-color: #d50000;
+}
+.fatherList > .BgMenu {
+    position: absolute;
+    height: 122%;
+    width: 100%;
+    display: flex;
+    -o-object-fit: cover;
+    object-fit: cover;
+    object-position: -70px -60px;
+    mix-blend-mode: color-dodge;
+    opacity: 1;
+    filter: grayscale(1) contrast(2.4) brightness(1.0);
+    z-index: -1;
+}
+.fatherList::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(0deg, #21252900, #212529 100%);
+    height: 100%;
+    z-index: 0;
+}
+body.light .fatherList::before {
+    background: linear-gradient(0deg, #f5f5f500, #f5f5f5 100%);
+}
+
+
+nav#nav .contMenuInter .contIconMenu {
+    transform: translate(0px, 0px);
+    height: auto;
+    font-size: 0;
+}
+nav#nav .contMenuInter div.contIconMenu span span.text,
+nav#nav .contMenuInter div.contIconMenu span.iconBurger span.text,
+nav#nav.active .contMenuInter div.contIconMenu span.iconBurger span.text {
+    max-width: 100px;
+    position: absolute;
+    bottom: 100%;
+    width: 100%;
+    text-align: center;
+    transform: rotate(-30deg) scale(0);
+}
+nav#nav .contMenuInter div.contIconMenu span:hover span.text,
+nav#nav.active .contMenuInter div.contIconMenu span.iconBurger:hover span.text {
+    max-width: 100px;
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+    font-size: 13px;
+}
+nav#nav.active .contMenuInter div.contIconMenu > span,
+nav#nav.active .contMenuInter div.contIconMenu > span.iconBurger ~ span {
+    flex-direction: column;
+    height: 70px;
+    width: 16.66%;
+    min-width: initial;
+    background: rgba(250,250,250,.8);
+    overflow: inherit;
+}
+.contMenuInter div.contIconMenu > span > img {
+    display: block;
+    height: 25px;
+    width: auto;
+    filter: brightness(1);
+    transition: .5s ease;
+}
+#nav.active .contMenuInter span.iconBurger span.element1 {
+    transform: rotate(0deg) translate(0, 10px);
+    width: 30px;
+}
+#nav.active .contMenuInter span.iconBurger span.element2 {
+    transform: rotate(0deg);
+}
+#nav.active .contMenuInter span.iconBurger span.element3 {
+    transform: rotate(0deg) translate(0, -10px);
+    width: 30px;
+}
+nav#nav.active .contMenuInter div.contIconMenu > span.iconBurger span.text p {
+    font-size: 0;
+    transition: .5s ease;
+}
+nav#nav.active .contMenuInter div.contIconMenu > span.iconBurger span.text p::after {
+    display: none;
+}
+nav#nav.active .contMenuInter div.contIconMenu > span:hover span.text p {
+    font-size: 12px;
+}
+body.dark nav#nav.active .contMenuInter div.contIconMenu > span {
+    background: rgba(10,15,20,.7);
+}
+body.dark nav#nav.active .contMenuInter div.contIconMenu > span.active, body.dark nav#nav.active .contMenuInter div.contIconMenu > span:hover {
+    background: rgba(10,15,20,1);
+}
+
 @media only screen and (max-width: 900px) {
-    .W50 {width: calc(100% - 0px);}
+    .W50 {width: calc(100%);}
     nav#nav div.contIconMenu > span.iconCorreo, nav#nav div.contIconMenu > span.iconCell, nav#nav div.contIconMenu > span.iconWhatsapp, nav#nav div.contIconMenu > span.iconInstagram, nav#nav div.contIconMenu > span.iconFacebook {
         display: none;
     }
@@ -628,18 +805,7 @@ nav#nav.active div.contIconMenu > span.iconBurger ~ span {
     .column.W50[style="position: sticky;top: 20vh;"] {
         position: relative !important;
         top: 0 !important;
-        padding-bottom: 0px;
-    }
-    .inter {
-        position: absolute;
-        width: 100%;
-        top: 50%;
-        z-index: 0;
-    }
-    .inter.dos img {
-        filter: opacity(1) blur(50px) invert(0);
-        transform: rotate(180deg);
-        width: 100%;
+        padding-bottom: 0;
     }
     nav#nav div.contIconMenu > span.iconBurger {
         position: absolute;
@@ -647,12 +813,12 @@ nav#nav.active div.contIconMenu > span.iconBurger ~ span {
     }
     nav#nav {
         position: absolute;
-        width: calc(100% + 0px);
+        width: calc(100%);
         max-width: 900px;
         height: auto;
         top: -20px;
         left: -30px;
-        min-height: calc(100% + 0px);
+        min-height: calc(100%);
         transition: .5s ease;
     }
 }
