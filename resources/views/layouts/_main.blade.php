@@ -16,19 +16,79 @@
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
 @yield('headers')
 </head>
-<body class="body">
-<header class="header">
-    <div class="contHeader">
+<body class="body" id="body">
+    <span class="mascaraBody"></span>
+    <span class="mascaraHeader"></span>
+    <header id="header" class="header">
+        <div class="contMenu">
+            <div id="contLogo" class="contLogo">
+                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
+                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
+            </div>
+            <nav id="nav" class="menu1 responsive1">
+                <div class="contIconMenu">
+                    <span class="iconBurger" onclick="activeMenu(1)">
+                        <span class="icon">
+                            <span class="element1"></span>
+                            <span class="element2"></span>
+                            <span class="element3"></span>
+                        </span>
+                        <span class="text"><p>Menú</p></span>
+                    </span>
+                    <span class="iconCorreo" onclick="activeMenu(1)">
+                        <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
+                        <span class="text"><p>Envíanos un <br>Mensajes</p></span>
+                    </span>
+                    <span class="iconCell" onclick="activeMenu(2)">
+                        <img src="{{asset(url('img/general/iconCell.svg'))}}">
+                        <span class="text"><p>Llámanos</p></span>
+                    </span>
+                    <span class="iconInstagram" onclick="activeMenu(3)">
+                        <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
+                        <span class="text"><p>Siguenos en <br> Instagram</p></span>
+                    </span>
+                    <span class="iconFacebook" onclick="activeMenu(4)">
+                        <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
+                        <span class="text"><p>Siguenos en <br> Facebook</p></span>
+                    </span>
+                    <span class="iconWhatsapp" onclick="activeMenu(5)">
+                        <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
+                        <span class="text"><p>Chatea con <br>un asesor</p></span>
+                    </span>
+                </div>
+                <div class="fatherList">
+                    <div class="content">
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <span id="fondoHeader"></span>
+    </header>
+    <div class="contGeneral" id="contGeneral">
+        @yield('content')
     </div>
-</header>
-<div id="contGeneral" class="contGeneral">
-    @yield('content')
-</div>
-<footer class="footer">
-    <div class="contFooter">
-    </div>
-</footer>
+    <footer class="footer" id="footer">
+        <p class="copiry">Grupo Arcia S.A.S ©</p>
+    </footer>
+<span class="mascaraFooter"></span>
 </body>
 <script src="{{ asset('js/app.js') }}"></script>
+<script>
+    var contIconMenu = $('.contIconMenu > span')
+    function activeMenu(t) {
+        if ($('.iconBurger').hasClass('cerrarMenu')){
+            $('.iconBurger').removeClass('cerrarMenu');
+            $('#nav').removeClass('active');
+            $(contIconMenu).each(function(i) {
+                $('#nav').removeClass('item'+ (i+1));
+            })
+        } else {
+            $('.iconBurger').addClass('cerrarMenu');
+            $('#nav').addClass('active');
+            $('#nav').addClass('item'+ t);
+        }
+    }
+</script>
 @yield('scripts')
 </html>

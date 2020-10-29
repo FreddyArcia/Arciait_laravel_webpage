@@ -1,4 +1,5 @@
 require('./bootstrap');
+require('./util');
 require('jquery-validation');
 require('jquery-confirm');
 window.baseUrl = document.getElementsByTagName('base')[0].href;
