@@ -84,12 +84,17 @@ mousePadService.forEach((item, index) => {
 //action click service
 
 const itemService = document.querySelectorAll('.contServices > .item');
+const controllerServiceItem = document.querySelectorAll('.controllerService > .item');
+const controllerService = document.querySelector('.controllerService');
 
 itemService.forEach((item, index) => {
     item.addEventListener('click', (e) => {
         itemService.forEach((item, index) => {
             item.classList.remove('active');
         })
+        controllerServiceItem[index].classList.add('active');
+        controllerService.style.transform = 'translateX(0vw)';
+        bypassLighting(index);
         item.classList.add('active');
         $('html,body').animate({
             scrollTop: ($("#section1").offset().top) - 0
@@ -99,14 +104,14 @@ itemService.forEach((item, index) => {
 
 //action click service inter
 
-const controllerService = document.querySelectorAll('.controllerService > .item');
-
-controllerService.forEach((item, index) => {
+controllerServiceItem.forEach((item, index) => {
     item.addEventListener('click', (e) => {
         itemService.forEach((item, index) => {
             itemService[index].classList.remove('active');
+            controllerServiceItem[index].classList.remove('active');
             item.classList.remove('active');
         })
+        bypassLighting(index);
         itemService[index].classList.add('active');
         item.classList.add('active');
         $('html,body').animate({
@@ -115,8 +120,40 @@ controllerService.forEach((item, index) => {
     })
 })
 
+//action click close service inter
+const closeService = document.querySelector('.closeService');
+
+closeService.addEventListener('click', (e) =>{
+    itemService.forEach((item, index) => {
+        itemService[index].classList.remove('active');
+        controllerServiceItem[index].classList.remove('active');
+        item.classList.remove('active');
+    })
+        sectionItems[1].classList.remove('light');
+        sectionItems[1].classList.add('dark');
+        body.classList.remove('light');
+        body.classList.add('dark');
+    controllerService.style.transform = 'translateX(60vw)';
+})
 
 
+//bypass Lighting
+function bypassLighting(index) {
+    if( index === 2) {
+        body.classList.remove('dark');
+        body.classList.add('light');
+        sectionItems[1].classList.remove('dark');
+        sectionItems[1].classList.add('light');
+        $(sectionItems[1]).attr('rel', '#f5f5f5');
+    } else {
+        sectionItems[1].classList.remove('light');
+        sectionItems[1].classList.add('dark');
+        body.classList.remove('light');
+        body.classList.add('dark');
+        body.classList.add('dark');
+        $(sectionItems[1]).attr('rel', '#26303b');
+    }
+}
 
 
 
@@ -131,6 +168,8 @@ controllerService.forEach((item, index) => {
 let baseUrl = document.getElementsByTagName('base')[0].href;
 let content = $('#contGeneral');
 let secciones = content.children();
+const sectionItems = document.querySelectorAll('#contGeneral > section');
+const body = document.querySelector('body');
 let contSections = $('.contSections');
 let nav = $('nav#nav').offset();
 let navTop = nav.top;
@@ -209,6 +248,7 @@ function stikyHeader() {
 //Animaciones
 
 
+/*
 
 function elementAnimate() {
     let stopId;
@@ -226,6 +266,7 @@ function elementAnimate() {
     }
     window.requestAnimationFrame(step);
 }
+*/
 
 
 
@@ -302,6 +343,7 @@ window.addEventListener("scroll", function(){
     let st = window.pageYOffset || document.documentElement.scrollTop;
     if (st > lastScrollTop){
         $('#header').addClass('hidden');
+        $('#nav').removeClass('active')
     } else {
         $('#header').removeClass('hidden');
     }

@@ -13,13 +13,13 @@
 @endsection
 <div class="intro" style="z-index: 999999">
     <div class="intro-text">
-        <h1 class="hide">
+        <h1 class="hide big">
             <span class="text" style="opacity: 0">Imaginamos</span>
         </h1>
-        <h1 class="hide">
+        <h1 class="hide big">
             <span class="text" style="opacity: 0">Diseñamos</span>
         </h1>
-        <h1 class="hide">
+        <h1 class="hide big">
             <span class="text" style="opacity: 0">Creamos</span>
         </h1>
     </div>
@@ -62,13 +62,35 @@
                     <div class="contRight">
                         <div class="textBox">
                             <p>
-                                Realizar el más ambicioso proyecto en las tecnologías de alto desempeño es realidad con
+                                Realizar el <b>más ambicioso proyecto</b> en las tecnologías de alto desempeño es realidad con
                                 nuestro equipo, gracias a nuestra experiencia trabajando en proyectos en distintas lenguas
                                 y países cómo Estados unidos, Nepal, Alemania, Palestina, Colombia, enter otros.  Esto nos
                                 da la experiencia y el conocimiento en tecnologías de vanguardia para asesorarte en cual
                                 de ellas se adapta mejor a tu proyecto, garantizando llegar a un objetivo evolutivo a
                                 precios inigualables.
                             </p>
+                        </div>
+                        <div class="contTextForBock">
+                            <span>Javascript</span>
+                            <span>PHP</span>
+                            <span>.NET</span>
+                            <span>LARAVEL</span>
+                            <span>REACT</span>
+                            <span>WordPress</span>
+                            <span>Xamarine</span>
+                            <span>Magento</span>
+                            <span>SASS</span>
+                            <span>HTML5</span>
+                            <span>PrestaShop</span>
+                            <span>jQuery</span>
+                            <span>CSS3</span>
+                            <span>C#</span>
+                            <span>Woocommerce</span>
+                            <span>MySQL</span>
+                            <span>María DB</span>
+                            <span>REACT Native</span>
+                            <span>Craft CMS</span>
+                            <span>C++</span>
                         </div>
                     </div>
                 </div>
@@ -87,10 +109,9 @@
                                 te asegure crecimiento.
                             </p>
                             <h2 class="written">
-                                !!No es la herramienta,
-                                es la estrategia!!
+                                ¡No es la herramienta,
+                                es la estrategia!
                             </h2>
-                            <p>y nosotros somo tu estrategia para creser.</p>
                         </div>
                     </div>
                 </div>
@@ -99,29 +120,88 @@
                         <span class="partnerElement mousePadService01">html5 - JS - 2d - 3d - redes</span>
                         <h1 class="titleService"><span class="mousePadService02">Animación</span> <br><span class="mousePadService03">Web</span><br></h1>
                     </div>
-                    <div class="contRight"></div>
+                    <div class="contRight">
+                        <div class="textBox">
+                            <p>
+                                El tiempo no se detiene y el futuro no perdona, el mundo de las animaciones se hace
+                                presente con aires de quedarse un buen rato, así que,
+
+                            </p>
+                            <h2 class="written">
+                                ¡No te quedes atrás!
+                            </h2>
+                            <p>Crea interaciones de movimientos que aporten contenido y te mantengan a la vanguardia.</p>
+                        </div>
+                    </div>
                 </div>
                 <div class="column W50 item DG mousePadService">
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">UX - UI - Redes - WEB - Apps</span>
                         <h1 class="titleService"><span class="mousePadService02">Diseño</span> <br><span class="mousePadService03">Web</span></h1>
                     </div>
-                    <div class="contRight"></div>
+                    <div class="contRight">
+                        <div class="textBox">
+                            <h2 class="written">
+                                ¡La experiencia hace la diferencia!
+                            </h2>
+                            <p>Tus usuario buscan disfrutar de una buena experiencia al entrar y recorrect tu sitio web
+                                o tu app, el diseño debe guiarte por ese experiencia, nosotros ayudaremos a tus clientes
+                                otorgando diseños impactantes y ezperiencias únicas.</p>
+                        </div>
+                    </div>
                 </div>
                 <div class="controllerService">
+                    <div class="contSmallTitle">
+                        <p><small>Otros Servicios</small></p>
+                    </div>
                     <div class="item DW hoverDesign">
-                        <h3 class="titleService">Desarrollo de
+                        <h3 class="titleService">Desarrollo de <br>
                             Software</h3>
                     </div>
                     <div class="item MD hoverDesign">
-                        <h3 class="titleService">Marketing Digital</h3>
+                        <h3 class="titleService">Marketing <br>Digital</h3>
                     </div>
                     <div class="item AW hoverDesign">
-                        <h3 class="titleService">Animación Web</h3>
+                        <h3 class="titleService">Animación <br>Web</h3>
                     </div>
                     <div class="item DG hoverDesign">
-                        <h3 class="titleService">Diseño Web</h3>
+                        <h3 class="titleService">Diseño <br>Web</h3>
                     </div>
+                    <div class="closeService hoverDesign"><span></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="sectionFullWidth flexBoxCenterCenter noTransparent process light" rel="#f5f5f5" style="min-height: 100vh">
+        <div class="row sectionBoxed W100">
+            <div class="column W40" style="vertical-align: middle;">
+                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">Ágil scrum</span></h2>
+                <p>
+                    Gracias a esta metodología te permite tener mayor control de tu proyecto, podras contra con esntegables
+                    parciales e interactuar con el equipo paso a paso del proyecto, garantizando que el producto final es exactamente lo que esperabas y más.
+                </p>
+            </div>
+            <div class="column W60" style="vertical-align: middle;">
+                <div class="graphicMS">
+                    <div class="pointOut">
+                        <span class="desplegar written"><h3>Despliegue</h3></span>
+                        <span class="pruebas written"><h3>Pruebas</h3></span>
+                        <span class="desarollo written"><h3>Desarollo</h3></span>
+                        <span class="productivo written"><h3>Producción</h3></span>
+                        <span class="evaluacion written"><h3>Evaluación</h3></span>
+                        <span class="planeacion written"><h3>Planeación</h3></span>
+                        <span class="diseno written"><h3>Diseño</h3></span>
+                    </div>
+                    <div class="contMask">
+                        <img src="{{asset('img/home/iconMS-01.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-02.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-03.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-04.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-05.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-06.png')}}" alt="">
+                        <img src="{{asset('img/home/iconMS-07.png')}}" alt="">
+                    </div>
+                    <img src="{{asset('img/home/iconMS.png')}}" alt="">
                 </div>
             </div>
         </div>

@@ -15,7 +15,7 @@
     <base href="{!! URL::to('/').'/' !!}"/>
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
 </head>
-@yield('headers')
+{{--@yield('headers')--}}
 
 <body class="body" id="body">
     <span class="mascaraBody"></span>
@@ -61,7 +61,7 @@
                     <img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">
                     <div class="content">
                         <div class="item menu">
-                            <h1>Menú</h1>
+                            <h2 class="small">Menú</h2>
                             <ul class="listaMenu">
                                 <li class="item"><a href="#">Inicio</a></li>
                                 <li class="item"><a href="#">Desarrollo de Software</a></li>
@@ -71,7 +71,7 @@
                             </ul>
                         </div>
                         <form class="item contactForm">
-                            <h1>Envíanos un <br>Mensajes</h1>
+                            <h2 class="small">Envíanos un <br>Mensajes</h2>
                             <p><br>Estamos listo para crear. <br>Contáctanos y empecemos a construir tu idea</p>
                             <div class="contCampo W50">
                                 <input class="campo" type="text" placeholder="">
@@ -120,7 +120,7 @@
                             </div>
                         </form>
                         <div class="item cellphone">
-                            <h1>Llámanos</h1>
+                            <h2 class="small">Llámanos</h2>
                             <p>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</p>
 
                             <label for="">Colombia</label>
@@ -146,13 +146,13 @@
                             </div>
                         </div>
                         <div class="item instagramFeed">
-                            <h1>Siguenos en <br> Instagram</h1>
+                            <h2 class="small">Siguenos en <br> Instagram</h2>
                         </div>
                         <div class="item facebookFeed">
-                            <h1>Siguenos en <br> Facebook</h1>
+                            <h2 class="small">Siguenos en <br> Facebook</h2>
                         </div>
                         <div class="item whatsappFeed">
-                            <h1>Chatear</h1>
+                            <h2 class="small">Chatear</h2>
                         </div>
                     </div>
                     <div class="contMenuInter">
