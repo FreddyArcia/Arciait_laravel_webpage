@@ -1,9 +1,9 @@
 function contact_form_submit($obj){
     form = $($obj.form);
     objValidator = form.validate();
-   /* if (form.valid()) {
-        $.alert('¡Debes completar correctamente el formulario!');
-    } else {*/
+   if (!form.valid()) {
+        $.errorAlert('¡Debes completar correctamente el formulario!',false);
+    } else {
         $($obj).button('loading');
         var url = baseUrl + 'sendContactForm';
         var data = form.serialize();
@@ -26,5 +26,5 @@ function contact_form_submit($obj){
                 console.log(error.response)
             });
 
-    /*}*/
+    }
 }
