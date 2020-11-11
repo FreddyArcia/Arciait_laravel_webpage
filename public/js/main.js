@@ -85,6 +85,8 @@ const activeMarkDigit = document.querySelector('.activeMarkDigit');
 const activeDisWeb = document.querySelector('.activeDisWeb');
 const activeAnimaWeb = document.querySelector('.activeAnimaWeb');
 const inicioBanner = document.querySelector('.inicioBanner');
+const activeMet = document.querySelector('.activeMet');
+const activeCasosEx = document.querySelector('.activeCasosEx');
 
 activeDesarSodft.addEventListener('click', (e) => {
     serviceMenu(0)
@@ -101,6 +103,16 @@ activeAnimaWeb.addEventListener('click', (e) => {
 inicioBanner.addEventListener('click', (e) => {
     $('html,body').animate({
         scrollTop: ($("#section0").offset().top) - 0
+    });
+})
+activeMet.addEventListener('click', (e) => {
+    $('html,body').animate({
+        scrollTop: ($("#section2").offset().top) - 0
+    });
+})
+activeCasosEx.addEventListener('click', (e) => {
+    $('html,body').animate({
+        scrollTop: ($("#section3").offset().top) - 0
     });
 })
 function serviceMenu(i) {
@@ -161,7 +173,7 @@ closeService.addEventListener('click', (e) =>{
         item.classList.remove('active');
         bypassLighting(index);
     })
-    controllerService.style.transform = 'translateX(60vw)';
+    controllerService.style.transform = 'translateX(120vw)';
 })
 
 //bypass Lighting
@@ -463,6 +475,8 @@ itemMenuInt.forEach((item, index) => {
 });
 function generalActionsMenu(a, z) {
     a.addEventListener('click', (e) => {
+
+        $('#header').removeClass('hidden');
         if (fatherMenu.classList.contains('active')){
             fatherMenu.classList.remove('active');
             contMenuItem.forEach((item, index) => {
@@ -474,7 +488,6 @@ function generalActionsMenu(a, z) {
             animeItemMenu.forEach((x, i) => {
                 x.style.animation = '';
             })
-
         } else {
             fatherMenu.classList.add('active');
             contMenuItem[z].classList.add('active');
@@ -484,4 +497,6 @@ function generalActionsMenu(a, z) {
             });
         }
     })
+
+
 }

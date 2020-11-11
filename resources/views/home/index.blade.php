@@ -36,7 +36,7 @@
                     <h1 class="small"><span class="interElement1Z3">realidades.</span></h1>
                     <p class="interElement1Z2">Creemos en las ideas de nuestros clientes, les damos formas y trabajando siempre con
                         herramientas con altos estándares de tecnología, las llevamos a la realidad en el menor tiempo posible.</p>
-                    <a class="btnGeneral interElement1Z4 activeContactForm">Conoce más</a>
+                    <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                 </div>
                 <div class="column W50" style="position: sticky;top: 20vh;z-index: 0;">
                     <div class="contBanner" id="animateExampleDos">
@@ -58,6 +58,7 @@
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">Web - App</span>
                         <h1 class="titleService"><span class="mousePadService02">Desarrollo de</span><br> <span class="mousePadService03">Software</span></h1>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -99,7 +100,7 @@
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">Google - facebook - twitter - linkedin</span>
                         <h1 class="titleService"><span class="mousePadService02">Marketing</span><br><span class="mousePadService03">Digital</span></h1>
-                        <img src="{{asset(url('img/home/manchaGris.png'))}}" class="mancha" alt="">
+                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -120,6 +121,7 @@
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">html5 - JS - 2d - 3d - redes</span>
                         <h1 class="titleService"><span class="mousePadService02">Animación</span> <br><span class="mousePadService03">Web</span><br></h1>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -139,6 +141,7 @@
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">UX - UI - Redes - WEB - Apps</span>
                         <h1 class="titleService"><span class="mousePadService02">Diseño</span> <br><span class="mousePadService03">Web</span></h1>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">

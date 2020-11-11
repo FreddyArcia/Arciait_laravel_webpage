@@ -65,10 +65,12 @@
                         <h2 class="small">Menú</h2>
                         <ul class="listaMenu">
                             <li class="item inicioBanner"><a href="#section0">Inicio</a></li>
-                            <li class="item activeDesarSodft"><a href="#section1">Desarrollo de Software</a></li>
+                            <li class="item activeDesarSodft"><a href="#section1">Desarrollo de software</a></li>
                             <li class="item activeMarkDigit"><a href="#section1">Marketing digital</a></li>
                             <li class="item activeDisWeb"><a href="#section1">Diseño web</a></li>
-                            <li class="item activeAnimaWeb"><a href="#section1">Animación Web</a></li>
+                            <li class="item activeAnimaWeb"><a href="#section1">Animación web</a></li>
+                            <li class="item activeMet"><a href="#section2">Nuestra metodoligía</a></li>
+                            <li class="item activeCasosEx"><a href="#section3">Casos de éxito</a></li>
                         </ul>
                     </div>
                     <form id="form-contact" class="item contactForm" novalidate>
@@ -142,7 +144,7 @@
                     </form>
                     <div class="item cellphone">
                         <h2 class="small">Llámanos</h2>
-                        <p>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</p>
+                        <p><span>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</span></p>
 
                         <label for="">Colombia</label>
                         <div>
@@ -171,12 +173,12 @@
                         </div>
                     </div>
                     <div class="item instagramFeed">
-                        <h2 class="small">Siguenos en <br> Instagram</h2>
+                        <h3 class="small">Instagram</h3>
                         <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
 
                     </div>
                     <div class="item facebookFeed">
-                        <h2 class="small">Siguenos en <br> Facebook</h2>
+                        <h3 class="small">Facebook</h3>
                         <div id="curator-feed-facebook-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
                     </div>
                     <div class="item whatsappFeed">

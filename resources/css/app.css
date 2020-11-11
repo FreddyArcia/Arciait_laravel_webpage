@@ -616,8 +616,8 @@ header#header.light.noTransparent    {
 }
 
 .header .contMenu {
-    max-width: 1180px;
-    width: calc(100% - 0px);
+    max-width: 80vw;
+    width: calc(100% - 60px);
     position: absolute;
     top: 0;
     left: 0;
@@ -857,7 +857,7 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
 }
 .fatherList .content ul li a {
     padding: 12px 30px;
-    font-size: 23px;
+    font-size: 1.2vw;
     font-weight: 700;
     letter-spacing: 1px;
     transition: .4s ease;
@@ -907,28 +907,49 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
 .fatherList .content ul li:hover:nth-child(2n) a::before {
     transform: skew(6deg, -0deg) translate(-7px, -7px);
 }
-.fatherList .content ul li:nth-child(1) a::after,
-.fatherList .content ul li:nth-child(1) a::before {
-    background-color: yellowgreen;
+.fatherList .content ul li a::after,
+.fatherList .content ul li a::before {
+    background-color: #26303b;
+    opacity: .6;
+}
+.dark .fatherList .content ul li a::after,
+.dark .fatherList .content ul li a::before {
+    background-color: #ffffff;
+    opacity: .6;
 }
 .fatherList .content ul li:nth-child(2) a::after,
 .fatherList .content ul li:nth-child(2) a::before{
-    background-color: darkturquoise;
+    background-color: #dd3416;opacity: 1;
 }
 .fatherList .content ul li:nth-child(3) a::after,
 .fatherList .content ul li:nth-child(3) a::before {
-    background-color: blueviolet;
+    background-color: #212529;opacity: 1;
 }
 .fatherList .content ul li:nth-child(4) a::after,
 .fatherList .content ul li:nth-child(4) a::before {
-    background-color: #d50;
+    background-color: #571d80;opacity: 1;
 }
 .fatherList .content ul li:nth-child(5) a::after,
 .fatherList .content ul li:nth-child(5) a::before {
-    background-color: #d50000;
+    background-color: #dddddd;opacity: 1;
+}
+.dark .fatherList .content ul li:hover a {
+    color: #212529;
 }
 .fatherList .content ul li:hover a {
-    color: #fff;
+    color: #ffffff;
+}
+.fatherList .content ul li:nth-child(2):hover a {
+    color: #212529;
+}
+.fatherList .content ul li:nth-child(3):hover a {
+    color: #dd3416;
+}
+.fatherList .content ul li:nth-child(4):hover a {
+    color: #ffffff;
+}
+.fatherList .content ul li:nth-child(5):hover a {
+    color: #571d80;
 }
 .fatherList > .BgMenu {
     position: absolute;
@@ -1066,33 +1087,41 @@ nav#nav.active div.contLogo img.light {
     color: #212529;
 }
 .fatherList .content label {
-    color: #505559;
+    color: #26303b;
 }
 .dark .fatherList .content label {
     color: #f5f5f5;
 }
 .fatherList .content .cellphone p, .fatherList .content .cellphone a {
-    color: #505559;
+    color: #26303b;
     font-size: 14px;
     max-width: 400px;
+}
+.dark .fatherList .content .cellphone p, .fatherList .content .cellphone a {
+    color: #f5f5f5;
 }
 .fatherList .content .cellphone a img {
     display: inline-block;
     vertical-align: middle;
     margin: 5px 11px 5px 0;
 }
-
+form p {
+    padding-left: 15px;
+}
 .fatherList .content .cellphone a p, .fatherList .content .cellphone a span.contentText {
     line-height: 1;
     text-align: right;
     margin: 0;
 }
 .fatherList .content .cellphone  a p span {
-    color: #505559;
+    color: #26303b;
     font-size: .8em;
     line-height: 1;
     display: block;
     margin-bottom: 2px;
+}
+.dark .fatherList .content .cellphone  a p span {
+    color: #f5f5f5;
 }
 .cellphone label.cargo {
     font-size: 12px;
@@ -1295,6 +1324,13 @@ body.light .contBullet .bullet {
 }
 .mousePadService01, .mousePadService02, .mousePadService03 {
     transition: all 0.4s cubic-bezier(0.75, -0.9, 0.23, 2.1);
+}
+.contServices .column.item a.btnGeneral {
+    display: none;
+}
+.contServices .column.item.active a.btnGeneral {
+    display: inline-flex;
+    margin-top: 1vw;
 }
 .contRight {
     position: absolute;
@@ -1627,23 +1663,202 @@ section > div.sectionBoxed {
 }
 
 
+.AW .textBox p, .AW .textBox h2 {
+    color: #212529;
+}
+.AW .contLeft a {
+    color: #ffffff !important;
+}
+.item.cellphone.active {
+    padding-top: 30px;
+}
 
-@media only screen and (max-width: 900px) {
-    /*temporal*/
-    .column.W50.elementBase1 {
-        zoom: .8;
-        width: calc(100% - 38px);
+@media only screen and (max-width: 1440px) {
+    .header .contMenu .contLogo, .header .contMenu {
+        height: 40px;
+    }
+    .header {
+        height: 60px;
+    }
+    nav#nav .contIconMenu {
+        transform: translate(186px, 27px);
+    }
+    nav#nav {
+        max-width: 500px;
+    }
+    .fatherList .content {
+        padding: 80px 20px 20px;
+    }
+    .content > .item {
+        top: 90px;
+        width: calc(100% - 40px);
+    }
+    .fatherList {
+        top: -15px;
+    }
+    li, span, label, p, a {
+        font-size: 16px;
+    }
+}
+@media only screen and (max-width: 110vh) {
+    .sectionBoxed, .header .contMenu {
+        max-width: 90vw;
+    }
+    .banner .column.W50 {
+        width: 100%;
+    }
+    .banner .column.W50 {
+        width: 100%;
+        max-width: 460px;
+        display: block;
+        margin: AUTO;
+    }
+    .banner .row {
+        display: block;
+    }
+    .header .contMenu {
+        max-width: 450px;
+    }
+    span.fondo01 {
+        height: 130vh;
+        background-size: cover !important;
+    }
+    .contServices > .item {
+        overflow: hidden;
+        flex-direction: column;
+        width: 100%;
+        height: 25%;
+        justify-content: center;
+    }
+    .contServices > .MD {
+        background: #212529;
+        position: absolute;
+        top: 25%;
+        right: 0;
+    }
+    .contServices > .AW {
+        background: #f5f5f5;
+        position: absolute;
+        bottom: 25%;
+        left: 0;
+    }
+    .contServices .item .contLeft {
+        padding: 6% 4.5vw;
+        cursor: pointer;
+        text-align: center;
+    }
+    .contServices .MD.active {
+        top: 0;
+    }
+    .contServices .AW.active {
+        bottom: 0;
+    }
+    .contRight {
+        position: absolute;
+        right: 0;
+        width: calc(100% - 30px);
+        max-width: 640px;
+        transform: translateX(100vw);
+        transition: all .4s ease;
+    }
+    .contServices .active .contRight {
+        position: relative;
+    }
+    .contServices .item.active .partnerElement {
+        transform: translate(0vw, 1vw) rotate(0deg) !important;
+    }
+    .contServices .column.item.active a.btnGeneral {
+        display: inline-flex;
+        margin-top: 5vw;
+    }
+    .controllerService {
+        right: 9vw;
+        bottom: 5vw;
+        transform: translateX(170vw);
+    }
+    .controllerService .item h3 {
+        font-size: 1.7vw;
+        margin: auto;
+    }
+    .controllerService .item {
+        min-width: 15vw;
+        min-height: 4.7vw;
+    }
+    .closeService {
+        padding: 1.5vw 1vw;
+        height: 4.9vw;
+    }
+    .process .column.W40, .process .column.W60 {
+        width: 100%;
+        max-width: 467px;
         display: block;
         margin: auto;
     }
+    .contRight .textBox p {
+        width: calc(100% - 0vw);
+        text-align: justify;
+    }
+    .technology h2 {
+        text-align: center;
+    }
+    .contLogoClients span.contLineLogo {
+        text-align: center;
+    }
+    .contLogoClients {
+        transform: translateX(0px);
+    }
+    .contServices .item h1.titleService {
+        font-size: 8vw;
+    }
+    .contServices .item .partnerElement {
+        font-size: 1.2vw;
+    }
+    .contSmallTitle {
+        top: -3vw;
+    }
+    h2 {
+        font-size: 5vw;
+    }
+    h3 {
+        font-size: 4vw;
+        line-height: 1.3;
+        font-weight: 700;
+        margin-bottom: 30px;
+        margin-top: 15px;
+    }
+    .fatherList .content ul li a {
+        font-size: 2.5vw;
+    }
+    .contTextForBock {
+        width: calc(100% - 30px);
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .controllerService .item h3 {
+        font-size: 2.7vw;
+    }
+    h1.small {
+        font-size: 7.4vw;
+    }
+    /*temporal*/
+    .column.W50.elementBase1 {
+        zoom: 1;
+        width: calc(100% - 30px);
+        display: block;
+        margin: auto;
+    }
+    .banner .column.W50 {
+        max-width: 500px;
+    }
+
     h1[style="margin: 14vh 0 0;"] {
         margin: 60px auto 0 !important;
     }
     .contBanner {
-        top: -10px;
-        left: -15px;
-        width: calc(100% + 50px);
-        height: 348px;
+        width: calc(100% + 120px);
+        left: -60px;
+        height: 60vw;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -1652,31 +1867,36 @@ section > div.sectionBoxed {
         width: 100%;
         height: auto;
     }
+    h2 {
+        font-size: 6.3vw;
+    }
+    .contServices .item h1.titleService {
+        font-size: 9.6vw;
+    }
 
-
+    .contServices .item .partnerElement {
+        font-size: 2vw;
+    }
+    .contSmallTitle {
+         top: -4vw;
+    }
 
 
     .contBullet {
         right: 11px;
     }
     .W50 {width: calc(100%);}
-    nav#nav .contIconMenu > span.iconCorreo, nav#nav .contIconMenu > span.iconCell, nav#nav .contIconMenu > span.iconWhatsapp, nav#nav .contIconMenu > span.iconInstagram, nav#nav .contIconMenu > span.iconFacebook {
-        display: none;
-    }
+
     h1 {
         font-size: 2.2em;
     }
     li, span, label, p, a {
-        font-size: 15px;
+        font-size: 17px;
     }
     .column.W50[style="position: sticky;top: 20vh;"] {
         position: relative !important;
         top: 0 !important;
         padding-bottom: 0;
-    }
-    nav#nav .contIconMenu > span.iconBurger {
-        position: absolute;
-        right: 0;
     }
     nav#nav {
         position: absolute;
@@ -1688,12 +1908,164 @@ section > div.sectionBoxed {
         min-height: calc(100%);
         transition: .4s ease;
     }
+    .controllerService .item {
+        min-width: 21vw;
+        min-height: 9vw;
+    }
+    .closeService {
+        min-width: 9vw;
+        min-height: 9vw;
+    }
+    .graphicMS {
+        padding-left: 0;
+    }
+    .process .column.W60 {
+        max-width: 100%;
+    }
+    .graphicMS .pointOut {
+        height: 70vw;
+    }
+    .graphicMS .pointOut span h3 {
+        font-size: 2.3vw;
+    }
+    .graphicMS span.desplegar {
+        transform: translate(-15vw, -25vw);
+    }
+    .graphicMS span.pruebas {
+        transform: translate(-10vw, 10vw);
+    }
+    .graphicMS span.desarollo {
+        transform: translate(14vw, 24vw);
+    }
+    .graphicMS span.productivo {
+        transform: translate(-26vw, 6vw);
+    }
+    .graphicMS span.evaluacion {
+        transform: translate(-40.5vw, -10vw);
+    }
+    .graphicMS span.planeacion {
+        transform: translate(14vw, -7vw);
+    }
+    .graphicMS span.diseno {
+        transform: translate(40vw, 7vw);
+    }
 }
 
 
+@media only screen and (max-width: 600px) {
+    .contBanner {
+        height: 410px;
+    }
+    .graphicMS {
+        width: calc(100% - 30px);
+        margin: auto;
+        display: flex;
+    }
+    .process .column.W40, .process .column.W60 {
+        width: 100%;
+        max-width: 400px;
+        display: block;
+        margin: auto;
+    }
+    li, span, label, p, a {
+        font-size: 14px;
+    }
+    .graphicMS .pointOut span h3 {
+        font-size: 2.3vw;
+        margin: 0;
+    }
+    .graphicMS span.diseno {
+        transform: translate(33vw, 7vw);
+    }
+    .graphicMS span.evaluacion {
+        transform: translate(-35.5vw, -10vw);
+    }
+    .graphicMS span.planeacion {
+        transform: translate(14vw, -8vw);
+    }
+    .graphicMS span.productivo {
+        transform: translate(-23vw, 4vw);
+    }
+    .contLogoClients span.contLineLogo a img {
+        width: 15vw;
+        min-width: 130px;
+        max-width: 250px;
+        max-height: 17vh;
+        -o-object-fit: contain;
+        object-fit: contain;
+        padding: 30px 15px;
+    }
+    nav#nav .contIconMenu > span {
+        height: 18px;
+        min-width: 30px;
+    }
+    nav#nav .contMenuInter .contIconMenu > span > img {
+        height: 18px;
+    }
+    .contServices .active .contRight, .contServices .active .contLeft {
+        top: -5vh;
+    }
+    .controllerService {
+        right: 7vw;
+        bottom: 5vh;
+    }
+}
 
-
-
+@media only screen and (max-width: 500px) {
+    nav#nav {
+        position: absolute;
+        width: calc(100% + 60px);
+        max-width: 1020px;
+        height: auto;
+        top: -20px;
+        left: -30px;
+        min-height: calc(100%);
+        transition: .4s ease;
+    }
+    .fatherList .content ul li a {
+        font-size: 4.5vw;
+    }
+    span.text {
+        display: none;
+    }
+    .contIconMenu span.iconFacebook.itemMenu,
+    .contIconMenu span.iconInstagram.itemMenu{
+        display: none !important;
+    }
+    nav#nav .contIconMenu {
+        transform: translate(0px, 27px);
+        flex-direction: row-reverse;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 0 20px;
+    }
+    nav#nav .contIconMenu > span {
+        height: 18px;
+        min-width: 40px;
+    }
+    .contIconMenu > span.iconBurger span.icon {
+        width: 18px;
+        height: 4px;
+    }
+    .contIconMenu span.icon span.element1, .contIconMenu span.icon span.element2, .contIconMenu span.icon span.element3 {
+        width: 26px;
+        height: 3px;
+    }
+    nav#nav  .contMenuInter .contIconMenu {
+        padding: 0;
+    }
+    .item.cellphone.active {
+        padding-top: 0;
+    }
+    .item.cellphone.active > p{
+        display: none;
+    }
+    .closeService span {
+        height: 3px;
+        width: 5vw;
+    }
+}
 
 footer#footer {
     background: #323232;
