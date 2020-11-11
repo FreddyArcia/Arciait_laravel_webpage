@@ -220,8 +220,6 @@
 <div class="slider"></div>
 
 @section('scripts')
-<script>
-
-</script>
+<script src="{{asset('js/views/home/home.js')}}" type="text/javascript"></script>
 @endsection
 

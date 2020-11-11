@@ -3,12 +3,51 @@
 namespace App\Http\Controllers\Home;
 
 use App\Http\Controllers\Controller;
+use App\Models\ClientContactFormSubmit;
 use Illuminate\Http\Request;
+use App\Mail\ContacFrom;
+use Illuminate\Support\Facades\Mail;
 
 class HomeController extends Controller
 {
-    public function index(){
-        $title='Inicio';
+    public function index()
+    {
+        $title = 'Inicio';
         return view('home.index', compact('title'));
+    }
+
+    public function send_contact_form(Request $request)
+    {
+        $error = false;
+        $msg = '';
+        $redirect = '';
+        $contac_form = new ClientContactFormSubmit();
+        try {
+            $contac_form->fill($request->all());
+            $contac_form->save();
+            $objMail = new \stdClass();
+            $objMail->sender_name = $contac_form->name;
+            $objMail->sender_company = $contac_form->company;
+            $objMail->sender_mail = $contac_form->email;
+            $objMail->sender_phone = $contac_form->phone;
+            $objMail->sender_mensaje = $contac_form->message;
+            $objMail->sender_subject = $contac_form->contact_form_submit_subject->subject;
+            $objMail->subject = 'Contacto desde pagina web';
+            Mail::to('lromero@arciait.com')->bcc('galvarez@arciait.com')->send(new ContacFrom($objMail));
+
+        } catch (\PDOException $e) {
+            return response()->json([
+                'msg' => 'Error: ' . $e->getMessage(),
+                'error' => true
+            ]);
+        } catch (\Exception $ex) {
+            $msg = $ex->getMessage();
+            $error = true;
+        }
+        return response()->json([
+            'msg' => $msg,
+            'error' => $error,
+            'redirect' => $redirect
+        ]);
     }
 }

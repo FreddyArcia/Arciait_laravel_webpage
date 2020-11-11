@@ -1,5 +1,7 @@
-require('./bootstrap');
-require('./util');
+window.$ = window.jQuery = require('jquery');
+window._ = require('lodash');
+window.axios = require('axios');
+window.axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 require('jquery-validation');
 require('jquery-confirm');
 window.baseUrl = document.getElementsByTagName('base')[0].href;
@@ -43,6 +45,25 @@ window.objValidator = undefined;
             options = {
                 close: function () {
 
+                }
+            };
+
+        $.confirm({
+            title: title,
+            content: msg,
+            boxWidth: '20%',
+            useBootstrap: bootstrap,
+            type: state === 'ok' ? 'green' : state === 'alert' ? 'orange' : 'red',
+            buttons: options
+        });
+    }
+    $.customConfirmNoCancel = function (title, msg, _callback, btnOK, state, bootstrap, _cancelCallBack = undefined) {
+        var options = {};
+        if (btnOK)
+            options = {
+                Ok: function () {
+                    if (_callback)
+                        _callback();
                 }
             };
 

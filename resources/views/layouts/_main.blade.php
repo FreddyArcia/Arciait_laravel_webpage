@@ -3,9 +3,10 @@
 <head>
     <title>{!! $title !!} | Grupo Arcia</title>
     <meta charset="utf-8">
-    <link  rel="icon"  href="" type="image/jpeg" />
+    <link rel="icon" href="" type="image/jpeg"/>
     <meta http-equiv=”Content-Type” content=”text/html; charset=ISO-8859-1″/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <meta name="og:title" property="og:title" content="">
     <meta name="og:image" property="og:image" content=""/>
     <link href="" rel="canonical">
@@ -18,16 +19,16 @@
 {{--@yield('headers')--}}
 
 <body class="body" id="body">
-    <span class="mascaraBody"></span>
-    <span class="mascaraHeader"></span>
-    <header id="header" class="header">
-        <div class="contMenu">
-            <div id="contLogo" class="contLogo">
-                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
-                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
-            </div>
-            <nav id="nav" class="menu1 responsive1">
-                <div class="contIconMenu">
+<span class="mascaraBody"></span>
+<span class="mascaraHeader"></span>
+<header id="header" class="header">
+    <div class="contMenu">
+        <div id="contLogo" class="contLogo">
+            <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
+            <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
+        </div>
+        <nav id="nav" class="menu1 responsive1">
+            <div class="contIconMenu">
                     <span class="iconBurger itemMenu">
                         <span class="icon">
                             <span class="element1"></span>
@@ -36,127 +37,151 @@
                         </span>
                         <span class="text"><p>Menú</p></span>
                     </span>
-                    <span class="iconCorreo itemMenu">
+                <span class="iconCorreo itemMenu">
                         <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
                         <span class="text"><p>Envíanos un <br>Mensajes</p></span>
                     </span>
-                    <span class="iconCell itemMenu">
+                <span class="iconCell itemMenu">
                         <img src="{{asset(url('img/general/iconCell.svg'))}}">
                         <span class="text"><p>Llámanos</p></span>
                     </span>
-                    <span class="iconInstagram itemMenu">
+                <span class="iconInstagram itemMenu">
                         <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
                         <span class="text"><p>Siguenos en <br> Instagram</p></span>
                     </span>
-                    <span class="iconFacebook itemMenu">
+                <span class="iconFacebook itemMenu">
                         <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
                         <span class="text"><p>Siguenos en <br> Facebook</p></span>
                     </span>
-                    <span class="iconWhatsapp itemMenu">
+                <span class="iconWhatsapp itemMenu">
                         <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
                         <span class="text"><p>Chatear</p></span>
                     </span>
-                </div>
-                <div class="fatherList">
-                    <img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">
-                    <div class="content">
-                        <div class="item menu">
-                            <h2 class="small">Menú</h2>
-                            <ul class="listaMenu">
-                                <li class="item"><a href="#">Inicio</a></li>
-                                <li class="item"><a href="#">Desarrollo de Software</a></li>
-                                <li class="item"><a href="#">Marketing digital</a></li>
-                                <li class="item"><a href="#">Diseño web</a></li>
-                                <li class="item"><a href="#">Motion graphic</a></li>
-                            </ul>
+            </div>
+            <div class="fatherList">
+                <img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">
+                <div class="content">
+                    <div class="item menu">
+                        <h2 class="small">Menú</h2>
+                        <ul class="listaMenu">
+                            <li class="item"><a href="#">Inicio</a></li>
+                            <li class="item"><a href="#">Desarrollo de Software</a></li>
+                            <li class="item"><a href="#">Marketing digital</a></li>
+                            <li class="item"><a href="#">Diseño web</a></li>
+                            <li class="item"><a href="#">Motion graphic</a></li>
+                        </ul>
+                    </div>
+                    <form id="form-contact" class="item contactForm" novalidate>
+                        <h2 class="small">Envíanos un <br>Mensajes</h2>
+                        <p><br>Estamos listo para crear. <br>Contáctanos y empecemos a construir tu idea</p>
+                        <div class="contCampo W50">
+                            <input id="name" name="name" class="campo" type="text" placeholder=""
+                                   data-rule-required="true" data-msg-required="Este campo es requerido">
+                            <label class="titleCampo" for="name">Nombre y Apellido</label>
                         </div>
-                        <form class="item contactForm">
-                            <h2 class="small">Envíanos un <br>Mensajes</h2>
-                            <p><br>Estamos listo para crear. <br>Contáctanos y empecemos a construir tu idea</p>
-                            <div class="contCampo W50">
-                                <input class="campo" type="text" placeholder="">
-                                <label class="titleCampo" for="">Nombre y Apellido</label>
-                            </div>
-                            <div class="contCampo W50">
-                                <input class="campo" type="text" placeholder="">
-                                <label class="titleCampo" for="">Compañía</label>
-                            </div>
-                            <div class="contCampo W50">
-                                <input class="campo" type="text" placeholder="">
-                                <label class="titleCampo" for="">Teléfono</label>
-                            </div>
-                            <div class="contCampo W50">
-                                <input class="campo" type="text" placeholder="">
-                                <label class="titleCampo" for="">Correo</label>
-                            </div>
-                            <div class="contCampo W100">
-                                <select class="campo" name="" id="">
-                                    <option value="" selected></option>
-                                    <option value="">1</option>
-                                    <option value="">1</option>
-                                </select>
-                                <label class="titleCampo" for="">Asunto</label>
-                            </div>
-                            <div class="contCampo W100">
-                                <textarea class="campo" name="" id="" cols="30" rows="10"></textarea>
-                                <label class="titleCampo" for="">Mensaje</label>
-                            </div>
-                            <div class="contCampo W50">
-                                <input class="campo" type="checkbox" id="AceptoT&C" checked>
-                                <label class="titleCampo" for="AceptoT&C"><span class="checkbox"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01" data-name="check 01"><g id="check-01" data-name="Capa 1"><path d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
-                                    <span class="contentText">Acepto los <a class="link">términos y condiciones.</a></span>
-                                </label>
-                            </div>
-                            <div class="contCampo W50">
-                                <input class="campo" type="checkbox" id="DescuentosYpromos">
-                                <label class="titleCampo" for="DescuentosYpromos"><span class="checkbox"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01" data-name="check 01"><g id="check-01" data-name="Capa 1"><path d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
-                                    <span class="contentText">Quiero resivir descuentos y promociones.</span>
-                                </label>
-                            </div>
-                            <div class="contCampo W100">
-{{--                                <button class="btnGeneral"></button>--}}
-                                <a class="btnGeneral">Enviar mensaje</a>
+                        <div class="contCampo W50">
+                            <input id="company" name="company" class="campo" type="text" placeholder=""
+                                   data-rule-required="true" data-msg-required="Este campo es requerido">
+                            <label class="titleCampo" for="company">Compañía</label>
+                        </div>
+                        <div class="contCampo W50">
+                            <input id="phone" name="phone" class="campo" type="text" placeholder=""
+                                   data-rule-required="true" data-msg-required="Este campo es requerido"
+                                   data-rule-numbers="true" data-msg-numbers="ingrese solo digitos">
+                            <label class="titleCampo" for="phone">Teléfono</label>
+                        </div>
+                        <div class="contCampo W50">
+                            <input id="email" name="email" class="campo" type="text" placeholder=""
+                                   data-rule-required="true" data-msg-required="Este campo es requerido"
+                                   data-rule-email="true" data-msg-email="ingrese un email valido">
+                            <label class="titleCampo" for="email">Correo</label>
+                        </div>
+                        <div class="contCampo W100">
+                            <select class="campo" name="contact_form_subject_id" id="contact_form_subject_id"
+                                    data-rule-required="true" data-msg-required="Este campo es requerido">
+                                <option value=""></option>
+                                @foreach($subjects as $subject)
+                                    <option value="{{$subject->id}}">{{$subject->subject}}</option>
+                                @endforeach
+                            </select>
+                            <label class="titleCampo" for="contact_form_subject_id">Asunto</label>
+                        </div>
+                        <div class="contCampo W100">
+                            <textarea class="campo" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
+                            <label class="titleCampo" for="message">Mensaje</label>
+                        </div>
+                        <div class="contCampo W50">
+                            <input class="campo" type="checkbox" id="terms_and_conditions" name="terms_and_conditions" checked data-rule-required="true" data-msg-required="Este campo es requerido"
+                                   data-rule-numbers="true" data-msg-numbers="ingrese solo digitos" value="1">
+                            <label class="titleCampo" for="terms_and_conditions"><span class="checkbox"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01"
+                                                                                                          data-name="check 01"><g
+                                                id="check-01" data-name="Capa 1"><path
+                                                    d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
+                                <span class="contentText">Acepto los <a class="link">términos y condiciones.</a></span>
+                            </label>
+                        </div>
+                        <div class="contCampo W50">
+                            <input id="news_letter" name="news_letter" value="1" class="campo" type="checkbox" >
+                            <label class="titleCampo" for="news_letter"><span class="checkbox"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01"
+                                                                                                          data-name="check 01"><g
+                                                id="check-01" data-name="Capa 1"><path
+                                                    d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
+                                <span class="contentText">Quiero resivir descuentos y promociones.</span>
+                            </label>
+                        </div>
+                        <div class="contCampo W100">
+                            <button type="button"
+                                    class="btnGeneral"
+                                    onclick="contact_form_submit(this);"
+                                    data-loading-text="<span class='spinner-grow spinner-grow-sm'
+                                    role='status' aria-hidden='true'></span> Creando...">Enviar Mensaje
+                            </button>
+                        </div>
+                    </form>
+                    <div class="item cellphone">
+                        <h2 class="small">Llámanos</h2>
+                        <p>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</p>
 
-                            </div>
-                        </form>
-                        <div class="item cellphone">
-                            <h2 class="small">Llámanos</h2>
-                            <p>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</p>
-
-                            <label for="">Colombia</label>
-                            <div>
-                                <label class="cargo">Comercial</label>
-                                <a class="hoverDesign" href="tel:+573188401450"><img src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 318 840 1450</p></span></a>
-                            </div>
-                            <div>
-                                <label class="cargo">Product Owner</label>
-                                <a class="hoverDesign" href="tel:+573004016445"><img src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Freddy Guerrero</span>+57 300 401 6445</p></span></a>
-                            </div>
-                            <br>
-                            <span class="linea"></span>
-                            <div>
-                                <label for="">Chile</label>
-                                <label class="cargo">Comercial</label>
-                                <a class="hoverDesign" href="tel:+573188401450"><img src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Joel Álvarez</span>+57 318 840 1450</p></span></a>
-                            </div>
-                            <div>
-                                <label for="">Panamá</label>
-                                <label class="cargo">Comercial</label>
-                                <a class="hoverDesign" href="tel:+573188401450"><img src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Jonathan Guzmán</span>+57 318 840 1450</p></span></a>
-                            </div>
+                        <label for="">Colombia</label>
+                        <div>
+                            <label class="cargo">Comercial</label>
+                            <a class="hoverDesign" href="tel:+573188401450"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 318 840 1450</p></span></a>
                         </div>
-                        <div class="item instagramFeed">
-                            <h2 class="small">Siguenos en <br> Instagram</h2>
+                        <div>
+                            <label class="cargo">Product Owner</label>
+                            <a class="hoverDesign" href="tel:+573004016445"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Freddy Guerrero</span>+57 300 401 6445</p></span></a>
                         </div>
-                        <div class="item facebookFeed">
-                            <h2 class="small">Siguenos en <br> Facebook</h2>
+                        <br>
+                        <span class="linea"></span>
+                        <div>
+                            <label for="">Chile</label>
+                            <label class="cargo">Comercial</label>
+                            <a class="hoverDesign" href="tel:+573188401450"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Joel Álvarez</span>+57 318 840 1450</p></span></a>
                         </div>
-                        <div class="item whatsappFeed">
-                            <h2 class="small">Chatear</h2>
+                        <div>
+                            <label for="">Panamá</label>
+                            <label class="cargo">Comercial</label>
+                            <a class="hoverDesign" href="tel:+573188401450"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Jonathan Guzmán</span>+57 318 840 1450</p></span></a>
                         </div>
                     </div>
-                    <div class="contMenuInter">
-                        <div class="contIconMenu">
+                    <div class="item instagramFeed">
+                        <h2 class="small">Siguenos en <br> Instagram</h2>
+                    </div>
+                    <div class="item facebookFeed">
+                        <h2 class="small">Siguenos en <br> Facebook</h2>
+                    </div>
+                    <div class="item whatsappFeed">
+                        <h2 class="small">Chatear</h2>
+                    </div>
+                </div>
+                <div class="contMenuInter">
+                    <div class="contIconMenu">
                             <span class="iconBurger itemMenuInt">
                                 <span class="icon">
                                     <span class="element1"></span>
@@ -165,42 +190,42 @@
                                 </span>
                                 <span class="text"><p>Menú</p></span>
                             </span>
-                            <span class="iconCorreo itemMenuInt">
+                        <span class="iconCorreo itemMenuInt">
                                 <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
                                 <span class="text"><p>Envíanos un <br>Mensajes</p></span>
                             </span>
-                            <span class="iconCell itemMenuInt">
+                        <span class="iconCell itemMenuInt">
                                 <img src="{{asset(url('img/general/iconCell.svg'))}}">
                                 <span class="text"><p>Llámanos</p></span>
                             </span>
-                            <span class="iconInstagram itemMenuInt">
+                        <span class="iconInstagram itemMenuInt">
                                 <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
                                 <span class="text"><p>Siguenos en <br> Instagram</p></span>
                             </span>
-                            <span class="iconFacebook itemMenuInt">
+                        <span class="iconFacebook itemMenuInt">
                                 <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
                                 <span class="text"><p>Siguenos en <br> Facebook</p></span>
                             </span>
-                            <span class="iconWhatsapp itemMenuInt">
+                        <span class="iconWhatsapp itemMenuInt">
                                 <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
                                 <span class="text"><p>Chatea con <br>un asesor</p></span>
                             </span>
-                        </div>
                     </div>
                 </div>
-            </nav>
-        </div>
-        <span id="fondoHeader"></span>
-    </header>
-    <div class="contGeneral" id="contGeneral">
-        @yield('content')
+            </div>
+        </nav>
     </div>
-    <div class="contBullet">
+    <span id="fondoHeader"></span>
+</header>
+<div class="contGeneral" id="contGeneral">
+    @yield('content')
+</div>
+<div class="contBullet">
 
-    </div>
-    <footer class="footer" id="footer">
-        <p class="copiry">Grupo Arcia S.A.S ©</p>
-    </footer>
+</div>
+<footer class="footer" id="footer">
+    <p class="copiry">Grupo Arcia S.A.S ©</p>
+</footer>
 <span class="mascaraFooter"></span>
 </body>
 <script
