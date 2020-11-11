@@ -93,10 +93,10 @@ activeMarkDigit.addEventListener('click', (e) => {
     serviceMenu(1)
 })
 activeDisWeb.addEventListener('click', (e) => {
-    serviceMenu(2)
+    serviceMenu(3)
 })
 activeAnimaWeb.addEventListener('click', (e) => {
-    serviceMenu(3)
+    serviceMenu(2)
 })
 inicioBanner.addEventListener('click', (e) => {
     $('html,body').animate({
