@@ -77,7 +77,7 @@
                             <span>LARAVEL</span>
                             <span>REACT</span>
                             <span>WordPress</span>
-                            <span>Xamarine</span>
+                            <span>Xamarin</span>
                             <span>Magento</span>
                             <span>SASS</span>
                             <span>HTML5</span>
@@ -87,10 +87,11 @@
                             <span>C#</span>
                             <span>Woocommerce</span>
                             <span>MySQL</span>
+                            <span>SQL</span>
                             <span>María DB</span>
                             <span>REACT Native</span>
                             <span>Craft CMS</span>
-                            <span>C++</span>
+                            <span>swift</span>
                         </div>
                     </div>
                 </div>
