@@ -2029,7 +2029,8 @@ section > div.sectionBoxed {
         display: none;
     }
     .contIconMenu span.iconFacebook.itemMenu,
-    .contIconMenu span.iconInstagram.itemMenu{
+    .contIconMenu span.iconInstagram.itemMenu,
+    .contIconMenu span.iconCell.itemMenu{
         display: none !important;
     }
     nav#nav .contIconMenu {
