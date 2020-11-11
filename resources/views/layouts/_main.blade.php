@@ -64,11 +64,11 @@
                     <div class="item menu">
                         <h2 class="small">Menú</h2>
                         <ul class="listaMenu">
-                            <li class="item"><a href="#">Inicio</a></li>
-                            <li class="item"><a href="#">Desarrollo de Software</a></li>
-                            <li class="item"><a href="#">Marketing digital</a></li>
-                            <li class="item"><a href="#">Diseño web</a></li>
-                            <li class="item"><a href="#">Motion graphic</a></li>
+                            <li class="item inicioBanner"><a href="#section0">Inicio</a></li>
+                            <li class="item activeDesarSodft"><a href="#section1">Desarrollo de Software</a></li>
+                            <li class="item activeMarkDigit"><a href="#section1">Marketing digital</a></li>
+                            <li class="item activeDisWeb"><a href="#section1">Diseño web</a></li>
+                            <li class="item activeAnimaWeb"><a href="#section1">Animación Web</a></li>
                         </ul>
                     </div>
                     <form id="form-contact" class="item contactForm" novalidate>

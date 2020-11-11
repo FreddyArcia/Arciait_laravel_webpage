@@ -35,14 +35,12 @@ introPage.add(intro())
     .add(middle())
     .add(conclusión())
 
-
 //macro
 const mousePad1 = document.querySelector('.mousePad1');
 const elementBase1 = document.querySelector('.elementBase1');
 
 //element by element
 const collectionItem1 = document.querySelector('.contBanner img');
-
 mousePad1.addEventListener('mousemove', (e) => {
     let xAxis = (window.innerWidth / 3 - e.pageX) / 30;
     let yAxis = (window.innerHeight / 3 - e.pageY) / 30;
@@ -54,6 +52,7 @@ mousePad1.addEventListener("mouseenter", (e) => {
     elementBase1.style.transition = "all 0.1s ease";
     //items inter
 });
+
 //Animate Out
 mousePad1.addEventListener("mouseleave", (e) => {
     elementBase1.style.transition = "all 0.4s ease";
@@ -61,7 +60,6 @@ mousePad1.addEventListener("mouseleave", (e) => {
 });
 
 //Service
-
 //DS
 const mousePadService = document.querySelectorAll('.mousePadService');
 const mousePadService01 = document.querySelectorAll('.mousePadService01');
@@ -81,11 +79,44 @@ mousePadService.forEach((item, index) => {
     });
 })
 
-//action click service
+//Active menu services
+const activeDesarSodft = document.querySelector('.activeDesarSodft');
+const activeMarkDigit = document.querySelector('.activeMarkDigit');
+const activeDisWeb = document.querySelector('.activeDisWeb');
+const activeAnimaWeb = document.querySelector('.activeAnimaWeb');
+const inicioBanner = document.querySelector('.inicioBanner');
 
+activeDesarSodft.addEventListener('click', (e) => {
+    serviceMenu(0)
+})
+activeMarkDigit.addEventListener('click', (e) => {
+    serviceMenu(1)
+})
+activeDisWeb.addEventListener('click', (e) => {
+    serviceMenu(2)
+})
+activeAnimaWeb.addEventListener('click', (e) => {
+    serviceMenu(3)
+})
+inicioBanner.addEventListener('click', (e) => {
+    $('html,body').animate({
+        scrollTop: ($("#section0").offset().top) - 0
+    });
+})
+function serviceMenu(i) {
+    itemService.forEach((item, index) => {
+        item.classList.remove('active');
+    })
+    controllerServiceItem[i].classList.add('active');
+    controllerService.style.transform = 'translateX(0vw)';
+    bypassLighting(i);
+    itemService[i].classList.add('active');
+    $('html,body').animate({
+        scrollTop: ($("#section1").offset().top) - 0
+    });
+}
+//action click service
 const itemService = document.querySelectorAll('.contServices > .item');
-const controllerServiceItem = document.querySelectorAll('.controllerService > .item');
-const controllerService = document.querySelector('.controllerService');
 
 itemService.forEach((item, index) => {
     item.addEventListener('click', (e) => {
@@ -103,7 +134,8 @@ itemService.forEach((item, index) => {
 })
 
 //action click service inter
-
+const controllerService = document.querySelector('.controllerService');
+const controllerServiceItem = document.querySelectorAll('.controllerService > .item');
 controllerServiceItem.forEach((item, index) => {
     item.addEventListener('click', (e) => {
         itemService.forEach((item, index) => {
@@ -122,7 +154,6 @@ controllerServiceItem.forEach((item, index) => {
 
 //action click close service inter
 const closeService = document.querySelector('.closeService');
-
 closeService.addEventListener('click', (e) =>{
     itemService.forEach((item, index) => {
         itemService[index].classList.remove('active');
@@ -132,7 +163,6 @@ closeService.addEventListener('click', (e) =>{
     })
     controllerService.style.transform = 'translateX(60vw)';
 })
-
 
 //bypass Lighting
 function bypassLighting(index) {
@@ -151,15 +181,6 @@ function bypassLighting(index) {
         $(sectionItems[1]).attr('rel', '#26303b');
     }
 }
-
-
-
-
-
-
-
-
-
 
 // variables
 let baseUrl = document.getElementsByTagName('base')[0].href;
@@ -210,6 +231,7 @@ function agregaid() {
         }
     });
 }
+
 function activeSection(i) {
     $(secciones).removeClass('active');
     $(secciones[i]).addClass('active');
@@ -222,14 +244,12 @@ function actionBullet(i){
         goToSection(x);
         $('#header').addClass('hidden');
 };
+
 function goToSection(id) {
     $('html,body').animate({
         scrollTop: ($("#section" + id).offset().top) - 0
     });
 }
-
-
-
 
 function stikyHeader() {
     if ($('#header').height() > 100) {
@@ -238,9 +258,6 @@ function stikyHeader() {
         $('#header').removeClass('transparent');
     }
 }
-
-
-
 
 //Animaciones
 
@@ -340,7 +357,8 @@ window.addEventListener("scroll", function(){
     let st = window.pageYOffset || document.documentElement.scrollTop;
     if (st > lastScrollTop){
         $('#header').addClass('hidden');
-        $('#nav').removeClass('active')
+        $('#nav').removeClass('active');
+        $('#nav .item').removeClass('active');
     } else {
         $('#header').removeClass('hidden');
     }
@@ -385,7 +403,6 @@ $(window).resize(function () {
         }
     }
 });*/
-
 /*function smoothScroll(id) {
     $('html,body').animate({
         scrollTop: ($("#" + id).offset().top) - 120
@@ -419,7 +436,7 @@ const contactForm = document.querySelectorAll('.activeContactForm');
 
 
 contactForm.forEach((item, index) => {
-    generalActionsMenu(item, index);
+    generalActionsMenu(item, 1);
 })
 itemMenu.forEach((item, index) => {
     generalActionsMenu(item, index);

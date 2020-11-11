@@ -209,7 +209,7 @@
     <section class="sectionFullWidth flexBoxCenterCenter noTransparent technology light" rel="#f0f0f0" style="min-height: 100vh">
         <div class="row sectionBoxed W100">
             <div class="column W100" style="vertical-align: middle;">
-                <h2 style="margin-bottom: 3vw; font-weight: 900;"><small><span style="font-size: 1em">Algunos de</span><span style="font-size: 1em">Nuestros cientes</span></small></h2>
+                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Algunos</span><span style="font-size: 1em">casos de éxito</span></h2>
                 <div class="contLogoClients">
                     <span class="contLineLogo">
                        <a href="https://eventosyferias.lasalle.edu.co/" target="_blank"><img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Univercidad de Lasalle"></a>
@@ -226,7 +226,7 @@
                        <a href="https://distrivelez.com.co/" target="_blank"><img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="DistriVelez"></a>
                        <a href="https://artegelitalia.com.co/" target="_blank"><img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Artegel Italia"></a>
                        <a href="https://blips.com.co/" target="_blank"><img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Blips"></a>
-                       <a href="https://blips.com.co/" target="_blank"><img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips"></a>
+                       <a href="https://bellnut.com/" target="_blank"><img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips"></a>
                     </span>
                 </div>
             </div>
