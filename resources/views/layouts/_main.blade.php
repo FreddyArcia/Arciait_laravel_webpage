@@ -181,6 +181,21 @@
                     </div>
                     <div class="item whatsappFeed">
                         <h2 class="small">Chatear</h2>
+                        <form id="form-contact" class="item contactForm">
+                            <p><br>Estamos listo para crear. <br>Chatea con nosotros y empecemos a construir tu idea</p>
+                            <div class="contCampo W100">
+                                <textarea class="campo doble" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
+                                <label class="titleCampo" for="message">Mensaje</label>
+                            </div>
+                            <div class="contCampo W100">
+                                <button type="button"
+                                        class="btnGeneral"
+                                        onclick="contact_form_submit(this);"
+                                        data-loading-text="<span class='spinner-grow spinner-grow-sm'
+                                    role='status' aria-hidden='true'></span> Creando...">Ir al Whatsapp
+                                </button>
+                            </div>
+                        </form>
                     </div>
                 </div>
                 <div class="contMenuInter">
