@@ -6,8 +6,8 @@ function intro() {
 
 function middle() {
     const tl = gsap.timeline();
-        tl.to(".slider", { y: "-100%", duration: 1, delay: 1, ease: "ease"});
-        tl.to(".intro", { y: "-100%", duration: .4, ease: "ease"}, "-=1");
+        tl.to(".slider", { y: "-100%", duration: .6, delay: 1, ease: "ease"});
+        tl.to(".intro", { y: "-100%", duration: .4, ease: "ease"}, "-=.6");
         tl.fromTo("#header", { opacity: 0 }, { opacity: 1, duration: .6 });
         tl.fromTo(".contBullet", { opacity: 0 }, { opacity: 1, duration: .6 }, "-=.6");
 
@@ -128,11 +128,8 @@ closeService.addEventListener('click', (e) =>{
         itemService[index].classList.remove('active');
         controllerServiceItem[index].classList.remove('active');
         item.classList.remove('active');
+        bypassLighting(index);
     })
-        sectionItems[1].classList.remove('light');
-        sectionItems[1].classList.add('dark');
-        body.classList.remove('light');
-        body.classList.add('dark');
     controllerService.style.transform = 'translateX(60vw)';
 })
 
@@ -441,7 +438,7 @@ itemMenuInt.forEach((item, index) => {
         animeItemMenu.forEach((x, i) => {
             if(x.style.animation){
                 x.style.animation = '';
-            }else {
+            } else {
                 x.style.animation = 'animeItemMenu .4s ease forwards '+(i / 7)+'s';
             }
         });

@@ -172,12 +172,12 @@
             </div>
         </div>
     </section>
-    <section class="sectionFullWidth flexBoxCenterCenter noTransparent process light" rel="#f5f5f5" style="min-height: 100vh">
+    <section class="sectionFullWidth flexBoxCenterCenter noTransparent process light" rel="#f0f0f0" style="min-height: 100vh">
         <div class="row sectionBoxed W100">
             <div class="column W40" style="vertical-align: middle;">
-                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">Ágil scrum</span></h2>
+                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
                 <p>
-                    Gracias a esta metodología te permite tener mayor control de tu proyecto, podras contra con esntegables
+                    Esta metodología te permite tener mayor control de tu proyecto, podras contra con esntegables
                     parciales e interactuar con el equipo paso a paso del proyecto, garantizando que el producto final es exactamente lo que esperabas y más.
                 </p>
             </div>
@@ -203,6 +203,16 @@
                     </div>
                     <img src="{{asset('img/home/iconMS.png')}}" alt="">
                 </div>
+            </div>
+        </div>
+    </section>
+    <section class="sectionFullWidth flexBoxCenterCenter noTransparent technology light" rel="#f0f0f0" style="min-height: 100vh">
+        <div class="row sectionBoxed W100">
+            <div class="column W40" style="vertical-align: middle;">
+                <h2 style="margin-bottom: 3vw; font-weight: 900;"><small><span style="font-size: 1em">Algunos de</span><span style="font-size: 1em">Nuestros cientes</span></small></h2>
+                <p>
+
+                </p>
             </div>
         </div>
     </section>
