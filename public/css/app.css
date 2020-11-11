@@ -224,6 +224,9 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     max-width: 100%;
     min-height: 40px;
 }
+.contCampo .campo.doble {
+    height: 120px;
+}
 .dark .contCampo .campo {
     color: #f5f5f5;
 }
