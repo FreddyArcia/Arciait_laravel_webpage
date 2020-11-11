@@ -172,9 +172,12 @@
                     </div>
                     <div class="item instagramFeed">
                         <h2 class="small">Siguenos en <br> Instagram</h2>
+                        <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
+
                     </div>
                     <div class="item facebookFeed">
                         <h2 class="small">Siguenos en <br> Facebook</h2>
+                        <div id="curator-feed-facebook-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
                     </div>
                     <div class="item whatsappFeed">
                         <h2 class="small">Chatear</h2>
@@ -235,9 +238,19 @@
 ></script>
 <script src="{{ asset('js/app.js') }}"></script>
 <script src="{{ asset('js/main.js') }}"></script>
-<script>
-
-
+<script type="text/javascript">
+    /* curator-feed-default-feed-layout */
+    (function(){
+        var i, e, d = document, s = "script";i = d.createElement("script");i.async = 1;
+        i.src = "https://cdn.curator.io/published/0a0afd19-1696-451c-a466-35a6c4584aa8.js";
+        e = d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
+    })();
+    /* curator-feed-facebook-layout */
+    (function(){
+        var i, e, d = document, s = "script";i = d.createElement("script");i.async = 1;
+        i.src = "https://cdn.curator.io/published/9a2fb2d3-254a-48f1-b59b-f24b8e21f13d.js";
+        e = d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
+    })();
 </script>
 @yield('scripts')
 </html>
