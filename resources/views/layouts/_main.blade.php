@@ -190,9 +190,9 @@
                             <div class="contCampo W100">
                                 <button type="button"
                                         class="btnGeneral"
-                                        onclick="contact_form_submit(this);"
+                                        onclick="whatsAppContactForm(this);"
                                         data-loading-text="<span class='spinner-grow spinner-grow-sm'
-                                    role='status' aria-hidden='true'></span> Creando...">Ir al Whatsapp
+                                    role='status' aria-hidden='true'></span> Enviando...">Ir al Whatsapp
                                 </button>
                             </div>
                         </form>
