@@ -455,7 +455,7 @@ p {
 .column p:nth-last-child(1){
     margin-bottom: 0;
 }
-body.dark p, body.darkh1, body.dark h2, body.dark h3, body.dark h4, body.dark h5, body.dark h6, body.dark a, body.dark b, body.dark em, body.dark small, body.dark span{
+body.dark p, body.dark h1, body.dark h2, body.dark h3, body.dark h4, body.dark h5, body.dark h6, body.dark a, body.dark b, body.dark em, body.dark small, body.dark span{
     color: #ffffff;
 }
 body.light p, body.light h1, body.light h2, body.light h3, body.light h4, body.light h5, body.light h6, body.light a, body.light label {
@@ -1303,12 +1303,11 @@ body.light .contBullet .bullet {
     justify-content: center;
     align-items: center;
     padding: 0 .5vw;
-    color: #212520;
+    color: #212520 !important;
     font-size: 1vw;
     vertical-align: middle;
     font-weight: 800;
     line-height: 1;
-
 }
 .contTextForBock span:nth-child(1n) {
     font-size: 1.5vw;
@@ -1461,7 +1460,28 @@ section > div.sectionBoxed {
 
 
 
-
+.contLogoClients {
+    display: inline-block;
+    width: auto;
+    transform: translateX(-20px);
+}
+.contLogoClients span.contLineLogo {
+    width: auto;
+    display: inline-block;
+}
+.contLogoClients span.contLineLogo a {
+    width: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+.contLogoClients span.contLineLogo a img {
+    width: 15vw;
+    min-width: 180px;
+    max-width: 250px;
+    max-height: 20vh;
+    object-fit: contain;
+    padding: 30px 30px;
+}
 
 .graphicMS {
     display: inline-flex;
@@ -1682,6 +1702,7 @@ footer#footer .copiry {
     text-align: center;
     transform: rotate(-90deg);
     background: transparent;
+    color: #ffffff;
 }
 
 

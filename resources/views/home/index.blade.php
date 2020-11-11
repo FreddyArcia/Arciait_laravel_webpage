@@ -208,11 +208,30 @@
     </section>
     <section class="sectionFullWidth flexBoxCenterCenter noTransparent technology light" rel="#f0f0f0" style="min-height: 100vh">
         <div class="row sectionBoxed W100">
-            <div class="column W40" style="vertical-align: middle;">
+            <div class="column W100" style="vertical-align: middle;">
                 <h2 style="margin-bottom: 3vw; font-weight: 900;"><small><span style="font-size: 1em">Algunos de</span><span style="font-size: 1em">Nuestros cientes</span></small></h2>
-                <p>
+                <div class="contLogoClients">
+                    <span class="contLineLogo">
+                       <a href="https://eventosyferias.lasalle.edu.co/" target="_blank"><img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Univercidad de Lasalle"></a>
+                       <a href="https://www.rolostudios.com/" target="_blank"><img src="{{asset('img/clientes/logoRoloStudios.png')}}" alt="RoloStudios USA"></a>
+                       <a href="https://multisprachen.com/" target="_blank"><img src="{{asset('img/clientes/logoMultiSpracheng.png')}}" alt="Multisprachen"></a>
+                       <a href="https://ofertshop.co/" target="_blank"><img src="{{asset('img/clientes/logoClubOfertShop.png')}}" alt="Club OfertShop"></a>
+                       <a href="https://fmhub4u.com/" target="_blank"><img src="{{asset('img/clientes/logoFMHUB4U.png')}}" alt="FMHUB4U"></a>
+                       <a href="https://cooinpaz.com/" target="_blank"><img src="{{asset('img/clientes/logoCooinpaz.png')}}" alt="Cooinpaz"></a>
+                       <a href="https://creartemarket.com/" target="_blank"><img src="{{asset('img/clientes/logoCrearte.png')}}" alt="Crearte Market"></a>
+                       <a href="https://www.prelegalassist.com/" target="_blank"><img src="{{asset('img/clientes/logoPrelegalAssist.png')}}" alt="Univercidad de Lasalle"></a>
+                       <a href="https://tienda.lasalle.edu.co/" target="_blank"><img src="{{asset('img/clientes/logoTiendaUniSalle.png')}}" alt="Tienda Unisalle"></a>
+                       <a href="https://eucarboncolombia.com/" target="_blank"><img src="{{asset('img/clientes/logoEucarbon.png')}}" alt="Eucarbon colombia"></a>
+                       <a href="https://inventivaaudiovisual.com/" target="_blank"><img src="{{asset('img/clientes/logoInventivaAudiovisual.png')}}" alt="Inventiva audiovisual"></a>
+                       <a href="https://distrivelez.com.co/" target="_blank"><img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="DistriVelez"></a>
+                       <a href="https://artegelitalia.com.co/" target="_blank"><img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Artegel Italia"></a>
+                       <a href="https://blips.com.co/" target="_blank"><img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Blips"></a>
+                       <a href="https://blips.com.co/" target="_blank"><img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips"></a>
+                    </span>
+                </div>
+            </div>
+            <div class="column W60">
 
-                </p>
             </div>
         </div>
     </section>
