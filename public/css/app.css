@@ -2071,7 +2071,7 @@ section > div.sectionBoxed {
         top: -5vh;
     }
     .controllerService {
-        right: 7vw;
+        right: 15px;
         bottom: 5vh;
     }
 }
@@ -2094,7 +2094,8 @@ section > div.sectionBoxed {
         display: none;
     }
     .contIconMenu span.iconFacebook.itemMenu,
-    .contIconMenu span.iconInstagram.itemMenu{
+    .contIconMenu span.iconInstagram.itemMenu,
+    .contIconMenu span.iconCell.itemMenu{
         display: none !important;
     }
     nav#nav .contIconMenu {
@@ -2131,6 +2132,20 @@ section > div.sectionBoxed {
         width: 5vw;
     }
 }
+@media only screen and (max-width: 370px) {
+    .contServices {
+        font-size: 0;
+        padding: 0;
+        width: calc(100vw - 60px);
+        min-height: 230vw;
+        height: 100vh;
+        overflow: hidden;
+    }
+    .contSmallTitle {
+        top: -6vw;
+    }
+}
+
 
 footer#footer {
     background: #323232;
