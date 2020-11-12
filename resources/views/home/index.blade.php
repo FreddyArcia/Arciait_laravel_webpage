@@ -11,7 +11,8 @@
 @section('headers')
 
 @endsection
-<div class="intro" style="z-index: 999999">
+@section('hook-top')
+    <div class="intro" style="z-index: 999999">
     <div class="intro-text">
         <h1 class="hide big">
             <span class="text" style="opacity: 0">Imaginamos</span>
@@ -25,6 +26,8 @@
     </div>
 </div>
 <span class="fondo01" style="background: url({{asset('/img/home/fondoBanner01.jpg')}})"></span>
+@endsection
+
 @section('content')
 
     <section class="sectionFullWidth flexBoxCenterCenter noTransparent dark mousePad1 banner" style="min-height: 100vh;" rel="#26303b">
@@ -243,7 +246,10 @@
         </div>
     </section>
 @endsection
-<div class="slider"></div>
+@section('hook-bottom')
+    <div class="slider"></div>
+@endsection
+
 
 @section('scripts')
 <script src="{{asset('js/views/home/home.js')}}" type="text/javascript"></script>

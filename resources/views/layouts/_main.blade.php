@@ -15,9 +15,8 @@
     <meta name="keywords" content="@yield('keywords')">
     <base href="{!! URL::to('/').'/' !!}"/>
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
+    @yield('headers')
 </head>
-{{--@yield('headers')--}}
-
 <body class="body" id="body">
 <span class="mascaraBody"></span>
 <span class="mascaraHeader"></span>
@@ -237,9 +236,13 @@
     </div>
     <span id="fondoHeader"></span>
 </header>
+@yield('hook-top')
 <div class="contGeneral" id="contGeneral">
+
     @yield('content')
+
 </div>
+@yield('hook-bottom')
 <div class="contBullet">
 
 </div>
