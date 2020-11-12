@@ -1868,7 +1868,7 @@ section > div.sectionBoxed {
     .contServices .active .contRight {
         position: relative;
     }
-    .contServices .item.active .partnerElement {
+    .contServices .item.active . {
         transform: translate(0vw, 1vw) rotate(0deg) !important;
     }
     .contServices .column.item.active a.btnGeneral {
@@ -1916,6 +1916,12 @@ section > div.sectionBoxed {
     }
     .contServices .item .partnerElement {
         font-size: 1.2vw;
+        text-align: center;
+        left: 0;
+        width: 100%;
+    }
+    .contServices .item.active .partnerElement {
+        transform: translate(0vw, 0vw) rotate(0deg) !important;
     }
     .contSmallTitle {
         top: -3vw;
@@ -1936,9 +1942,25 @@ section > div.sectionBoxed {
     .contTextForBock {
         width: calc(100% - 30px);
     }
+    .contServices > .item::after {
+        content: 'Ver m\E1s';
+        position: absolute;
+        bottom: 15px;
+        font-size: 10px;
+        right: calc(50% - 35.23px);
+        padding: 4px 14px 4px 14px;
+    }
 }
 
 @media only screen and (max-width: 900px) {
+    .contServices > .item::after {
+        content: 'Ver m\E1s';
+        position: absolute;
+        bottom: 8px;
+        font-size: 10px;
+        right: calc(50% - 35.23px);
+        padding: 4px 14px 4px 14px;
+    }
     .controllerService .item h3 {
         font-size: 2.7vw;
     }
@@ -1988,6 +2010,9 @@ section > div.sectionBoxed {
 
     .contBullet {
         right: 11px;
+    }
+    body.light .contBullet .bullet, body.dark .contBullet .bullet {
+        background-color: #f5f5f5;
     }
     .W50 {width: calc(100%);}
 
@@ -2170,6 +2195,32 @@ section > div.sectionBoxed {
         height: 3px;
         width: 5vw;
     }
+    .process .column.W40 {
+        width: calc(100% - 30px);
+    }
+    h2 {
+        font-size: 8.3vw;
+    }
+    .fatherList .item h3.small {
+        padding-bottom: 0px !important;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 6vw;
+    }
+    .content > .item {
+        top: 75px;
+        width: calc(100% - 40px);
+    }
+}
+button.crt-panel-prev.crt-panel-arrow {
+    left: -30px;
+    border-radius: 0 100px 100px 0;
+    background: rgba(0,0,0,.5);
+}
+button.crt-panel-next.crt-panel-arrow {
+    right: -30px;
+    border-radius: 100px 0 0 100px;
+    background: rgba(0,0,0,.5);
 }
 @media only screen and (max-width: 370px) {
     .contServices {

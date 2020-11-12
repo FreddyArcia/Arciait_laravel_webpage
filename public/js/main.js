@@ -18,14 +18,14 @@ function middle() {
 function conclusión () {
     const tl = gsap.timeline();
     tl.fromTo( '#banner1capa1', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75});
-    tl.fromTo( '#banner1capa2', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(37px, -20px)', opacity: 1, duration: .75}, "-=.75");
-    tl.fromTo( '#banner1capa3', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(81px, -41px)', opacity: 1, duration: .75}, "-=.75");
+    tl.fromTo( '#banner1capa2', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(4.1%, -2.7%)', opacity: 1, duration: .75}, "-=.75");
+    tl.fromTo( '#banner1capa3', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(9.1%, -6%)', opacity: 1, duration: .75}, "-=.75");
     tl.fromTo( '#banner1capa4', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0px, 0px)', opacity: 1, duration: .75}, "-=.35");
     tl.fromTo( '#banner1capa5', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75}, "-=.25");
     tl.fromTo( '#banner1capa6', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75}, "-=.15");
 
-    tl.fromTo( '#banner1capa3', {transform: 'translate(81px, -41px)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.1");
-    tl.fromTo( '#banner1capa2', {transform: 'translate(37px, -20px)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.9");
+    tl.fromTo( '#banner1capa3', {transform: 'translate(9.1%, -6%)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.1");
+    tl.fromTo( '#banner1capa2', {transform: 'translate(4.1%, -2.7%)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.9");
     return tl;
 }
 
@@ -368,9 +368,12 @@ let lastScrollTop = 0;
 window.addEventListener("scroll", function(){
     let st = window.pageYOffset || document.documentElement.scrollTop;
     if (st > lastScrollTop){
-        $('#header').addClass('hidden');
-        $('#nav').removeClass('active');
-        $('#nav .item').removeClass('active');
+        if ($('#nav').hasClass('active')){
+        } else {
+            $('#header').addClass('hidden');
+            $('#nav').removeClass('active');
+            $('#nav .item').removeClass('active');
+        }
     } else {
         $('#header').removeClass('hidden');
     }
