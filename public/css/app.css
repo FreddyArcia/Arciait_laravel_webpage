@@ -238,6 +238,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     font-size: 15px;
     color: #505559;
     transition: .4s ease;
+    z-index: -1;
 }
 .contCampo .campo:checked ~ label.titleCampo, .contCampo .campo:focus ~ label.titleCampo, .contCampo .campo:active ~ label.titleCampo, .contCampo .campo.lleno ~ label.titleCampo {
     font-size: 12px;
@@ -418,6 +419,21 @@ a.hoverDesign {
     padding: 5px 20px;
 }
 
+body.dark .jconfirm .jconfirm-box {
+    background: #212529;
+    box-shadow: 0 0 20px rgba(0,0,0,.1), 0 5px 10px rgba(0,0,0,.2) !important;
+}
+body.dark .jconfirm .jconfirm-box * {
+    color: #f5f5f5;
+}
+body.light .jconfirm .jconfirm-box {
+    background: #f5f5f5;
+    box-shadow: 0 0 20px rgba(0,0,0,.1), 0 5px 10px rgba(0,0,0,.2) !important;
+}
+body.light .jconfirm .jconfirm-box * {
+    color: #212529;
+}
+
 /*Alineación*/
 .alignBoxCenter{
     margin-top: auto;
@@ -548,7 +564,7 @@ p span, p a {
     border-left: 60px solid #212529;
     border-right: 60px solid #212529;
     bottom: -30px;
-    left: 0px;
+    left: 0;
     z-index: 9;
     border-radius: 0 0 100px 100px;
     background: linear-gradient(0deg, #21252944, #21252900);
@@ -559,7 +575,7 @@ p span, p a {
 
 
 
-/*Animaciones*/
+/*Animations*/
 /*Banner 1*/
 .contBanner {
     position: relative;
@@ -1302,7 +1318,7 @@ body.light .contBullet .bullet {
     font-weight: 600;
     text-transform: uppercase;
     color: #212520;
-    letter-spacing: 2;
+    letter-spacing: 2px;
     padding: 10px 20px 10px 20px;
     background: #f5f5f5;
     box-shadow: 0 0 20px rgba(0,0,0,.2);
@@ -1326,10 +1342,12 @@ body.light .contBullet .bullet {
     overflow: hidden;
 }
 .contServices .item .contLeft {
-    padding: 4.5vw;cursor: pointer
+    padding: 4.5vw;
+    cursor: pointer;
 }
 .contServices .item h1.titleService {
-    font-size: 5.6vw;cursor: pointer
+    font-size: 5.6vw;
+    cursor: pointer;
 }
 .contServices .item .partnerElement {
     font-size: .9vw;
@@ -1338,7 +1356,8 @@ body.light .contBullet .bullet {
     letter-spacing: .2vw;
     position: absolute;
     left: 4.7vw;
-    top: 2.25vw;cursor: pointer
+    top: 2.25vw;
+    cursor: pointer;
 }
 .contServices .DW {
     background: #dd3416;
