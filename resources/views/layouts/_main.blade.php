@@ -69,13 +69,13 @@
                             <li class="item activeMarkDigit"><a href="#section1">Marketing digital</a></li>
                             <li class="item activeDisWeb"><a href="#section1">Diseño web</a></li>
                             <li class="item activeAnimaWeb"><a href="#section1">Animación web</a></li>
-                            <li class="item activeMet"><a href="#section2">Nuestra metodoligía</a></li>
+                            <li class="item activeMet"><a href="#section2">Nuestra metodología</a></li>
                             <li class="item activeCasosEx"><a href="#section3">Casos de éxito</a></li>
                         </ul>
                     </div>
                     <form id="form-contact" class="item contactForm" novalidate>
                         <h2 class="small">Envíanos un <br>Mensajes</h2>
-                        <p><br>Estamos listo para crear. <br>Contáctanos y empecemos a construir tu idea</p>
+                        <p><br>Estamos listos para crear. <br>Contáctanos y empecemos a construir tu idea.</p>
                         <div class="contCampo W50">
                             <input id="name" name="name" class="campo" type="text" placeholder=""
                                    data-rule-required="true" data-msg-required="Este campo es requerido">
@@ -84,7 +84,7 @@
                         <div class="contCampo W50">
                             <input id="company" name="company" class="campo" type="text" placeholder=""
                                    data-rule-required="true" data-msg-required="Este campo es requerido">
-                            <label class="titleCampo" for="company">Compañía</label>
+                            <label class="titleCampo" for="company">Empresa</label>
                         </div>
                         <div class="contCampo W50">
                             <input id="phone" name="phone" class="campo" type="text" placeholder=""
@@ -106,13 +106,13 @@
                                     <option value="{{$subject->id}}">{{$subject->subject}}</option>
                                 @endforeach
                             </select>
-                            <label class="titleCampo" for="contact_form_subject_id">Asunto</label>
+                            <label class="titleCampo" for="contact_form_subject_id">¿Qué quieres hacer?</label>
                         </div>
                         <div class="contCampo W100">
                             <textarea class="campo" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
-                            <label class="titleCampo" for="message">Mensaje</label>
+                            <label class="titleCampo" for="message">Cuéntanos tu idea</label>
                         </div>
-                        <div class="contCampo W50">
+                        {{--<div class="contCampo W50">
                             <input class="campo" type="checkbox" id="terms_and_conditions" name="terms_and_conditions" checked data-rule-required="true" data-msg-required="Este campo es requerido"
                                    data-rule-numbers="true" data-msg-numbers="ingrese solo digitos" value="1">
                             <label class="titleCampo" for="terms_and_conditions"><span class="checkbox"><svg
@@ -122,7 +122,7 @@
                                                     d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
                                 <span class="contentText">Acepto los <a class="link">términos y condiciones.</a></span>
                             </label>
-                        </div>
+                        </div>--}}
                         <div class="contCampo W50">
                             <input id="news_letter" name="news_letter" value="1" class="campo" type="checkbox" >
                             <label class="titleCampo" for="news_letter"><span class="checkbox"><svg
@@ -130,7 +130,7 @@
                                                                                                           data-name="check 01"><g
                                                 id="check-01" data-name="Capa 1"><path
                                                     d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
-                                <span class="contentText">Quiero resivir descuentos y promociones.</span>
+                                <span class="contentText">Quiero recibir descuentos y promociones.</span>
                             </label>
                         </div>
                         <div class="contCampo W100">
@@ -144,7 +144,7 @@
                     </form>
                     <div class="item cellphone">
                         <h2 class="small">Llámanos</h2>
-                        <p><span>Si deseas más información puedes llamarnos de Lunes de Viernes, de 8am a 5pm.</span></p>
+                        <p><span>Si deseas más información puedes llamarnos en nuestro horario de Lunes de Viernes, de 8am a 5pm.</span></p>
 
                         <label for="">Colombia</label>
                         <div>
@@ -162,29 +162,29 @@
                         <div>
                             <label for="">Chile</label>
                             <label class="cargo">Comercial</label>
-                            <a class="hoverDesign" href="tel:+573188401450"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Joel Álvarez</span>+57 318 840 1450</p></span></a>
+                            <a class="hoverDesign" href="tel:+56981267473"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Joel Álvarez</span>+56 9 8126 7473</p></span></a>
                         </div>
                         <div>
                             <label for="">Panamá</label>
                             <label class="cargo">Comercial</label>
-                            <a class="hoverDesign" href="tel:+573188401450"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Jonathan Guzmán</span>+57 318 840 1450</p></span></a>
+                            <a class="hoverDesign" href="tel:+50763494449"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Jonathan Guzmán</span>+507 6349 4449</p></span></a>
                         </div>
                     </div>
                     <div class="item instagramFeed">
-                        <h3 class="small">Instagram</h3>
+                        <h3 class="small" style="padding-bottom: 30px">Instagram</h3>
                         <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
 
                     </div>
                     <div class="item facebookFeed">
-                        <h3 class="small">Facebook</h3>
+                        <h3 class="small" style="padding-bottom: 30px">Facebook</h3>
                         <div id="curator-feed-facebook-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
                     </div>
                     <div class="item whatsappFeed">
                         <h2 class="small">Chatear</h2>
                         <form id="form-contact" class="item contactForm">
-                            <p><br>Estamos listo para crear. <br>Chatea con nosotros y empecemos a construir tu idea</p>
+                            <p><br>Estamos listos para crear. <br>Chatea con nosotros y empecemos a construir tu idea.</p>
                             <div class="contCampo W100">
                                 <textarea class="campo doble" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
                                 <label class="titleCampo" for="message">Mensaje</label>

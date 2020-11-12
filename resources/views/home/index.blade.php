@@ -34,7 +34,7 @@
                     <h1 class="interElement1Z1 small"><span>Transformamos</span> </h1>
                     <h1 class="interElement1Z2 small"><b>ideas</b> en </h1>
                     <h1 class="small"><span class="interElement1Z3">realidades.</span></h1>
-                    <p class="interElement1Z2">Creemos en las ideas de nuestros clientes, les damos formas y trabajando siempre con
+                    <p class="interElement1Z2">Creemos en las ideas de nuestros clientes, les damos formas y trabajando con
                         herramientas con altos estándares de tecnología, las llevamos a la realidad en el menor tiempo posible.</p>
                     <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                 </div>
@@ -56,19 +56,19 @@
             <div class="row W100 contServices">
                 <div class="column W50 item DW mousePadService">
                     <div class="contLeft">
-                        <span class="partnerElement mousePadService01">Web - App</span>
+                        <span class="partnerElement mousePadService01">Web - App - e-commerce</span>
                         <h1 class="titleService"><span class="mousePadService02">Desarrollo de</span><br> <span class="mousePadService03">Software</span></h1>
                         <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
                             <p>
-                                Realizar el <b>más ambicioso proyecto</b> en las tecnologías de alto desempeño es realidad con
-                                nuestro equipo, gracias a nuestra experiencia trabajando en proyectos en distintas lenguas
-                                y países cómo Estados unidos, Nepal, Alemania, Palestina, Colombia, enter otros.  Esto nos
-                                da la experiencia y el conocimiento en tecnologías de vanguardia para asesorarte en cual
-                                de ellas se adapta mejor a tu proyecto, garantizando llegar a un objetivo evolutivo a
-                                precios inigualables.
+                                Realizar el <b>más ambicioso proyecto</b> en las tecnologías de alto desempeño, es
+                                realidad con nuestro equipo. Gracias a proyectos en distintos idiomas y países como
+                                Estados Unidos, Nepal, Alemania, Palestina y Colombia tenemos la experiencia y el
+                                conocimiento para otorgarte resultados con tecnologías de vanguardia. De esta forma,
+                                garantizamos llegar a un objetivo evolutivo a precios inigualables.
+
                             </p>
                         </div>
                         <div class="contTextForBock">
@@ -105,13 +105,14 @@
                     <div class="contRight">
                         <div class="textBox">
                             <p>
-                                Posicionar tu marca es importante, pero es aún más importante que tu público sea objetivo,
-                                cuenta con nuestros para llevar tu negocio al siguiente nivel, con campañas dirigidas a los
-                                clientes que desean conocerte y necesitan de ti, una estrategia con metas claras y un ROI que
-                                te asegure crecimiento.
+                                El Marketing Digital es más que anuncios y redes sociales. Es enfocar todos los esfuerzos
+                                en llegar al objetivo final y atraer a tus verdaderos clientes. Cuenta con nuestro equipo
+                                de trabajo para llevar tu negocio al siguiente nivel, con estrategias dirigidas a las personas
+                                que desean conocerte y necesitan de ti. Asegura el crecimiento de tu negocio con Marketing
+                                Digital estratégico.
                             </p>
                             <h2 class="written">
-                                ¡No es la herramienta,
+                                ¡Más que la herramienta,
                                 es la estrategia!
                             </h2>
                         </div>
@@ -126,14 +127,14 @@
                     <div class="contRight">
                         <div class="textBox">
                             <p>
-                                El tiempo no se detiene y el futuro no perdona, el mundo de las animaciones se hace
-                                presente con aires de quedarse un buen rato, así que,
+                                El tiempo no se detiene y el futuro es ahora. El mundo de las animaciones
+                                se hace presente con aires de quedarse un buen rato, así que,
 
                             </p>
                             <h2 class="written">
                                 ¡No te quedes atrás!
                             </h2>
-                            <p>Crea interaciones de movimientos que aporten contenido y te mantengan a la vanguardia.</p>
+                            <p>Crea interacciones de movimientos que aporten contenido y mantente en la vanguardia.</p>
                         </div>
                     </div>
                 </div>
@@ -146,11 +147,12 @@
                     <div class="contRight">
                         <div class="textBox">
                             <h2 class="written">
-                                ¡La experiencia hace la diferencia!
+                                ¡La experiencia del usuario hace la diferencia!
                             </h2>
-                            <p>Tus usuario buscan disfrutar de una buena experiencia al entrar y recorrect tu sitio web
-                                o tu app, el diseño debe guiarte por ese experiencia, nosotros ayudaremos a tus clientes
-                                otorgando diseños impactantes y ezperiencias únicas.</p>
+                            <p>Tus clientes buscan disfrutar de una buena experiencia al entrar y recorrer tu sitio web
+                                o app. El diseño debe guiarlos hacia un objetivo y el camino debe generar emociones.
+                                Nuestros diseñadores harán incrementar el valor de tu marca creando diseños impactantes
+                                con sensaciones únicas.</p>
                         </div>
                     </div>
                 </div>
@@ -181,8 +183,9 @@
             <div class="column W40" style="vertical-align: middle;">
                 <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
                 <p>
-                    Esta metodología te permite tener mayor control de tu proyecto, podras contra con esntegables
-                    parciales e interactuar con el equipo paso a paso del proyecto, garantizando que el producto final es exactamente lo que esperabas y más.
+                    Esta metodología te permite tener mayor control de tu proyecto. Con ella podrás contar con entregables parciales
+                    e interactuar paso a paso con el equipo asignado a tu proyecto, garantizando que el producto final es exactamente
+                    lo que esperabas y más.
                 </p>
             </div>
             <div class="column W60" style="vertical-align: middle;">
@@ -190,7 +193,7 @@
                     <div class="pointOut">
                         <span class="desplegar written"><h3>Despliegue</h3></span>
                         <span class="pruebas written"><h3>Pruebas</h3></span>
-                        <span class="desarollo written"><h3>Desarollo</h3></span>
+                        <span class="desarollo written"><h3>Desarrollo</h3></span>
                         <span class="productivo written"><h3>Producción</h3></span>
                         <span class="evaluacion written"><h3>Evaluación</h3></span>
                         <span class="planeacion written"><h3>Planeación</h3></span>
