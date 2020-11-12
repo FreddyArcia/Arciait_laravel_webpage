@@ -256,6 +256,16 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     border-radius: 5px;
     cursor: pointer;
 }
+.DW a.btnGeneral.interElement1Z4.activeContactForm, .MD a.btnGeneral.interElement1Z4.activeContactForm, .DG a.btnGeneral.interElement1Z4.activeContactForm {
+    background: #fff;
+    color: #212529;
+    margin-left: .4vw;
+}
+.AW a.btnGeneral.interElement1Z4.activeContactForm {
+    background: #212529;
+    color: #ffffff;
+    margin-left: .4vw;
+}
 .btnGeneral::after, .btnGeneral::before, span.checkbox::after, span.checkbox::before, .hoverDesign::after, .hoverDesign::before {
     content: '';
     position: absolute;
@@ -1226,10 +1236,10 @@ h6.slogan span:nth-child(1) {
     flex-direction: column;
 }
 .contBullet .bullet {
-    width: 4px;
-    height: 4px;
+    width: 6px;
+    height: 6px;
     border-radius: 50px;
-    margin: 7px 0;
+    margin: 10px 0;
     transition: .4s ease;
     cursor: pointer;
 }
@@ -1262,6 +1272,35 @@ body.light .contBullet .bullet {
     align-items: center;
     cursor: pointer;
     transition: all .4s ease;
+}
+.contServices > .item::after {
+    content: 'Ver más';
+    position: absolute;
+    bottom: 1vw;
+    font-size: 15px;
+    right: 1vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #212520;
+    letter-spacing: 2;
+    padding: 10px 20px 10px 20px;
+    background: #f5f5f5;
+    box-shadow: 0 0 20px rgba(0,0,0,.2);
+    cursor: pointer;
+    border-radius: 5px;
+    transition: .4s ease;
+    z-index: -1;
+}
+.contServices > .active.item::after {
+    display: none !important;
+}
+.contServices > .item:hover::after {
+    color: #f5f5f5;
+    background: #212529;
+    box-shadow: 0 0 30px rgba(0,0,0,.1), 0 10px 20px rgba(0,0,0,.2);
+}
+.contServices > .MD.item:hover::after {
+    background: #dd3416;
 }
 .contServices > .item {
     overflow: hidden;
@@ -1384,7 +1423,7 @@ body.light .contBullet .bullet {
     transform: translateX(0vw);
 }
 .item.active.DW .partnerElement {
-    transform: translate(-5.5vw, 8vw) rotate(-90deg) !important;
+    transform: translate(-10.3vw, 8vw) rotate(-90deg) !important;
 }
 .item.active.MD .partnerElement {
     transform: translate(-15.2vw, 8.2vw) rotate(-90deg) !important;

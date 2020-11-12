@@ -17,6 +17,8 @@
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
     @yield('headers')
 </head>
+
+
 <body class="body" id="body">
 <span class="mascaraBody"></span>
 <span class="mascaraHeader"></span>
@@ -238,9 +240,7 @@
 </header>
 @yield('hook-top')
 <div class="contGeneral" id="contGeneral">
-
     @yield('content')
-
 </div>
 @yield('hook-bottom')
 <div class="contBullet">
