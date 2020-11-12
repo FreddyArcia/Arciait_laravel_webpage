@@ -33,7 +33,8 @@ class HomeController extends Controller
             $objMail->sender_mensaje = $contac_form->message;
             $objMail->sender_subject = $contac_form->contact_form_submit_subject->subject;
             $objMail->subject = 'Contacto desde pagina web';
-            Mail::to('lromero@arciait.com')->bcc('galvarez@arciait.com')->send(new ContacFrom($objMail));
+            Mail::to('farcia@arciait.com')->bcc('galvarez@arciait.com')->send(new ContacFrom($objMail));
+            $msg='Mensaje enviado correctamente';
 
         } catch (\PDOException $e) {
             return response()->json([

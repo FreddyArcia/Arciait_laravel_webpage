@@ -112,7 +112,7 @@
                             <textarea class="campo" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
                             <label class="titleCampo" for="message">Cuéntanos tu idea</label>
                         </div>
-                        {{--<div class="contCampo W50">
+                        <div class="contCampo W50">
                             <input class="campo" type="checkbox" id="terms_and_conditions" name="terms_and_conditions" checked data-rule-required="true" data-msg-required="Este campo es requerido"
                                    data-rule-numbers="true" data-msg-numbers="ingrese solo digitos" value="1">
                             <label class="titleCampo" for="terms_and_conditions"><span class="checkbox"><svg
@@ -120,9 +120,9 @@
                                                                                                           data-name="check 01"><g
                                                 id="check-01" data-name="Capa 1"><path
                                                     d="M176.3,0a18.83,18.83,0,0,0-12.91,5.75C127.39,41.83,99.91,72,66.51,106.05L30.93,76A18.79,18.79,0,1,0,6.74,104.75l48.85,41.34A18.76,18.76,0,0,0,81,145c40.47-40.55,69.29-72.95,109-112.73A18.79,18.79,0,0,0,176.3,0Z"/></g></g></svg></span>
-                                <span class="contentText">Acepto los <a class="link">términos y condiciones.</a></span>
+                                <span class="contentText">Acepto los términos y condiciones.</span>
                             </label>
-                        </div>--}}
+                        </div>
                         <div class="contCampo W50">
                             <input id="news_letter" name="news_letter" value="1" class="campo" type="checkbox" >
                             <label class="titleCampo" for="news_letter"><span class="checkbox"><svg
