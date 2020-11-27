@@ -37,8 +37,10 @@
 <header id="header" class="header">
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
-            <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
-            <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
+            <a href="/">
+                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
+                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
+            </a>
         </div>
         <nav id="nav" class="menu1 responsive1">
             <div class="contIconMenu">
@@ -258,8 +260,30 @@
 <div class="contBullet">
 
 </div>
-<footer class="footer" id="footer">
-    <p class="copiry">Grupo Arcia S.A.S ©</p>
+<section class="footer">
+    <p class="copiry">Grupo Arcia S.A.S © - 2020</p>
+</section>
+<footer id="footer" class="footer sectionFullWidth dark">
+    <div class="sectionBoxed row W100">
+        <div class="column W33">
+            <h4>Menú</h4>
+            <label class="itemListMenu"><a href="#section0">Inicio</a></label>
+            <label class="itemListMenu"><a href="#section1">Servicios</a></label>
+            <label class="itemListMenu"><a href="#section2">Metodología</a></label>
+            <label class="itemListMenu"><a href="#section3">Casos de éxito</a></label>
+            <label class="itemListMenu"><a class="activeContactForm">Contáctanos</a></label>
+        </div>
+        <div class="column W33">
+            <h4>Datos de contacto</h4>
+            <label class="itemListMenu"><b>Teléfono:</b> <a href="tel:+573188401450">+57 318 840 1450</a></label>
+            <label class="itemListMenu"><b>Correo:</b> <a href="mailto:galvarez@arciait.com?subject=Email%20Subject">info@arciait.com</a></label>
+            <label class="itemListMenu"><b>Facebook:</b> <a href="https://www.facebook.com/grupoarcia" target="_blank">@grupoarcia</a></label>
+            <label class="itemListMenu"><b>Intagram:</b> <a href="https://www.instagram.com/grupoarcia/" target="_blank">@grupoarcia</a></label>
+        </div>
+        <div class="column W100">
+            <p style=" opacity: .2;">Todos los derechos reservados</p>
+        </div>
+    </div>
 </footer>
 <span class="mascaraFooter"></span>
 </body>

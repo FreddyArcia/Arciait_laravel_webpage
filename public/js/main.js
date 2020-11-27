@@ -107,12 +107,12 @@ inicioBanner.addEventListener('click', (e) => {
 })
 activeMet.addEventListener('click', (e) => {
     $('html,body').animate({
-        scrollTop: ($("#section2").offset().top) - 0
+        scrollTop: ($("#section2").offset().top) - 30
     });
 })
 activeCasosEx.addEventListener('click', (e) => {
     $('html,body').animate({
-        scrollTop: ($("#section3").offset().top) - 0
+        scrollTop: ($("#section3").offset().top) - 30
     });
 })
 function serviceMenu(i) {
@@ -124,7 +124,7 @@ function serviceMenu(i) {
     bypassLighting(i);
     itemService[i].classList.add('active');
     $('html,body').animate({
-        scrollTop: ($("#section1").offset().top) - 0
+        scrollTop: ($("#section1").offset().top) - 30
     });
 }
 //action click service
@@ -140,7 +140,7 @@ itemService.forEach((item, index) => {
         bypassLighting(index);
         item.classList.add('active');
         $('html,body').animate({
-            scrollTop: ($("#section1").offset().top) - 0
+            scrollTop: ($("#section1").offset().top) - 30
         });
     })
 })
@@ -159,7 +159,7 @@ controllerServiceItem.forEach((item, index) => {
         itemService[index].classList.add('active');
         item.classList.add('active');
         $('html,body').animate({
-            scrollTop: ($("#section1").offset().top) - 0
+            scrollTop: ($("#section1").offset().top) - 30
         });
     })
 })
@@ -259,7 +259,7 @@ function actionBullet(i){
 
 function goToSection(id) {
     $('html,body').animate({
-        scrollTop: ($("#section" + id).offset().top) - 0
+        scrollTop: ($("#section" + id).offset().top) - 30
     });
 }
 
@@ -418,11 +418,6 @@ $(window).resize(function () {
         }
     }
 });*/
-/*function smoothScroll(id) {
-    $('html,body').animate({
-        scrollTop: ($("#" + id).offset().top) - 120
-    });
-}*/
 
 
 //Campos llenos

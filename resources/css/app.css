@@ -39,6 +39,16 @@ summary {display: list-item;}
 template {display: none;}
 [hidden] {display: none;}
 
+:root {
+    --colorTemePurpure1: #bd56ff;
+    --colorTemePurpure2: #861cea;
+    --colorTemePurpure3: #4d00b6;
+
+    --colorTemeOranje1: #ff391b;
+    --colorTemeDarkGray1: #26303b;
+    --colorTemeDarkGray2: #212529;
+}
+
 .written {
     font-family: 'Pacifico', cursive;
 }
@@ -181,7 +191,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     background-color: #ffffff !important;
 }
 #header.dark.transparent.subActive,  #header.dark.transparent.subActive nav ul li ul{
-    background-color: #323232 !important;
+    background-color: var(--colorTemeDarkGray2) !important;
 }
 #header.light.subActive, #header.light.subActive nav ul li ul{
     box-shadow: 0 12px 25px -5px rgba(0,0,0,.1);
@@ -210,7 +220,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     width: 100%;
     height: 40px;
     display: block;
-    border-bottom: 2px solid #571D80;
+    border-bottom: 2px solid var(--colorTemePurpure2);
     background: transparent;
     font-size: 15px;
     color: #505559;
@@ -247,7 +257,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     height: 40px;
     font-size: 15px;
     color: #ffffff;
-    background: #571D80;
+    background: var(--colorTemePurpure2);
     padding: 0 30px;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -259,11 +269,11 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
 }
 .DW a.btnGeneral.interElement1Z4.activeContactForm, .MD a.btnGeneral.interElement1Z4.activeContactForm, .DG a.btnGeneral.interElement1Z4.activeContactForm {
     background: #fff;
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
     margin-left: .4vw;
 }
 .AW a.btnGeneral.interElement1Z4.activeContactForm {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     color: #ffffff;
     margin-left: .4vw;
 }
@@ -300,7 +310,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     border-left: 0;
 }
 .btnGeneral:hover, .btnGeneral:focus, .btnGeneral:active {
-    background: #DD3416;
+    background: var(--colorTemeOranje1);
     box-shadow: 0 0 30px rgba(0,0,0,.1), 0 3px 6px rgba(0,0,0,.1);
 }
 
@@ -350,14 +360,14 @@ label.titleCampo span.contentText {
      color: #f5f5f5;
  }
 label.titleCampo a {
-    color: #571D80;
+    color: var(--colorTemePurpure2);
     font-size: 1em;
     display: contents;
     position: relative;
     text-decoration: underline;
 }
 .dark label.titleCampo a {
-    color: #DD3416;
+    color: var(--colorTemeOranje1);
 }
 .dark label.titleCampo a:hover {
     color: #f5f5f5;
@@ -385,7 +395,7 @@ span.checkbox::after, span.checkbox::before {
     border-radius: 5px;
 }
 .contCampo .campo[type="checkbox"]:checked ~ label.titleCampo span.checkbox {
-    background-color: #571D80;
+    background-color: var(--colorTemePurpure2);
 }
 .contCampo .campo[type="checkbox"]:checked ~ label.titleCampo span.checkbox::after{
     transform: translate(-6px , 6px);
@@ -415,7 +425,7 @@ a.hoverDesign {
 }
 
 body.dark .jconfirm .jconfirm-box {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     box-shadow: 0 0 20px rgba(0,0,0,.1), 0 5px 10px rgba(0,0,0,.2) !important;
 }
 body.dark .jconfirm .jconfirm-box * {
@@ -426,7 +436,7 @@ body.light .jconfirm .jconfirm-box {
     box-shadow: 0 0 20px rgba(0,0,0,.1), 0 5px 10px rgba(0,0,0,.2) !important;
 }
 body.light .jconfirm .jconfirm-box * {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 
 /*Alineación*/
@@ -492,7 +502,7 @@ body.dark p, body.dark h1, body.dark h2, body.dark h3, body.dark h4, body.dark h
     color: #ffffff;
 }
 body.light p, body.light h1, body.light h2, body.light h3, body.light h4, body.light h5, body.light h6, body.light a, body.light label {
-    color: #26303b;
+    color: var(--colorTemeDarkGray1);
 }
 p span, p a {
     display: inline-block;
@@ -502,7 +512,7 @@ p span, p a {
 /*.mascaraBody {
     content: '';
     position: fixed;
-    border: 60px solid #212529;
+    border: 60px solid var(--colorTemeDarkGray2);
     width: calc(100% + 60px);
     height: calc(100vh + 60px);
     top: -30px;
@@ -521,16 +531,16 @@ p span, p a {
     height: 50px;
     background: transparent;
     border-bottom: 0 solid transparent;
-    border-top: 60px solid #212529;
-    border-left: 60px solid #212529;
-    border-right: 60px solid #212529;
+    border-top: 60px solid var(--colorTemeDarkGray2);
+    border-left: 60px solid var(--colorTemeDarkGray2);
+    border-right: 60px solid var(--colorTemeDarkGray2);
     top: -30px;
     left: 0;
     z-index: 10;
     border-radius: 100px 100px 0 0;
 }
 .mascaraHeader:after {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     content: '';
     position: fixed;
     left: 0;
@@ -540,7 +550,7 @@ p span, p a {
 }
 
 .mascaraHeader:before {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     content: '';
     position: fixed;
     right: 0;
@@ -555,14 +565,14 @@ p span, p a {
     height: 50px;
     background: transparent;
     border-top: 0px solid transparent;
-    border-bottom: 60px solid #212529;
-    border-left: 60px solid #212529;
-    border-right: 60px solid #212529;
+    border-bottom: 60px solid var(--colorTemeDarkGray2);
+    border-left: 60px solid var(--colorTemeDarkGray2);
+    border-right: 60px solid var(--colorTemeDarkGray2);
     bottom: -30px;
     left: 0;
     z-index: 9;
     border-radius: 0 0 100px 100px;
-    background: linear-gradient(0deg, #21252944, #21252900);
+    background: linear-gradient(0deg, var(--colorTemeDarkGray2)44, var(--colorTemeDarkGray2)00);
 }
 
 
@@ -626,14 +636,14 @@ p span, p a {
 
 /*Header*/
 header#header.dark.noTransparent {
-    background: #323232;
+    background: var(--colorTemeDarkGray2);
 }
 header#header.light.noTransparent    {
     background: #ffffff;
 }
 /*menu*/
 .header {
-    height: 100px;
+    height: 70px;
     width: calc(100% - 60px);
     position: fixed;
     top: 30px;
@@ -650,16 +660,16 @@ header#header.light.noTransparent    {
     right: 0;
     bottom: 0;
     margin: auto;
-    height: 60px;
+    height: 50px;
     transition: .4s ease;
 }
 
 .header .contMenu .contLogo {
     display: inline-block;
-    height: 60px;
+    height: 50px;
 }
 
-.header .contMenu .contLogo img{
+.header .contMenu .contLogo img, .header .contMenu .contLogo a{
     height: 100%;
     width: auto;
     display: block;
@@ -697,7 +707,7 @@ nav#na.active {
 nav#nav .contIconMenu {
     width: auto;
     height: 25px;
-    transform: translate(236px, 35px);
+    transform: translate(230px, 30px);
     display: block;
     position: relative;
 }
@@ -760,7 +770,7 @@ nav#nav.active span.iconBurger span.element1 {
 .contIconMenu span.icon span.element2::after,
 .contIconMenu span.icon span.element2::before {
     content: '';
-    background: #571D80;
+    background: var(--colorTemePurpure2);
     position: absolute;
     width: calc(60% - 2px);
     height: 100%;
@@ -771,7 +781,7 @@ nav#nav.active span.iconBurger span.element1 {
 .contIconMenu span.icon span.element2::after {
     right: 0;
     width: calc(40% - 2px);
-    background: #DD3416;
+    background: var(--colorTemeOranje1);
 }
 nav#nav.dark .contIconMenu span.icon span, nav#nav.dark .contIconMenu span.icon span::after, nav#nav.dark .contIconMenu span.icon span::before{
     background: #f5f5f5;
@@ -841,7 +851,7 @@ nav#nav span.text {
     overflow: hidden;
 }
 .dark .fatherList {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
 }
 .fatherList .content {
     display: flex;
@@ -866,7 +876,7 @@ nav#nav.active .contIconMenu > span.iconBurger span.text {
 }
 nav#nav.active .contIconMenu > span.iconBurger span.text p {
     font-size: 0;
-    /*color: #212529;*/
+    /*color: var(--colorTemeDarkGray2);*/
 }
 nav#nav.active .contIconMenu > span.iconBurger span.text p::after {
     content: 'Cerrar';
@@ -935,7 +945,7 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
 }
 .fatherList .content ul li a::after,
 .fatherList .content ul li a::before {
-    background-color: #26303b;
+    background-color: var(--colorTemeDarkGray1);
     opacity: .6;
 }
 .dark .fatherList .content ul li a::after,
@@ -945,37 +955,37 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
 }
 .fatherList .content ul li:nth-child(2) a::after,
 .fatherList .content ul li:nth-child(2) a::before{
-    background-color: #dd3416;opacity: 1;
+    background-color: var(--colorTemeOranje1);opacity: 1;
 }
 .fatherList .content ul li:nth-child(3) a::after,
 .fatherList .content ul li:nth-child(3) a::before {
-    background-color: #212529;opacity: 1;
+    background-color: var(--colorTemeDarkGray2);opacity: 1;
 }
 .fatherList .content ul li:nth-child(4) a::after,
 .fatherList .content ul li:nth-child(4) a::before {
-    background-color: #571d80;opacity: 1;
+    background-color: var(--colorTemePurpure2);opacity: 1;
 }
 .fatherList .content ul li:nth-child(5) a::after,
 .fatherList .content ul li:nth-child(5) a::before {
     background-color: #dddddd;opacity: 1;
 }
 .dark .fatherList .content ul li:hover a {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 .fatherList .content ul li:hover a {
     color: #ffffff;
 }
 .fatherList .content ul li:nth-child(2):hover a {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 .fatherList .content ul li:nth-child(3):hover a {
-    color: #dd3416;
+    color: var(--colorTemeOranje1);
 }
 .fatherList .content ul li:nth-child(4):hover a {
     color: #ffffff;
 }
 .fatherList .content ul li:nth-child(5):hover a {
-    color: #571d80;
+    color: var(--colorTemePurpure2);
 }
 .fatherList > .BgMenu {
     position: absolute;
@@ -1002,7 +1012,7 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
     transition: background .4s ease;
 }
 .dark .fatherList::before {
-    background: linear-gradient(0deg, #00000000, #000000 100%);
+    background: linear-gradient(0deg, #21252900, var(--colorTemeDarkGray2) 100%);
 }
 
 
@@ -1110,16 +1120,16 @@ nav#nav.active div.contLogo img.light {
     display: none;
 }
 .dark .fatherList .content h2 {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 .fatherList .content label {
-    color: #26303b;
+    color: var(--colorTemeDarkGray1);
 }
 .dark .fatherList .content label {
     color: #f5f5f5;
 }
 .fatherList .content .cellphone p, .fatherList .content .cellphone a {
-    color: #26303b;
+    color: var(--colorTemeDarkGray1);
     font-size: 14px;
     max-width: 400px;
 }
@@ -1140,7 +1150,7 @@ form p {
     margin: 0;
 }
 .fatherList .content .cellphone  a p span {
-    color: #26303b;
+    color: var(--colorTemeDarkGray1);
     font-size: .8em;
     line-height: 1;
     display: block;
@@ -1163,7 +1173,7 @@ span.linea {
     display: block;
     height: 1px;
     width: 100%;
-    background: #515559;
+    background: var(--colorTemeDarkGray1);
     margin: 30px 0;
     opacity: .3;
 }
@@ -1212,7 +1222,7 @@ h1 b {
     align-items: center;
 }
 h1 b::after {
-    background: #DD3416;
+    background: var(--colorTemeOranje1);
     content: '';
     width: calc(100% + 40px);
     height: calc(100% + 10px);
@@ -1266,7 +1276,7 @@ body.dark .contBullet .bullet {
     background-color: #ffffff;
 }
 body.light .contBullet .bullet {
-    background-color: #515559;
+    background-color: var(--colorTemeDarkGray1);
 }
 
 /*Service GA Home*/
@@ -1275,7 +1285,7 @@ body.light .contBullet .bullet {
     padding: 0;
     width: calc(100vw - 60px);
     min-height: 50vw;
-    height: 100vh;
+    height: calc(100vh - 60px);
     overflow: hidden;
 }
 .contServices .item {
@@ -1312,11 +1322,11 @@ body.light .contBullet .bullet {
 }
 .contServices > .item:hover::after {
     color: #f5f5f5;
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     box-shadow: 0 0 30px rgba(0,0,0,.1), 0 10px 20px rgba(0,0,0,.2);
 }
 .contServices > .MD.item:hover::after {
-    background: #dd3416;
+    background: var(--colorTemeOranje1);
 }
 .contServices > .item {
     overflow: hidden;
@@ -1340,22 +1350,22 @@ body.light .contBullet .bullet {
     cursor: pointer;
 }
 .contServices .DW {
-    background: #dd3416;
+    background: var(--colorTemeOranje1);
     position: absolute;
     top: 0;
     left: 0;
 }
 .DW .titleService, .DW .titleService span, .DW .partnerElement {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 .contServices .MD {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     position: absolute;
     top: 0;
     right: 0;
 }
 .MD .titleService, .MD .titleService span, .MD .partnerElement {
-    color: #dd3416;
+    color: var(--colorTemeOranje1);
 }
 .contServices .AW {
     background: #f5f5f5;
@@ -1364,10 +1374,10 @@ body.light .contBullet .bullet {
     left: 0;
 }
 .AW .titleService, .AW .titleService span, .AW .partnerElement {
-    color: #571d80;
+    color: var(--colorTemePurpure2);
 }
 .contServices .DG {
-    background: #571d80;
+    background: var(--colorTemePurpure2);
     position: absolute;
     bottom: 0;
     right: 0;
@@ -1430,7 +1440,7 @@ body.light .contBullet .bullet {
 }
 .contTextForBock::after {
     content: '';
-    background: linear-gradient(0deg, #dd3416, #dd341600);
+    background: linear-gradient(0deg, var(--colorTemeOranje1), #ff391b00);
     position: absolute;
     top: 0;
     left: 0;
@@ -1516,7 +1526,7 @@ body.light .contBullet .bullet {
     justify-content: center;
     align-items: center;
     padding: .5vw 1vw;
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     height: 3.7vw;
     margin: 0 0 0 .5vw;
 }
@@ -1722,7 +1732,7 @@ section > div.sectionBoxed {
 
 
 .AW .textBox p, .AW .textBox h2 {
-    color: #212529;
+    color: var(--colorTemeDarkGray2);
 }
 .AW .contLeft a {
     color: #ffffff !important;
@@ -1789,7 +1799,7 @@ section > div.sectionBoxed {
         justify-content: center;
     }
     .contServices > .MD {
-        background: #212529;
+        background: var(--colorTemeDarkGray2);
         position: absolute;
         top: 25%;
         right: 0;
@@ -1907,6 +1917,9 @@ section > div.sectionBoxed {
 }
 
 @media only screen and (max-width: 900px) {
+    .column.W33 {
+        width: calc(50% - 3px);
+    }
     .contServices > .item::after {
         content: 'Ver m\E1s';
         position: absolute;
@@ -2036,6 +2049,9 @@ section > div.sectionBoxed {
 
 
 @media only screen and (max-width: 600px) {
+    .column.W33 {
+        width: calc(100%);
+    }
     .contBanner {
         height: 410px;
     }
@@ -2095,6 +2111,7 @@ section > div.sectionBoxed {
 }
 
 @media only screen and (max-width: 500px) {
+
     nav#nav {
         position: absolute;
         width: calc(100% + 60px);
@@ -2180,9 +2197,7 @@ button.crt-panel-next.crt-panel-arrow {
     .contServices {
         font-size: 0;
         padding: 0;
-        width: calc(100vw - 60px);
         min-height: 230vw;
-        height: 100vh;
         overflow: hidden;
     }
     .contSmallTitle {
@@ -2191,15 +2206,15 @@ button.crt-panel-next.crt-panel-arrow {
 }
 
 
-footer#footer {
-    background: #323232;
+section.footer {
+    background: var(--colorTemeDarkGray2);
     position: fixed;
     bottom: 0;
     left: 0;
     width: 100%;
     z-index: 11;
 }
-footer#footer .copiry {
+section.footer .copiry {
     position: fixed;
     left: calc(-50vh + 15px);
     top: calc(50vh - 15px);
@@ -2213,6 +2228,51 @@ footer#footer .copiry {
     background: transparent;
     color: #ffffff;
 }
+footer.footer {
+    padding: 30px;
+    background: var(--colorTemeDarkGray2);
+}
+
+.footer.dark h4, .footer.dark h1, .footer.dark h2, .footer.dark h3, .footer.dark p, .footer.dark label, .footer.dark span, .footer.dark a {
+    color: #f1f1f1;
+    position: relative;
+    margin: 0;
+}
+.footer.dark h4 {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.footer.dark a {
+    display: inline-block;
+    font-size: 14px;
+}
+.footer.dark label {
+    padding: 3px 0;
+    font-size: 14px;
+}
+.footer.dark label b {
+    opacity: .8;
+}
+
+.footer.dark a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    left: 0;
+    bottom: -2px;
+    height: 2px;
+    background-color: #f1f1f1;
+    transition: .4s ease;
+}
+.footer.dark a:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+
 
 
 /*Element Animated*/
@@ -2240,7 +2300,7 @@ h1 b::after {
 }
 
 .intro {
-    background: #212529;
+    background: var(--colorTemeDarkGray2);
     position: fixed;
     top: 0;
     left: 0;
@@ -2258,7 +2318,7 @@ h1.hide.big span.text {
     color: #f5f5f5;
 }
 .slider {
-    background: #DD3416;
+    background: var(--colorTemeOranje1);
     position: fixed;
     top: 0;
     left: 0;
