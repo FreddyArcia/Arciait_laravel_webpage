@@ -37,10 +37,10 @@
 <header id="header" class="header">
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
-            <a href="/">
+{{--            <a href="/">--}}
                 <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
                 <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
-            </a>
+{{--            </a>--}}
         </div>
         <nav id="nav" class="menu1 responsive1">
             <div class="contIconMenu">
@@ -260,10 +260,10 @@
 <div class="contBullet">
 
 </div>
-<section class="footer">
+{{--<section class="footer">
     <p class="copiry">Grupo Arcia S.A.S © - 2020</p>
-</section>
-<footer id="footer" class="footer sectionFullWidth dark">
+</section>--}}
+{{--<footer id="footer" class="footer sectionFullWidth dark">
     <div class="sectionBoxed row W100">
         <div class="column W33">
             <h4>Menú</h4>
@@ -284,7 +284,7 @@
             <p style=" opacity: .2;">Todos los derechos reservados</p>
         </div>
     </div>
-</footer>
+</footer>--}}
 <span class="mascaraFooter"></span>
 </body>
 <script
