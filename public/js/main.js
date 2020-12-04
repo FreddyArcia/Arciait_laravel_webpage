@@ -78,7 +78,6 @@ mousePadService.forEach((item, index) => {
         mousePadService03[index].style.transform = 'translate(0px)';
     });
 })
-
 //Active menu services
 const activeDesarSodft = document.querySelector('.activeDesarSodft');
 const activeMarkDigit = document.querySelector('.activeMarkDigit');

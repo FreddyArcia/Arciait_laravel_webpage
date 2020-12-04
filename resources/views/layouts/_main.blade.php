@@ -260,10 +260,10 @@
 <div class="contBullet">
 
 </div>
-{{--<section class="footer">
+<section class="footer">
     <p class="copiry">Grupo Arcia S.A.S © - 2020</p>
-</section>--}}
-{{--<footer id="footer" class="footer sectionFullWidth dark">
+</section>
+<footer id="footer" class="footer sectionFullWidth dark">
     <div class="sectionBoxed row W100">
         <div class="column W33">
             <h4>Menú</h4>
@@ -284,7 +284,7 @@
             <p style=" opacity: .2;">Todos los derechos reservados</p>
         </div>
     </div>
-</footer>--}}
+</footer>
 <span class="mascaraFooter"></span>
 </body>
 <script
