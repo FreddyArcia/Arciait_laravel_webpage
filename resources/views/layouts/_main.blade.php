@@ -37,10 +37,10 @@
 <header id="header" class="header">
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
-{{--            <a href="/">--}}
+            <a href="/">
                 <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
                 <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
-{{--            </a>--}}
+            </a>
         </div>
         <nav id="nav" class="menu1 responsive1">
             <div class="contIconMenu">
@@ -264,14 +264,18 @@
     <p class="copiry">Grupo Arcia S.A.S © - 2020</p>
 </section>
 <footer id="footer" class="footer sectionFullWidth dark">
-    <div class="sectionBoxed row W100">
+    <div class="sectionBoxed row W100" style="width: 100%;">
+        <div class="column W100">
+            <h2 style="font-weight: 900;">¡La experiencia <br>no termina acá!</h2>
+            <p style="margin-bottom: 1vw; font-weight: 600;">Este es el pricipio par empezar a crear una herramienta única.</p>
+            <a class="activeContactForm btnGeneral" style="display: inline-flex; margin-bottom: 3vw;">Contáctanos</a>
+        </div>
         <div class="column W33">
             <h4>Menú</h4>
             <label class="itemListMenu"><a href="#section0">Inicio</a></label>
             <label class="itemListMenu"><a href="#section1">Servicios</a></label>
             <label class="itemListMenu"><a href="#section2">Metodología</a></label>
             <label class="itemListMenu"><a href="#section3">Casos de éxito</a></label>
-            <label class="itemListMenu"><a class="activeContactForm">Contáctanos</a></label>
         </div>
         <div class="column W33">
             <h4>Datos de contacto</h4>

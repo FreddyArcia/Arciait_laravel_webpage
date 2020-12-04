@@ -86,7 +86,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
 .sectionBoxed{
     display: block;
     position: relative;
-    width: calc(100% - 60px);
+    width: calc(100% - 30px);
     max-width: 80vw;
     margin: 100px auto 100px;
     height: auto;
@@ -2111,6 +2111,34 @@ section > div.sectionBoxed {
 }
 
 @media only screen and (max-width: 500px) {
+    .contCampo label.titleCampo {
+        position: absolute;
+        top: 0;
+        transform: translate(0, 23px);
+        left: 10px;
+        font-size: 13px;
+        color: #505559;
+        transition: .4s ease;
+        z-index: -1;
+        overflow: hidden;
+        width: 88%;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .contCampo {
+        padding: 15px 0;
+    }
+    form#form-contact {
+        overflow: hidden;
+        overflow-y: auto;
+        height: calc(100% - 75px);
+    }
+    .contCampo.W50 {
+        width: calc(100% - 0px);
+    }
+    .contCampo label.titleCampo span.contentText {
+        white-space: break-spaces;
+    }
 
     nav#nav {
         position: absolute;
@@ -2254,7 +2282,7 @@ footer.footer {
     opacity: .8;
 }
 
-.footer.dark a::after {
+.footer.dark .W33 a::after {
     content: '';
     position: absolute;
     width: 0;
