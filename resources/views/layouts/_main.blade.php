@@ -26,20 +26,31 @@
 
         gtag('config', 'UA-88173722-1');
     </script>
-
+    {{--
+          Software developed by
+          ╔════════════════════════════╗
+          ║  ╔══╗ ╔══╗ ╔  ╗ ╔══╗ ╔══╗  ║
+          ║  ║  ╗ ║ ╔╝ ║  ║ ║══╝ ║  ║  ║
+          ║  ╚══╝ ╚ ╚  ╚══╝ ╚    ╚══╝  ║
+          ║  ╔══╗ ╔══╗ ╔══╗ ═╦═  ╔══╗  ║
+          ║  ╠══╣ ║ ╔╝ ║     ║   ╠══╣  ║
+          ║  ╚  ╝ ╚ ╚  ╚══╝ ═╩═  ╚  ╝  ║
+          ╚════════════════════════════╝
+          Visit our website > arciait.com
+    --}}
 
 </head>
 
 
-<body class="body" id="body">
+<body class="body" id="body" onload="init();">
 <span class="mascaraBody"></span>
 <span class="mascaraHeader"></span>
 <header id="header" class="header">
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
             <a href="/">
-                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia">
-                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia">
+                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia" width="145" height="50">
+                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia" width="145" height="50">
             </a>
         </div>
         <nav id="nav" class="menu1 responsive1">
@@ -52,29 +63,29 @@
                         </span>
                         <span class="text"><p>Menú</p></span>
                     </span>
-                <span class="iconCorreo itemMenu">
-                        <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
+                <span class="itemMenu">
+                        <img src="{{asset(url('img/general/iconCorreo.svg'))}}" width="25" height="25">
                         <span class="text"><p>Envíanos un <br>Mensajes</p></span>
                     </span>
-                <span class="iconCell itemMenu">
-                        <img src="{{asset(url('img/general/iconCell.svg'))}}">
+                <span class="itemMenu">
+                        <img src="{{asset(url('img/general/iconCell.svg'))}}" width="25" height="25">
                         <span class="text"><p>Llámanos</p></span>
                     </span>
-                <span class="iconInstagram itemMenu">
-                        <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
+                {{--<span class="itemMenu">
+                        <img src="{{asset(url('img/general/iconInstagram.svg'))}}" width="25" height="25">
                         <span class="text"><p>Siguenos en <br> Instagram</p></span>
                     </span>
-                <span class="iconFacebook itemMenu">
-                        <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
+                <span class="itemMenu">
+                        <img src="{{asset(url('img/general/iconFacebook.svg'))}}" width="25" height="25">
                         <span class="text"><p>Siguenos en <br> Facebook</p></span>
-                    </span>
-                <span class="iconWhatsapp itemMenu">
-                        <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
+                    </span>--}}
+                <span class="itemMenu">
+                        <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}" width="25" height="25">
                         <span class="text"><p>Chatear</p></span>
                     </span>
             </div>
             <div class="fatherList">
-                <img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">
+                {{--<img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">--}}
                 <div class="content">
                     <div class="item menu">
                         <h2 class="small">Menú</h2>
@@ -153,7 +164,7 @@
                                     class="btnGeneral"
                                     onclick="contact_form_submit(this);"
                                     data-loading-text="<span class='spinner-grow spinner-grow-sm'
-                                    role='status' aria-hidden='true'></span> Creando...">Enviar Mensaje
+                                    role='status' aria-hidden='true'></span> Enviando...">Enviar Mensaje
                             </button>
                         </div>
                     </form>
@@ -165,12 +176,12 @@
                         <div>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+573188401450"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 318 840 1450</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 318 840 1450</p></span></a>
                         </div>
                         <div>
                             <label class="cargo">Product Owner</label>
                             <a class="hoverDesign" href="tel:+573004016445"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Freddy Guerrero</span>+57 300 401 6445</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Freddy Guerrero</span>+57 300 401 6445</p></span></a>
                         </div>
                         <br>
                         <span class="linea"></span>
@@ -178,16 +189,16 @@
                             <label for="">Chile</label>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+56981267473"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Joel Álvarez</span>+56 9 8126 7473</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Joel Álvarez</span>+56 9 8126 7473</p></span></a>
                         </div>
                         <div>
                             <label for="">Panamá</label>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+50763494449"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}"><span class="contentText"><p><span>Jonathan Guzmán</span>+507 6349 4449</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Jonathan Guzmán</span>+507 6349 4449</p></span></a>
                         </div>
                     </div>
-                    <div class="item instagramFeed">
+                    {{--<div class="item instagramFeed">
                         <h3 class="small" style="padding-bottom: 30px">Instagram</h3>
                         <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
 
@@ -195,7 +206,7 @@
                     <div class="item facebookFeed">
                         <h3 class="small" style="padding-bottom: 30px">Facebook</h3>
                         <div id="curator-feed-facebook-layout"><a href="https://curator.io" target="_blank" class="crt-logo crt-tag">Powered by Curator.io</a></div>
-                    </div>
+                    </div>--}}
                     <div class="item whatsappFeed">
                         <h2 class="small">Chatear</h2>
                         <form id="form-contact" class="item contactForm">
@@ -226,23 +237,23 @@
                                 <span class="text"><p>Menú</p></span>
                             </span>
                         <span class="iconCorreo itemMenuInt">
-                                <img src="{{asset(url('img/general/iconCorreo.svg'))}}">
+                                <img src="{{asset(url('img/general/iconCorreo.svg'))}}" width="25" height="25">
                                 <span class="text"><p>Envíanos un <br>Mensajes</p></span>
                             </span>
                         <span class="iconCell itemMenuInt">
-                                <img src="{{asset(url('img/general/iconCell.svg'))}}">
+                                <img src="{{asset(url('img/general/iconCell.svg'))}}" width="25" height="25">
                                 <span class="text"><p>Llámanos</p></span>
                             </span>
-                        <span class="iconInstagram itemMenuInt">
-                                <img src="{{asset(url('img/general/iconInstagram.svg'))}}">
+                        {{--<span class="iconInstagram itemMenuInt">
+                                <img src="{{asset(url('img/general/iconInstagram.svg'))}}" width="auto" height="25px">
                                 <span class="text"><p>Siguenos en <br> Instagram</p></span>
                             </span>
                         <span class="iconFacebook itemMenuInt">
-                                <img src="{{asset(url('img/general/iconFacebook.svg'))}}">
+                                <img src="{{asset(url('img/general/iconFacebook.svg'))}}" width="auto" height="25px">
                                 <span class="text"><p>Siguenos en <br> Facebook</p></span>
-                            </span>
+                            </span>--}}
                         <span class="iconWhatsapp itemMenuInt">
-                                <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}">
+                                <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}" width="25" height="25">
                                 <span class="text"><p>Chatea con <br>un asesor</p></span>
                             </span>
                     </div>
@@ -296,21 +307,11 @@
     integrity="sha512-IQLehpLoVS4fNzl7IfH8Iowfm5+RiMGtHykgZJl9AWMgqx0AmJ6cRWcB+GaGVtIsnC4voMfm8f2vwtY+6oPjpQ=="
     crossorigin="anonymous"
 ></script>
+{{--<script src="{{ asset('js/externalTools/ScrollMagic.js') }}"></script>
+<script src="{{ asset('js/externalTools/animation.gsap.js') }}"></script>--}}
+
+
 <script src="{{ asset('js/app.js') }}"></script>
 <script src="{{ asset('js/main.js') }}"></script>
-<script type="text/javascript">
-    /* curator-feed-default-feed-layout */
-    (function(){
-        var i, e, d = document, s = "script";i = d.createElement("script");i.async = 1;
-        i.src = "https://cdn.curator.io/published/0a0afd19-1696-451c-a466-35a6c4584aa8.js";
-        e = d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
-    })();
-    /* curator-feed-facebook-layout */
-    (function(){
-        var i, e, d = document, s = "script";i = d.createElement("script");i.async = 1;
-        i.src = "https://cdn.curator.io/published/9a2fb2d3-254a-48f1-b59b-f24b8e21f13d.js";
-        e = d.getElementsByTagName(s)[0];e.parentNode.insertBefore(i, e);
-    })();
-</script>
 @yield('scripts')
 </html>

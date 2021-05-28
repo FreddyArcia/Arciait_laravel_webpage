@@ -1,44 +1,7 @@
-function intro() {
-    const tl = gsap.timeline();
-        tl.to(".intro .text", { y: "0%", duration: .4, stagger: 0.25, ease: "ease"});
-    return tl;
-}
-
-function middle() {
-    const tl = gsap.timeline();
-        tl.to(".slider", { y: "-100%", duration: .6, delay: 1, ease: "ease"});
-        tl.to(".intro", { y: "-100%", duration: .4, ease: "ease"}, "-=.6");
-        tl.fromTo("#header", { opacity: 0 }, { opacity: 1, duration: .6 });
-        tl.fromTo(".contBullet", { opacity: 0 }, { opacity: 1, duration: .6 }, "-=.6");
-
-    return tl;
-    ;
-}
-
-function conclusión () {
-    const tl = gsap.timeline();
-    tl.fromTo( '#banner1capa1', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75});
-    tl.fromTo( '#banner1capa2', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(4.1%, -2.7%)', opacity: 1, duration: .75}, "-=.75");
-    tl.fromTo( '#banner1capa3', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(9.1%, -6%)', opacity: 1, duration: .75}, "-=.75");
-    tl.fromTo( '#banner1capa4', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0px, 0px)', opacity: 1, duration: .75}, "-=.35");
-    tl.fromTo( '#banner1capa5', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75}, "-=.25");
-    tl.fromTo( '#banner1capa6', {transform: 'translate(-100vw, 0px)', opacity: 0}, {transform: 'translate(0vw, 0px)', opacity: 1, duration: .75}, "-=.15");
-
-    tl.fromTo( '#banner1capa3', {transform: 'translate(9.1%, -6%)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.1");
-    tl.fromTo( '#banner1capa2', {transform: 'translate(4.1%, -2.7%)'}, {transform: 'translate(0px, 0px)', duration: 1}, "-=.9");
-    return tl;
-}
-
-// stitch them together in a master timeline...
-const introPage = gsap.timeline();
-introPage.add(intro())
-    .add(middle())
-    .add(conclusión())
-
+/*
 //macro
 const mousePad1 = document.querySelector('.mousePad1');
 const elementBase1 = document.querySelector('.elementBase1');
-
 //element by element
 const collectionItem1 = document.querySelector('.contBanner img');
 mousePad1.addEventListener('mousemove', (e) => {
@@ -58,8 +21,6 @@ mousePad1.addEventListener("mouseleave", (e) => {
     elementBase1.style.transition = "all 0.4s ease";
     elementBase1.style.transform = 'rotateY(0deg) rotateX(0deg)';
 });
-
-//Service
 //DS
 const mousePadService = document.querySelectorAll('.mousePadService');
 const mousePadService01 = document.querySelectorAll('.mousePadService01');
@@ -78,6 +39,11 @@ mousePadService.forEach((item, index) => {
         mousePadService03[index].style.transform = 'translate(0px)';
     });
 })
+*/
+
+//Service
+
+
 //Active menu services
 const activeDesarSodft = document.querySelector('.activeDesarSodft');
 const activeMarkDigit = document.querySelector('.activeMarkDigit');
@@ -122,10 +88,11 @@ function serviceMenu(i) {
     controllerService.style.transform = 'translateX(0vw)';
     bypassLighting(i);
     itemService[i].classList.add('active');
-    $('html,body').animate({
+/*    $('html,body').animate({
         scrollTop: ($("#section1").offset().top) - 30
-    });
+    });*/
 }
+
 //action click service
 const itemService = document.querySelectorAll('.contServices > .item');
 
@@ -232,7 +199,7 @@ let bullets;
 function agregaid() {
     $(secciones).each(function (i){
         $(secciones[i]).attr('id', 'section'+i);
-        $('.contBullet').append('<span class="bullet hoverDesign" id="Bsection'+i+'" onclick="actionBullet(this)"></span>');
+        $('.contBullet').append('<a href="#section'+i+'" class="bullet hoverDesign" id="Bsection'+i+'"></a>');
 
         bullets = $('.bullet');
 
@@ -240,7 +207,24 @@ function agregaid() {
             $(bullets[i]).addClass('active');
             $(secciones[i]).addClass('active');
         }
+
     });
+    let links = document.querySelectorAll("a");
+
+    for (const link of links) {
+        link.addEventListener("click", clickHandler);
+    }
+
+    function clickHandler(e) {
+        e.preventDefault();
+        const href = this.getAttribute("href");
+        const offsetTop = document.querySelector(href).offsetTop;
+
+        scroll({
+            top: offsetTop,
+            behavior: "smooth"
+        });
+    }
 }
 
 function activeSection(i) {
@@ -250,25 +234,17 @@ function activeSection(i) {
     $(bullets[i]).addClass('active');
 }
 
-function actionBullet(i){
-    let x = $(i).index();
-        goToSection(x);
-        $('#header').addClass('hidden');
-};
 
-function goToSection(id) {
-    $('html,body').animate({
-        scrollTop: ($("#section" + id).offset().top) - 30
-    });
-}
 
-function stikyHeader() {
-    if ($('#header').height() > 100) {
-        $('#header').addClass('transparent');
-    } else {
-        $('#header').removeClass('transparent');
-    }
-}
+
+
+/*function stikyHeader() {
+     if ($('#header').height() > 100) {
+         $('#header').addClass('transparent');
+     } else {
+         $('#header').removeClass('transparent');
+     }
+}*/
 
 //Animaciones
 
@@ -381,7 +357,6 @@ window.addEventListener("scroll", function(){
 
 $(document).ready(function () {
     responsive();
-    stikyHeader();
     agregaid();
     funcionCamaleonica();
 });
@@ -494,6 +469,4 @@ function generalActionsMenu(a, z) {
             });
         }
     })
-
-
 }

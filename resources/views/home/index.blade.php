@@ -12,27 +12,27 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 
 @endsection
 @section('hook-top')
-    <div class="intro" style="z-index: 999999">
-    <div class="intro-text">
-        <h1 class="hide big">
-            <span class="text" style="opacity: 0">Imaginamos</span>
-        </h1>
-        <h1 class="hide big">
-            <span class="text" style="opacity: 0">Diseñamos</span>
-        </h1>
-        <h1 class="hide big">
-            <span class="text" style="opacity: 0">Creamos</span>
-        </h1>
+    <div class="intro">
+        <div class="intro-text">
+            <h1 class="hide big">
+                <span class="text" style="opacity: 0">Imaginamos</span>
+            </h1>
+            <h1 class="hide big">
+                <span class="text" style="opacity: 0">Diseñamos</span>
+            </h1>
+            <h1 class="hide big">
+                <span class="text" style="opacity: 0">Creamos</span>
+            </h1>
+        </div>
     </div>
-</div>
-<span class="fondo01" style="background: url({{asset('/img/home/fondoBanner01.jpg')}})"></span>
 @endsection
 
 @section('content')
 
-    <section class="sectionFullWidth flexBoxCenterCenter noTransparent dark mousePad1 banner" style="min-height: 100vh;" rel="#26303b">
+    <section class="sectionFullWidth flexBoxCenterCenter noTransparent dark mousePad1 banner" style="min-height: 100vh; height: auto" rel="#26303b">
+        <span class="bodyBackground01" style="background: url({{asset('/img/home/fondoBanner01.jpg')}})"></span>
         <div class="sectionBoxed contSections">
-            <div class="row W100">
+            <div class="row W100" style="padding: 10vh 0;">
                 <div class="column W50 elementBase1" style="">
                     <h1 class="interElement1Z1 small"><span>Transformamos</span> </h1>
                     <h1 class="interElement1Z2 small"><b>ideas</b> en </h1>
@@ -41,20 +41,20 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                         herramientas con altos estándares de tecnología, las llevamos a la realidad en el menor tiempo posible.</p>
                     <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                 </div>
-                <div class="column W50" style="position: sticky;top: 20vh;z-index: 0;">
+                <div class="column W50">
                     <div class="contBanner" id="animateExampleDos">
-                        <img id="banner1capa1" src="{{asset(url('img/banner1/capa1.png'))}}" style="transform: translate(-100vw, 0vh);">
-                        <img id="banner1capa2" src="{{asset(url('img/banner1/capa2.png'))}}" style="transform: translate(-100vw, 0vh);">
-                        <img id="banner1capa3" src="{{asset(url('img/banner1/capa3.png'))}}" style="transform: translate(-100vw, 0vh);">
-                        <img id="banner1capa4" src="{{asset(url('img/banner1/capa4.png'))}}" style="transform: translate(-100vw, 0vh);">
-                        <img id="banner1capa5" src="{{asset(url('img/banner1/capa5.png'))}}" style="transform: translate(-100vw, 0vh);">
-                        <img id="banner1capa6" src="{{asset(url('img/banner1/capa6.png'))}}" style="transform: translate(0px, -100vh);">
+                        <img class="itemBanner" id="banner1capa1" src="{{asset(url('img/banner1/capa1.png'))}}" style="transform: translate(-100vw, 0vh);">
+                        <img class="itemBanner" id="banner1capa2" src="{{asset(url('img/banner1/capa2.png'))}}" style="transform: translate(-100vw, 0vh);">
+                        <img class="itemBanner" id="banner1capa3" src="{{asset(url('img/banner1/capa3.png'))}}" style="transform: translate(-100vw, 0vh);">
+                        <img class="itemBanner" id="banner1capa4" src="{{asset(url('img/banner1/capa4.png'))}}" style="transform: translate(-100vw, 0vh);">
+                        <img class="itemBanner" id="banner1capa5" src="{{asset(url('img/banner1/capa5.png'))}}" style="transform: translate(-100vw, 0vh);">
+                        <img class="itemBanner" id="banner1capa6" src="{{asset(url('img/banner1/capa6.png'))}}" style="transform: translate(0px, -100vh);">
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section class="sectionFullWidth flexBoxCenterCenter noTransparent dark services" rel="#26303b">
+    <section class="sectionFullWidth flexBoxCenterCenter noTransparent light services" rel="#f0f0f0">
         <div class="contSections W100">
             <div class="row W100 contServices">
                 <div class="column W50 item DW mousePadService">
@@ -181,15 +181,88 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
             </div>
         </div>
     </section>
-    <section class="sectionFullWidth flexBoxCenterCenter noTransparent process light" rel="#f0f0f0" style="min-height: 100vh">
-        <div class="row sectionBoxed W100">
-            <div class="column W40" style="vertical-align: middle;">
-                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
-                <p>
-                    Esta metodología te permite tener mayor control de tu proyecto. Con ella podrás contar con entregables parciales
-                    e interactuar paso a paso con el equipo asignado a tu proyecto, garantizando que el producto final es exactamente
-                    lo que esperabas y más.
-                </p>
+    <section class="sectionFullWidth noTransparent process light" rel="#f0f0f0" style="min-height: 400vh; position: relative;">
+        <div id="trigger" style="position: absolute; text-align: center; left: 30px; top: 0; width: 2px; height: 280vh;"></div>
+
+        <div id="triggerTxt1" style="position: absolute; text-align: center; left: 32px; top: 0; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt2" style="position: absolute; text-align: center; left: 34px; top: 20vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt3" style="position: absolute; text-align: center; left: 36px; top: 50vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt4" style="position: absolute; text-align: center; left: 38px; top: 80vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt5" style="position: absolute; text-align: center; left: 40px; top: 110vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt6" style="position: absolute; text-align: center; left: 42px; top: 140vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt7" style="position: absolute; text-align: center; left: 44px; top: 170vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt8" style="position: absolute; text-align: center; left: 46px; top: 200vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt9" style="position: absolute; text-align: center; left: 48px; top: 230vh; width: 2px; height: 10vh;"></div>
+
+
+
+
+
+
+        <div class="row sectionBoxed W100"  id="robotLottie">
+            <div class="column W40" style="vertical-align: middle;display: flex;justify-content: center;align-items: center;">
+                <duv class="item textBoxAnimate01">
+                    <div class="overlay"></div>
+                    <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
+                    <p>
+                        Esta metodología te permite tener mayor control de tu proyecto. Con ella podrás contar con entregables parciales
+                        e interactuar paso a paso con el equipo asignado a tu proyecto, garantizando que el producto final es exactamente
+                        lo que esperabas y más.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate02" id=""  style="text-align: right">
+                    <h4><span style="font-size: 1em">Planeación</span></h4>
+                    <p>
+                        Escuchamos el requerimiento, Analizamos y te guiamos en los mejor camino presentado varias alternativas.
+                    </p>
+                </duv>
+
+                <duv class="item textBoxAnimate03">
+                    <h4><span style="font-size: 1em">Diseño</span></h4>
+                    <p>
+                        Un diseño UX objetivo, bien estructurado y sercano a tu modelo de negocio.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate04" style="text-align: right">
+                    <h4><span style="font-size: 1em">Desarrollo</span></h4>
+                    <p>
+                        Ponemos tu desarrollo en manos de expertos.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate05">
+                    <h4><span style="font-size: 1em">Pruebas</span></h4>
+                    <p>
+                        El proseso de QA es lo más importante del proseso, en este momento, nuestro
+                        equipo valida que todo funcione a la perfección
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate06" style="text-align: right">
+                    <h4><span style="font-size: 1em">Despliegue</span></h4>
+                    <p>
+                        Una vez terminado el proseso de pruebas, desplegamos el desarrollo en un habiente de peubas,
+                        esto ayuda a que el usuario final, hasta que estás listo.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate07">
+                    <h4><span style="font-size: 1em">Evaluación</span></h4>
+                    <p>
+                        En este proseso evaluamos las funciones basados en el modelo de negocio.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate08"style="text-align: right">
+                    <h4><span style="font-size: 1em">Producción</span></h4>
+                    <p>
+                        Es hora de pasar a productivo en con este paso, ya estamos listos para el el cliente pueda
+                        disfrutar de un producto único y 100% diseñado para mostrar las bondades de tu modeto de negocio.
+                    </p>
+                </duv>
+                <duv class="item textBoxAnimate09" style="text-align: center">
+                    <h3><span style="font-size: 1em">Estamos listos para empezar!!!</span></h3>
+                    <p>
+                        <a class="btnGeneral interElement1Z4 activeContactForm" style="color: #ffffff">Contáctanos</a>
+                    </p>
+                </duv>
+
             </div>
             <div class="column W60" style="vertical-align: middle;">
                 <div class="graphicMS">
@@ -203,15 +276,12 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                         <span class="diseno written"><h3>Diseño</h3></span>
                     </div>
                     <div class="contMask">
-                        <img src="{{asset('img/home/iconMS-01.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-02.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-03.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-04.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-05.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-06.png')}}" alt="">
-                        <img src="{{asset('img/home/iconMS-07.png')}}" alt="">
+                        <div id="animation_container" style=" width:960px; height:960px">
+                            <canvas id="canvas" width="960" height="960" style="position: absolute; display: block; background-color:rgba(37, 37, 38, 0.00);"></canvas>
+                            <div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:0; height:0; position: absolute; left: 0px; top: 0px; display: block;">
+                            </div>
+                        </div>
                     </div>
-                    <img src="{{asset('img/home/iconMS.png')}}" alt="">
                 </div>
             </div>
         </div>
@@ -222,21 +292,36 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                 <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Algunos</span><span style="font-size: 1em">casos de éxito</span></h2>
                 <div class="contLogoClients">
                     <span class="contLineLogo">
-                       <a href="https://eventosyferias.lasalle.edu.co/" target="_blank"><img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Univercidad de Lasalle"></a>
-                       <a href="https://www.rolostudios.com/" target="_blank"><img src="{{asset('img/clientes/logoRoloStudios.png')}}" alt="RoloStudios USA"></a>
-                       <a href="https://multisprachen.com/" target="_blank"><img src="{{asset('img/clientes/logoMultiSpracheng.png')}}" alt="Multisprachen"></a>
-                       <a href="https://ofertshop.co/" target="_blank"><img src="{{asset('img/clientes/logoClubOfertShop.png')}}" alt="Club OfertShop"></a>
-                       <a href="https://fmhub4u.com/" target="_blank"><img src="{{asset('img/clientes/logoFMHUB4U.png')}}" alt="FMHUB4U"></a>
-                       <a href="https://cooinpaz.com/" target="_blank"><img src="{{asset('img/clientes/logoCooinpaz.png')}}" alt="Cooinpaz"></a>
-                       <a href="https://creartemarket.com/" target="_blank"><img src="{{asset('img/clientes/logoCrearte.png')}}" alt="Crearte Market"></a>
-                       <a href="https://www.prelegalassist.com/" target="_blank"><img src="{{asset('img/clientes/logoPrelegalAssist.png')}}" alt="Univercidad de Lasalle"></a>
-                       <a href="https://tienda.lasalle.edu.co/" target="_blank"><img src="{{asset('img/clientes/logoTiendaUniSalle.png')}}" alt="Tienda Unisalle"></a>
-                       <a href="https://eucarboncolombia.com/" target="_blank"><img src="{{asset('img/clientes/logoEucarbon.png')}}" alt="Eucarbon colombia"></a>
-                       <a href="https://inventivaaudiovisual.com/" target="_blank"><img src="{{asset('img/clientes/logoInventivaAudiovisual.png')}}" alt="Inventiva audiovisual"></a>
-                       <a href="https://distrivelez.com.co/" target="_blank"><img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="DistriVelez"></a>
-                       <a href="https://artegelitalia.com.co/" target="_blank"><img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Artegel Italia"></a>
-                       <a href="https://blips.com.co/" target="_blank"><img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Blips"></a>
-                       <a href="https://bellnut.com/" target="_blank"><img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips"></a>
+                       <a href="https://eventosyferias.lasalle.edu.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Univercidad de Lasalle" width="220" height="220"></a>
+                       <a href="https://www.rolostudios.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoRoloStudios.png')}}" alt="RoloStudios USA" width="220" height="220"></a>
+                       <a href="https://multisprachen.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoMultiSpracheng.png')}}" alt="Multisprachen" width="220" height="220"></a>
+                       <a href="https://ofertshop.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoClubOfertShop.png')}}" alt="Club OfertShop" width="220" height="220"></a>
+                       <a href="https://fmhub4u.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoFMHUB4U.png')}}" alt="FMHUB4U" width="220" height="220"></a>
+                       <a href="https://cooinpaz.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoCooinpaz.png')}}" alt="Cooinpaz" width="220" height="220"></a>
+                       <a href="https://creartemarket.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoCrearte.png')}}" alt="Crearte Market" width="220" height="220"></a>
+                       <a href="https://www.prelegalassist.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoPrelegalAssist.png')}}" alt="Univercidad de Lasalle" width="220" height="220"></a>
+                       <a href="https://tienda.lasalle.edu.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoTiendaUniSalle.png')}}" alt="Tienda Unisalle" width="220" height="220"></a>
+                       <a href="https://eucarboncolombia.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoEucarbon.png')}}" alt="Eucarbon colombia" width="220" height="220"></a>
+                       <a href="https://inventivaaudiovisual.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoInventivaAudiovisual.png')}}" alt="Inventiva audiovisual" width="220" height="220"></a>
+                       <a href="https://distrivelez.com.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="DistriVelez" width="220" height="220"></a>
+                       <a href="https://artegelitalia.com.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Artegel Italia" width="220" height="220"></a>
+                       <a href="https://blips.com.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Blips" width="220" height="220"></a>
+                       <a href="https://bellnut.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips" width="220" height="220"></a>
                     </span>
                 </div>
             </div>
@@ -253,5 +338,8 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 
 @section('scripts')
 <script src="{{asset('js/views/home/home.js')}}" type="text/javascript"></script>
+<script src="{{asset('js/animate/createjs.min.js')}}" type="text/javascript"></script>
+<script async src="{{asset('js/animate/scrum/scrum.js')}}" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.0/ScrollTrigger.min.js"></script>
 @endsection
 

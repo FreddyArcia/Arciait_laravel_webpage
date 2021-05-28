@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap&subset=latin-ext');
 @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
 @import "~jquery-confirm/dist/jquery-confirm.min.css";
-*{box-sizing: border-box;list-style: none;font-style: unset;outline-style: none;font-family: Poppins, sans-serif;text-decoration: none;margin:0;padding: 0;border-width: 0;line-height: 1.1;font-size: 100%;font: inherit;vertical-align: baseline;}
-body{width: 100%;display: block;position: relative;font-family:Poppins, sans-serif;overflow-x: hidden;transition: background-color .5s ease;}
+*{box-sizing: border-box;list-style: none;outline-style: none;font-family: Poppins, sans-serif;text-decoration: none;margin:0;padding: 0;border-width: 0;line-height: 1.1;font-size: 100%;vertical-align: baseline;}
+body{width: 100%;display: block;position: relative;font-family:Poppins, sans-serif;/*overflow-x: hidden;*/transition: background-color .5s ease;}
 section{background: transparent;}
-html {-webkit-text-size-adjust: 100%;}
+html {-webkit-text-size-adjust: 100%; overflow-x: hidden}
 div{position: relative; z-index: 1;}
 hr {box-sizing: content-box; height: 0; overflow: visible;}
 pre {font-family: monospace, monospace; font-size: 1em; }
 a {background-color: transparent;text-decoration: none;display: block;}
-abbr[title] {border-bottom: none; text-decoration: underline; text-decoration: underline dotted; }
+abbr[title] {border-bottom: none; text-decoration: underline; }
 b, strong {font-weight: 800;}
 code, kbd, samp {font-family: monospace, monospace; font-size: 1em; }
 small {font-size: 80%;}
@@ -88,7 +88,7 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     position: relative;
     width: calc(100% - 30px);
     max-width: 80vw;
-    margin: 100px auto 100px;
+    margin: 0 auto 0;
     height: auto;
 }
 .sectionFullWidth{
@@ -265,7 +265,6 @@ div.displayFlexFullS{width: 100%;min-height: 100vh;}
     transition: .4s ease;
     box-shadow: 0 0 0 rgba(0,0,0,.1);
     border-radius: 5px;
-    cursor: pointer;
 }
 .DW a.btnGeneral.interElement1Z4.activeContactForm, .MD a.btnGeneral.interElement1Z4.activeContactForm, .DG a.btnGeneral.interElement1Z4.activeContactForm {
     background: #fff;
@@ -420,9 +419,9 @@ span.checkbox::after, span.checkbox::before {
     position: relative;
     margin: 15px 0;
 }
-a.hoverDesign {
+/*a.hoverDesign {
     padding: 5px 20px;
-}
+}*/
 
 body.dark .jconfirm .jconfirm-box {
     background: var(--colorTemeDarkGray2);
@@ -564,7 +563,7 @@ p span, p a {
     width: calc(100%);
     height: 50px;
     background: transparent;
-    border-top: 0px solid transparent;
+    border-top: 0 solid transparent;
     border-bottom: 60px solid var(--colorTemeDarkGray2);
     border-left: 60px solid var(--colorTemeDarkGray2);
     border-right: 60px solid var(--colorTemeDarkGray2);
@@ -694,7 +693,7 @@ span#fondoHeader {
 nav#nav {
     position: absolute;
     width: calc(100% + 60px);
-    max-width: 600px;
+    max-width: 550px;
     height: auto;
     top: -20px;
     left: -30px;
@@ -841,7 +840,7 @@ nav#nav span.text {
 .fatherList {
     background: #f5f5f5;
     width: calc(100%);
-    height: calc(100vh - 60px);
+    height: calc(100vh - 45px);
     transform: translate(0, -100vh);
     position: relative;
     top: -25px;
@@ -920,7 +919,7 @@ nav#nav.active .contIconMenu > span.iconBurger ~ span {
     top: 0;
     left: 4px;
     width: 100%;
-    height: 0%;
+    height: 0;
     opacity: 0;
     transition: transform .5s cubic-bezier(0.75, -0.9, 0.23, 2.1), opacity .5s ease, height .4s ease;
     transform: skew(0deg, 5deg);
@@ -1020,6 +1019,8 @@ nav#nav .contMenuInter .contIconMenu {
     transform: translate(0px, 0px);
     height: auto;
     font-size: 0;
+    display: flex;
+    flex-flow: wrap;
 }
 nav#nav .contMenuInter .contIconMenu span span.text,
 nav#nav .contMenuInter .contIconMenu span.iconBurger span.text,
@@ -1046,6 +1047,7 @@ nav#nav .contMenuInter .contIconMenu > span.iconBurger ~ span {
     min-width: initial;
     background: rgba(250,250,250,.8);
     overflow: inherit;
+    flex: 25%;
 }
 nav#nav .contMenuInter .contIconMenu > span > img {
     display: block;
@@ -1197,17 +1199,13 @@ span.linea {
 
 }
 
-
-
-
-
 /*----------------Home------------------*/
-span.fondo01 {
+span.bodyBackground01 {
     width: 100%;
     position: absolute;
     top: 0;
     left: 0;
-    height: 100vh;
+    height: 100%;
     z-index: -10;
     opacity: .1;
 }
@@ -1659,6 +1657,37 @@ section > div.sectionBoxed {
     position: absolute;
     transform: translate(-16vw, 2vw);
 }
+div#robotLottie {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+ }
+div#robotLottie > div {
+    flex-flow: wrap;
+}
+div#robotLottie .item {
+    width: 100%;
+    flex:100%;
+}
+div#robotLottie .item.textBoxAnimate01 {
+    display: block;
+    transition: .1s linear;
+    position: absolute;
+}
+div#robotLottie p {
+    width: calc(100% - 30px); margin: auto;
+}
+div#robotLottie h3 {
+    margin: 30px auto 15px;
+    width: calc(100% - 30px);
+}
+div#robotLottie h4 {
+    margin: 15px auto 7px; font-weight: 900;
+    width: calc(100% - 30px);
+}
 .contMask {
     position: absolute;
     z-index: 0;
@@ -1668,67 +1697,25 @@ section > div.sectionBoxed {
     justify-content: center;
     align-items: center;
 }
+.contMask div#animation_container {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contMask div#animation_container canvas#canvas {
+    width: 90% !important;
+    height: auto !important;
+}
+
+
+
+
 .contMask img, span.planeacion, span.diseno, span.desarollo, span.pruebas, span.desplegar, span.evaluacion, span.productivo {
-    opacity: 0;
-    animation-duration: 12s !important;
-    animation-iteration-count: infinite !important;;
+    opacity: 1;
 }
-.contMask img:nth-child(1), span.planeacion {
-    animation: fade-inA ease;
-}
-.contMask img:nth-child(2), span.diseno {
-    animation: fade-inB ease;
-}
-.contMask img:nth-child(3), span.desarollo {
-    animation: fade-inC ease;
-}
-.contMask img:nth-child(4), span.pruebas {
-    animation: fade-inD ease;
-}
-.contMask img:nth-child(5), span.desplegar {
-    animation: fade-inE ease;
-}
-.contMask img:nth-child(6), span.evaluacion {
-    animation: fade-inF ease;
-}
-.contMask img:nth-child(7), span.productivo {
-    animation: fade-inG ease;
-}
-@keyframes fade-inA {
-    0% {opacity: 0;}
-    10%, 20%, 30% {opacity: 1;}
-    40%, 50%, 60%, 70%, 80%, 90%, 100% {opacity: 0;}
-}
-@keyframes fade-inB {
-    0%, 10% {opacity: 0;}
-    20%, 30%, 40% {opacity: 1;}
-    50%, 60%, 70%, 80%, 90%, 100% {opacity: 0;}
-}
-@keyframes fade-inC {
-    0%, 10%, 20% {opacity: 0;}
-    30%, 40%, 50% {opacity: 1;}
-    60%, 70%, 80%, 90%, 100% {opacity: 0;}
-}
-@keyframes fade-inD {
-    0%, 10%, 20%, 30% {opacity: 0;}
-    40%, 50%, 60% {opacity: 1;}
-    70%, 80%, 90%, 100% {opacity: 0;}
-}
-@keyframes fade-inE {
-    0%, 10%, 20%, 30%, 40% {opacity: 0;}
-    50%, 60%, 70%, 80% {opacity: 1;}
-    80%, 90%, 100% {opacity: 0;}
-}
-@keyframes fade-inF {
-    0%, 10%, 20%, 30%, 40%, 50% {opacity: 0;}
-    60%, 70%, 80% {opacity: 1;}
-    90%, 100% {opacity: 0;}
-}
-@keyframes fade-inG {
-    0%, 10%, 20%, 30%, 40%, 50%, 60% {opacity: 0;}
-    70%, 80%, 90% {opacity: 1;}
-    100% {opacity: 0;}
-}
+
 
 
 .AW .textBox p, .AW .textBox h2 {
@@ -1787,9 +1774,12 @@ section > div.sectionBoxed {
     .header .contMenu {
         max-width: 450px;
     }
-    span.fondo01 {
+    span.bodyBackground01 {
         height: 130vh;
         background-size: cover !important;
+    }
+    .contServices {
+        min-height: 1150px;
     }
     .contServices > .item {
         overflow: hidden;
@@ -1915,7 +1905,6 @@ section > div.sectionBoxed {
         padding: 4px 14px 4px 14px;
     }
 }
-
 @media only screen and (max-width: 900px) {
     .column.W33 {
         width: calc(50% - 3px);
@@ -2046,8 +2035,6 @@ section > div.sectionBoxed {
         transform: translate(40vw, 7vw);
     }
 }
-
-
 @media only screen and (max-width: 600px) {
     .column.W33 {
         width: calc(100%);
@@ -2109,7 +2096,6 @@ section > div.sectionBoxed {
         bottom: 5vh;
     }
 }
-
 @media only screen and (max-width: 500px) {
     .contCampo label.titleCampo {
         position: absolute;
@@ -2201,7 +2187,7 @@ section > div.sectionBoxed {
         font-size: 8.3vw;
     }
     .fatherList .item h3.small {
-        padding-bottom: 0px !important;
+        padding-bottom: 0 !important;
         margin-top: 0;
         margin-bottom: 15px;
         font-size: 6vw;
@@ -2232,8 +2218,6 @@ button.crt-panel-next.crt-panel-arrow {
         top: -6vw;
     }
 }
-
-
 section.footer {
     background: var(--colorTemeDarkGray2);
     position: fixed;
@@ -2297,14 +2281,8 @@ footer.footer {
 }
 
 
-
-
-
-
-
-
 /*Element Animated*/
-.elementBase1, elementBase2, elementBase3, elementBase4, elementBase5, .elementBase6, elementBase7, elementBase8, elementBase9, elementBase10 {
+.elementBase1, .elementBase2, .elementBase3, .elementBase4, .elementBase5, .elementBase6, .elementBase7, .elementBase8, .elementBase9, .elementBase10 {
     transform-style: preserve-3d;
 }
 .interElement1Z1, .interElement1Z2, .interElement1Z3, .interElement1Z4 {
@@ -2351,8 +2329,8 @@ h1.hide.big span.text {
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
-    z-index: 999;
+    height: 200%;
+    z-index: 9999;
     transform: translateY(100%);
 }
 
@@ -2370,4 +2348,9 @@ h1.hide.big span.text {
     display: inline-block;
     line-height: 1.25;
     margin: 0;
+}
+
+
+.gsap-marker-scroller-end, .gsap-marker-scroller-start {
+    top: 40vh !important;
 }

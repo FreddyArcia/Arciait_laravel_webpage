@@ -4,9 +4,18 @@ window.axios = require('axios');
 window.axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 require('jquery-validation');
 require('jquery-confirm');
+
+
+require('./modules/intro');
+
 window.baseUrl = document.getElementsByTagName('base')[0].href;
 window.form = undefined;
 window.objValidator = undefined;
+//Intro
+
+window.intro.introAction();
+
+
 (function ($) {
     "use strict";
     $.fn.button = function (action) {
@@ -116,3 +125,6 @@ window.objValidator = undefined;
         });
     }
 }(jQuery));
+
+
+
