@@ -1929,6 +1929,31 @@ div#robotLottie h4 {
     }
 }
 @media only screen and (max-width: 900px) {
+    div#robotLottie {
+        height: 100vh;
+        flex-flow: column;
+        justify-content: flex-start;
+        top: 10vh;
+        padding: 5vh 0 !important;
+    }
+    .process .column.W60 {
+        margin-top: -5vh;
+    }
+    /*div#robotLottie > div {
+        flex-flow: wrap;
+        height: 40vh;
+        padding: 0;
+        margin: 0;
+    }*/
+    div#robotLottie > div.column.W40 {
+        padding-top: 5vh;
+        z-index: 9;
+    }
+    .contMask div#animation_container canvas#canvas {
+        width: 80% !important;
+        height: auto !important;
+    }
+
     .column.W33 {
         width: calc(50% - 3px);
     }
@@ -1949,9 +1974,12 @@ div#robotLottie h4 {
     /*temporal*/
     .column.W50.elementBase1 {
         zoom: 1;
-        width: calc(100% - 30px);
+        width: calc(100% - 60px);
         display: block;
         margin: auto;
+    }
+    .header .contMenu {
+        width: calc(100% - 30px);
     }
     .banner .column.W50 {
         max-width: 500px;
@@ -1983,7 +2011,7 @@ div#robotLottie h4 {
         font-size: 2vw;
     }
     .contSmallTitle {
-         top: -4vw;
+         top: -7vw;
     }
 
 
@@ -2040,10 +2068,10 @@ div#robotLottie h4 {
         transform: translate(-15vw, -25vw);
     }
     .graphicMS span.pruebas {
-        transform: translate(-10vw, 10vw);
+        transform: translate(-12vw, 10vw);
     }
     .graphicMS span.desarollo {
-        transform: translate(14vw, 24vw);
+        transform: translate(11vw, 21vw);
     }
     .graphicMS span.productivo {
         transform: translate(-26vw, 6vw);
@@ -2052,10 +2080,10 @@ div#robotLottie h4 {
         transform: translate(-40.5vw, -10vw);
     }
     .graphicMS span.planeacion {
-        transform: translate(14vw, -7vw);
+        transform: translate(12vw, -9vw);
     }
     .graphicMS span.diseno {
-        transform: translate(40vw, 7vw);
+        transform: translate(35vw, 7vw);
     }
 }
 @media only screen and (max-width: 600px) {
@@ -2074,6 +2102,9 @@ div#robotLottie h4 {
         width: 100%;
         max-width: 400px;
         display: block;
+    }
+    div#robotLottie h2 {
+        width: calc(100% - 30px);
         margin: auto;
     }
     li, span, label, p, a {
@@ -2083,14 +2114,26 @@ div#robotLottie h4 {
         font-size: 2.3vw;
         margin: 0;
     }
+    .contServices {
+        min-height: 750px;
+    }
+    .graphicMS span.desarollo {
+        transform: translate(9vw, 18vw);
+    }
+    .graphicMS span.pruebas {
+        transform: translate(-14vw, 8vw);
+    }
+    .graphicMS span.desplegar {
+        transform: translate(-16vw, -23vw);
+    }
     .graphicMS span.diseno {
-        transform: translate(33vw, 7vw);
+        transform: translate(30vw, 5vw);
     }
     .graphicMS span.evaluacion {
-        transform: translate(-35.5vw, -10vw);
+        transform: translate(-37.5vw, -10vw);
     }
     .graphicMS span.planeacion {
-        transform: translate(14vw, -8vw);
+        transform: translate(10vw, -9vw);
     }
     .graphicMS span.productivo {
         transform: translate(-23vw, 4vw);
@@ -2176,11 +2219,14 @@ div#robotLottie h4 {
         display: flex;
         justify-content: flex-start;
         align-items: center;
-        padding: 0 20px;
+        padding: 0 30px;
     }
     nav#nav .contIconMenu > span {
         height: 18px;
-        min-width: 40px;
+        min-width: 50px;
+    }
+    nav#nav .contIconMenu > span:nth-child(2) {
+        display: none;
     }
     .contIconMenu > span.iconBurger span.icon {
         width: 18px;
