@@ -185,14 +185,14 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
         <div id="trigger" style="position: absolute; text-align: center; left: 35px; top: 0; width: 5px; height: 280vh;"></div>
 
         <div id="triggerTxt1" style="position: absolute; text-align: center; left: 32px; top: 0; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt2" style="position: absolute; text-align: center; left: 34px; top: 20vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt3" style="position: absolute; text-align: center; left: 36px; top: 50vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt4" style="position: absolute; text-align: center; left: 38px; top: 80vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt5" style="position: absolute; text-align: center; left: 40px; top: 110vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt6" style="position: absolute; text-align: center; left: 42px; top: 140vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt7" style="position: absolute; text-align: center; left: 44px; top: 170vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt8" style="position: absolute; text-align: center; left: 46px; top: 200vh; width: 2px; height: 10vh;"></div>
-        <div id="triggerTxt9" style="position: absolute; text-align: center; left: 48px; top: 230vh; width: 2px; height: 10vh;"></div>
+        <div id="triggerTxt2" style="position: absolute; text-align: center; left: 34px; top: 20vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt3" style="position: absolute; text-align: center; left: 36px; top: 50vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt4" style="position: absolute; text-align: center; left: 38px; top: 80vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt5" style="position: absolute; text-align: center; left: 40px; top: 110vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt6" style="position: absolute; text-align: center; left: 42px; top: 140vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt7" style="position: absolute; text-align: center; left: 44px; top: 170vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt8" style="position: absolute; text-align: center; left: 46px; top: 200vh; width: 2px; height: 20vh;"></div>
+        <div id="triggerTxt9" style="position: absolute; text-align: center; left: 48px; top: 230vh; width: 2px; height: 20vh;"></div>
 
 
 
@@ -200,7 +200,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 
 
         <div class="row sectionBoxed W100"  id="robotLottie">
-            <div class="column W40" style="vertical-align: middle;display: flex;justify-content: center;align-items: center;">
+            <div class="column W40" style="vertical-align: middle; display: inline-flex;justify-content: center;align-items: center;">
                 <duv class="item">
                     <div class="overlay"></div>
                     <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
