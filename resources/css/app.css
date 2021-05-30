@@ -50,7 +50,7 @@ template {display: none;}
 }
 
 .written {
-    font-family: 'Pacifico', cursive;
+    font-family: 'Pacifico', cursive !important;
 }
 
 div.displayFlexFullS{width: 100%;min-height: 100vh;}

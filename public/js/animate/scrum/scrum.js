@@ -341,8 +341,8 @@
         color: "#252526",
         opacity: 0.00,
         manifest: [
-            {src:"img/animate/scrum/scrum_atlas_1.png", id:"scrum_atlas_1"},
-            {src:"img/animate/scrum/scrum_atlas_2.png", id:"scrum_atlas_2"}
+            {src:"/img/animate/scrum/scrum_atlas_1.png", id:"scrum_atlas_1"},
+            {src:"/img/animate/scrum/scrum_atlas_2.png", id:"scrum_atlas_2"}
         ],
         preloads: []
     };
@@ -654,5 +654,6 @@ function handleComplete(evt,comp) {
         ScrollTrigger.refresh();
     });
 }
+
 
 
