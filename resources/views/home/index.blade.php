@@ -182,7 +182,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
         </div>
     </section>
     <section class="sectionFullWidth noTransparent process light" rel="#f0f0f0" style="min-height: 400vh; position: relative;">
-        <div id="trigger" style="position: absolute; text-align: center; left: 30px; top: 0; width: 2px; height: 280vh;"></div>
+        <div id="trigger" style="position: absolute; text-align: center; left: 35px; top: 0; width: 5px; height: 280vh;"></div>
 
         <div id="triggerTxt1" style="position: absolute; text-align: center; left: 32px; top: 0; width: 2px; height: 10vh;"></div>
         <div id="triggerTxt2" style="position: absolute; text-align: center; left: 34px; top: 20vh; width: 2px; height: 10vh;"></div>
@@ -201,7 +201,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 
         <div class="row sectionBoxed W100"  id="robotLottie">
             <div class="column W40" style="vertical-align: middle;display: flex;justify-content: center;align-items: center;">
-                <duv class="item textBoxAnimate01">
+                <duv class="item">
                     <div class="overlay"></div>
                     <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Metodología</span><span style="font-size: 1em">ágil scrum</span></h2>
                     <p>
@@ -210,53 +210,53 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                         lo que esperabas y más.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate02" id=""  style="text-align: right">
+                <duv class="item" id=""  style="text-align: right; display: none">
                     <h4><span style="font-size: 1em">Planeación</span></h4>
                     <p>
                         Escuchamos el requerimiento, Analizamos y te guiamos en los mejor camino presentado varias alternativas.
                     </p>
                 </duv>
 
-                <duv class="item textBoxAnimate03">
+                <duv class="item " style="display: none">
                     <h4><span style="font-size: 1em">Diseño</span></h4>
                     <p>
                         Un diseño UX objetivo, bien estructurado y sercano a tu modelo de negocio.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate04" style="text-align: right">
+                <duv class="item " style="text-align: right; display: none">
                     <h4><span style="font-size: 1em">Desarrollo</span></h4>
                     <p>
                         Ponemos tu desarrollo en manos de expertos.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate05">
+                <duv class="item " style="display: none">
                     <h4><span style="font-size: 1em">Pruebas</span></h4>
                     <p>
                         El proseso de QA es lo más importante del proseso, en este momento, nuestro
                         equipo valida que todo funcione a la perfección
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate06" style="text-align: right">
+                <duv class="item " style="text-align: right; display: none">
                     <h4><span style="font-size: 1em">Despliegue</span></h4>
                     <p>
                         Una vez terminado el proseso de pruebas, desplegamos el desarrollo en un habiente de peubas,
                         esto ayuda a que el usuario final, hasta que estás listo.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate07">
+                <duv class="item " style="display: none">
                     <h4><span style="font-size: 1em">Evaluación</span></h4>
                     <p>
                         En este proseso evaluamos las funciones basados en el modelo de negocio.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate08"style="text-align: right">
+                <duv class="item "style="text-align: right; display: none">
                     <h4><span style="font-size: 1em">Producción</span></h4>
                     <p>
                         Es hora de pasar a productivo en con este paso, ya estamos listos para el el cliente pueda
                         disfrutar de un producto único y 100% diseñado para mostrar las bondades de tu modeto de negocio.
                     </p>
                 </duv>
-                <duv class="item textBoxAnimate09" style="text-align: center">
+                <duv class="item textBoxAnimate09" style="text-align: left">
                     <h3><span style="font-size: 1em">Estamos listos para empezar!!!</span></h3>
                     <p>
                         <a class="btnGeneral interElement1Z4 activeContactForm" style="color: #ffffff">Contáctanos</a>
@@ -267,13 +267,13 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
             <div class="column W60" style="vertical-align: middle;">
                 <div class="graphicMS">
                     <div class="pointOut">
-                        <span class="desplegar written"><h3>Despliegue</h3></span>
-                        <span class="pruebas written"><h3>Pruebas</h3></span>
-                        <span class="desarollo written"><h3>Desarrollo</h3></span>
-                        <span class="productivo written"><h3>Producción</h3></span>
-                        <span class="evaluacion written"><h3>Evaluación</h3></span>
-                        <span class="planeacion written"><h3>Planeación</h3></span>
-                        <span class="diseno written"><h3>Diseño</h3></span>
+                        <span class="desplegar written textBoxAnimate06"><h3>Despliegue</h3></span>
+                        <span class="pruebas written textBoxAnimate05"><h3>Pruebas</h3></span>
+                        <span class="desarollo written textBoxAnimate04"><h3>Desarrollo</h3></span>
+                        <span class="productivo written textBoxAnimate08"><h3>Producción</h3></span>
+                        <span class="evaluacion written textBoxAnimate07"><h3>Evaluación</h3></span>
+                        <span class="planeacion written textBoxAnimate02"><h3>Planeación</h3></span>
+                        <span class="diseno written textBoxAnimate03"><h3>Diseño</h3></span>
                     </div>
                     <div class="contMask">
                         <div id="animation_container" style=" width:960px; height:960px">

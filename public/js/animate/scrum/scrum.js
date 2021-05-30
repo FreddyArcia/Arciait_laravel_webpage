@@ -515,6 +515,7 @@ function handleComplete(evt,comp) {
     ScrollTrigger.create({
         trigger: "#trigger",
         scrub: false, pin: true,
+        mark:true,
         onUpdate: function(self) {
             var progress = self.progress;
             var frame = Math.floor(progress * totalTime);
@@ -528,7 +529,7 @@ function handleComplete(evt,comp) {
     gsap.to(textBoxAnimate01, {
         scrollTrigger: {
             trigger: "#triggerTxt2",
-            scrub: true, pin: true,
+            scrub: true, pin: true,mark:true,
         },
         alpha: 0, x: -100
     });
@@ -536,16 +537,16 @@ function handleComplete(evt,comp) {
     gsap.from(textBoxAnimate02, {
         scrollTrigger:{
             trigger: '#triggerTxt2',
-            scrub: true, pin: true,
+            scrub: true, pin: true,mark:true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
     gsap.to(textBoxAnimate02, {
         scrollTrigger:{
-            trigger: '#triggerTxt5',
-            scrub: true, pin: true,
+            trigger: '#triggerTxt4',
+            scrub: true, pin: true
         },
-        alpha:0, y:-100, x:100, height: 0
+        alpha:0, y:-100, height: 0
     });
     const textBoxAnimate03 = document.querySelector('.textBoxAnimate03');
     gsap.from(textBoxAnimate03, {
@@ -553,14 +554,14 @@ function handleComplete(evt,comp) {
             trigger: '#triggerTxt3',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
     gsap.to(textBoxAnimate03, {
         scrollTrigger:{
-            trigger: '#triggerTxt6',
+            trigger: '#triggerTxt5',
             scrub: true, pin: true,
         },
-        alpha:0, y:-100, x:100, height: 0
+        alpha:0, y:-100, height: 0
     });
 
     const textBoxAnimate04 = document.querySelector('.textBoxAnimate04');
@@ -569,14 +570,14 @@ function handleComplete(evt,comp) {
             trigger: '#triggerTxt4',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
     gsap.to(textBoxAnimate04, {
         scrollTrigger:{
-            trigger: '#triggerTxt7',
+            trigger: '#triggerTxt6',
             scrub: true, pin: true,
         },
-        alpha:0, y:-100, x:100, height: 0
+        alpha:0, y:-100, height: 0
     });
 
     const textBoxAnimate05 = document.querySelector('.textBoxAnimate05');
@@ -585,14 +586,14 @@ function handleComplete(evt,comp) {
             trigger: '#triggerTxt5',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
     gsap.to(textBoxAnimate05, {
         scrollTrigger:{
-            trigger: '#triggerTxt8',
+            trigger: '#triggerTxt7',
             scrub: true, pin: true,
         },
-        alpha:0, y:-100, x:100, height: 0
+        alpha:0, y:-100, height: 0
     });
 
     const textBoxAnimate06 = document.querySelector('.textBoxAnimate06');
@@ -601,14 +602,14 @@ function handleComplete(evt,comp) {
             trigger: '#triggerTxt6',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
     gsap.to(textBoxAnimate06, {
         scrollTrigger:{
-            trigger: '#triggerTxt9',
+            trigger: '#triggerTxt8',
             scrub: true, pin: true,
         },
-        alpha:0, y:-100, x:100, height: 0
+        alpha:0, y:-100, height: 0
     });
 
     const textBoxAnimate07 = document.querySelector('.textBoxAnimate07');
@@ -617,32 +618,30 @@ function handleComplete(evt,comp) {
             trigger: '#triggerTxt7',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
-    /*gsap.to(textBoxAnimate07, {
+    gsap.to(textBoxAnimate07, {
         scrollTrigger:{
-            trigger: '#triggerTxt8',
+            trigger: '#triggerTxt9',
             scrub: true, pin: true,
         },
-        alpha:0, x:100
-    });*/
-
+        alpha:0, y:-100, height: 0
+    });
     const textBoxAnimate08 = document.querySelector('.textBoxAnimate08');
     gsap.from(textBoxAnimate08, {
         scrollTrigger:{
             trigger: '#triggerTxt8',
             scrub: true, pin: true,
         },
-        alpha:0, x:100, height: 0
+        alpha:0, y:100, height: 0
     });
-    /*gsap.to(textBoxAnimate08, {
+    gsap.to(textBoxAnimate08, {
         scrollTrigger:{
             trigger: '#triggerTxt9',
             scrub: true, pin: true,
         },
-        alpha:0, x:100
-    });*/
-
+        alpha:0, y:-100, height: 0
+    });
     const textBoxAnimate09 = document.querySelector('.textBoxAnimate09');
     gsap.from(textBoxAnimate09, {
         scrollTrigger:{
@@ -651,16 +650,9 @@ function handleComplete(evt,comp) {
         },
         alpha:0, x:100, height: 0
     });
-
-
-
-
     window.addEventListener("resize", (e) => {
         ScrollTrigger.refresh();
     });
-
-
-
 }
 
 

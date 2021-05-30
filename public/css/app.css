@@ -1640,6 +1640,7 @@ section > div.sectionBoxed {
     display: flex;
     justify-content: center;
     align-items: center;
+    z-index: -1;
 }
 .graphicMS .pointOut span {
     display: inline-flex;
