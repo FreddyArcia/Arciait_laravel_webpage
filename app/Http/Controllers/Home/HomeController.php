@@ -15,7 +15,16 @@ class HomeController extends Controller
         $title = 'Inicio';
         return view('home.index', compact('title'));
     }
-
+    public function indexPortfolio()
+    {
+        $title = 'Portafolio';
+        return view('portfolio.index', compact('title'));
+    }
+    public function portfoliosCase()
+    {
+        $title = 'Caso';
+        return view('portfolio.case', compact('title'));
+    }
     public function send_contact_form(Request $request)
     {
         $error = false;

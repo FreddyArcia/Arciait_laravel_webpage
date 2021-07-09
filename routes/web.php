@@ -14,5 +14,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', 'App\Http\Controllers\Home\HomeController@index');
+Route::get('/Portafolio', 'App\Http\Controllers\Home\HomeController@indexPortfolio');
+Route::get('/Portafolio/Caso', 'App\Http\Controllers\Home\HomeController@portfoliosCase');
 
 Route::post('/sendContactForm','App\Http\Controllers\Home\HomeController@send_contact_form')->name('home.contactFrom');

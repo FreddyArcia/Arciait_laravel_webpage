@@ -43,7 +43,8 @@
 </head>
 
 
-<body class="body" id="body" onload="init();">
+
+@yield('body_tag')
 <span class="mascaraBody"></span>
 <span class="mascaraHeader"></span>
 <header id="header" class="header">
@@ -91,13 +92,13 @@
                     <div class="item menu">
                         <h2 class="small">Menú</h2>
                         <ul class="listaMenu">
-                            <li class="item inicioBanner"><a href="#section0">Inicio</a></li>
-                            <li class="item activeDesarSodft"><a href="#section1">Desarrollo de software</a></li>
-                            <li class="item activeMarkDigit"><a href="#section1">Marketing digital</a></li>
-                            <li class="item activeDisWeb"><a href="#section1">Diseño web</a></li>
-                            <li class="item activeAnimaWeb"><a href="#section1">Animación web</a></li>
-                            <li class="item activeMet"><a href="#section2">Nuestra metodología</a></li>
-                            <li class="item activeCasosEx"><a href="#section3">Casos de éxito</a></li>
+                            <li class="item inicioBanner"><a href="/#section0">Inicio</a></li>
+                            <li class="item activeDesarSodft"><a href="/#section1">Desarrollo de software</a></li>
+                            <li class="item activeMarkDigit"><a href="/#section1">Marketing digital</a></li>
+                            <li class="item activeDisWeb"><a href="/#section1">Diseño web</a></li>
+                            <li class="item activeAnimaWeb"><a href="/#section1">Animación web</a></li>
+                            <li class="item activeMet"><a href="/#section2">Nuestra metodología</a></li>
+                            <li class="item activeCasosEx"><a href="/#section3">Casos de éxito</a></li>
                         </ul>
                     </div>
                     <form id="form-contact" class="item contactForm" novalidate>
@@ -284,17 +285,19 @@
         </div>
         <div class="column W33">
             <h4>Menú</h4>
-            <label class="itemListMenu"><a href="#section0">Inicio</a></label>
-            <label class="itemListMenu"><a href="#section1">Servicios</a></label>
-            <label class="itemListMenu"><a href="#section2">Metodología</a></label>
-            <label class="itemListMenu"><a href="#section3">Casos de éxito</a></label>
+            <label class="itemListMenu"><a href="/#section0">Inicio</a></label>
+            <label class="itemListMenu"><a href="/#section1">Servicios</a></label>
+            <label class="itemListMenu"><a href="/#section2">Metodología</a></label>
+            <label class="itemListMenu"><a href="/#section3">Casos de éxito</a></label>
+            <label class="itemListMenu"><a href="/Portafolio">Portafolio</a></label>
+            <label class="itemListMenu"><a href="/Portafolio/Caso">Caso</a></label>
         </div>
         <div class="column W33">
             <h4>Datos de contacto</h4>
-            <label class="itemListMenu"><b>Teléfono:</b> <a href="tel:+573188401450">+57 318 840 1450</a></label>
-            <label class="itemListMenu"><b>Correo:</b> <a href="mailto:galvarez@arciait.com?subject=Email%20Subject">info@arciait.com</a></label>
-            <label class="itemListMenu"><b>Facebook:</b> <a href="https://www.facebook.com/grupoarcia" target="_blank">@grupoarcia</a></label>
-            <label class="itemListMenu"><b>Intagram:</b> <a href="https://www.instagram.com/grupoarcia/" target="_blank">@grupoarcia</a></label>
+            <label class="itemListMenu">Teléfono: <a href="tel:+573188401450">+57 318 840 1450</a></label>
+            <label class="itemListMenu">Correo: <a href="mailto:galvarez@arciait.com?subject=Email%20Subject">info@arciait.com</a></label>
+            <label class="itemListMenu">Facebook: <a href="https://www.facebook.com/grupoarcia" target="_blank">@grupoarcia</a></label>
+            <label class="itemListMenu">Intagram: <a href="https://www.instagram.com/grupoarcia/" target="_blank">@grupoarcia</a></label>
         </div>
         <div class="column W100">
             <p style=" opacity: .2;">Todos los derechos reservados</p>

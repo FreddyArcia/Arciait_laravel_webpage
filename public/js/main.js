@@ -1,147 +1,3 @@
-/*
-//macro
-const mousePad1 = document.querySelector('.mousePad1');
-const elementBase1 = document.querySelector('.elementBase1');
-//element by element
-const collectionItem1 = document.querySelector('.contBanner img');
-mousePad1.addEventListener('mousemove', (e) => {
-    let xAxis = (window.innerWidth / 3 - e.pageX) / 30;
-    let yAxis = (window.innerHeight / 3 - e.pageY) / 30;
-    elementBase1.style.transform = 'rotateY(' + (-1 * xAxis) + 'deg) rotateX(' + yAxis + 'deg)'
-})
-
-//Animate In
-mousePad1.addEventListener("mouseenter", (e) => {
-    elementBase1.style.transition = "all 0.1s ease";
-    //items inter
-});
-
-//Animate Out
-mousePad1.addEventListener("mouseleave", (e) => {
-    elementBase1.style.transition = "all 0.4s ease";
-    elementBase1.style.transform = 'rotateY(0deg) rotateX(0deg)';
-});
-//DS
-const mousePadService = document.querySelectorAll('.mousePadService');
-const mousePadService01 = document.querySelectorAll('.mousePadService01');
-const mousePadService02 = document.querySelectorAll('.mousePadService02');
-const mousePadService03 = document.querySelectorAll('.mousePadService03');
-mousePadService.forEach((item, index) => {
-    item.addEventListener('mousemove', (e) => {
-        mousePadService01[index].style.transform = 'translateY(1vw)';
-        mousePadService02[index].style.transform = 'translateY(.5vw)';
-        mousePadService03[index].style.transform = 'translateY(-.5vw)';
-    })
-    //Animate Out
-    item.addEventListener("mouseleave", (e) => {
-        mousePadService01[index].style.transform = 'translate(0px)';
-        mousePadService02[index].style.transform = 'translate(0px)';
-        mousePadService03[index].style.transform = 'translate(0px)';
-    });
-})
-*/
-
-//Service
-
-
-//Active menu services
-const activeDesarSodft = document.querySelector('.activeDesarSodft');
-const activeMarkDigit = document.querySelector('.activeMarkDigit');
-const activeDisWeb = document.querySelector('.activeDisWeb');
-const activeAnimaWeb = document.querySelector('.activeAnimaWeb');
-const inicioBanner = document.querySelector('.inicioBanner');
-const activeMet = document.querySelector('.activeMet');
-const activeCasosEx = document.querySelector('.activeCasosEx');
-
-activeDesarSodft.addEventListener('click', (e) => {
-    serviceMenu(0)
-})
-activeMarkDigit.addEventListener('click', (e) => {
-    serviceMenu(1)
-})
-activeDisWeb.addEventListener('click', (e) => {
-    serviceMenu(3)
-})
-activeAnimaWeb.addEventListener('click', (e) => {
-    serviceMenu(2)
-})
-inicioBanner.addEventListener('click', (e) => {
-    $('html,body').animate({
-        scrollTop: ($("#section0").offset().top) - 0
-    });
-})
-activeMet.addEventListener('click', (e) => {
-    $('html,body').animate({
-        scrollTop: ($("#section2").offset().top) - 30
-    });
-})
-activeCasosEx.addEventListener('click', (e) => {
-    $('html,body').animate({
-        scrollTop: ($("#section3").offset().top) - 30
-    });
-})
-function serviceMenu(i) {
-    itemService.forEach((item, index) => {
-        item.classList.remove('active');
-    })
-    controllerServiceItem[i].classList.add('active');
-    controllerService.style.transform = 'translateX(0vw)';
-    bypassLighting(i);
-    itemService[i].classList.add('active');
-/*    $('html,body').animate({
-        scrollTop: ($("#section1").offset().top) - 30
-    });*/
-}
-
-//action click service
-const itemService = document.querySelectorAll('.contServices > .item');
-
-itemService.forEach((item, index) => {
-    item.addEventListener('click', (e) => {
-        itemService.forEach((item, index) => {
-            item.classList.remove('active');
-        })
-        controllerServiceItem[index].classList.add('active');
-        controllerService.style.transform = 'translateX(0vw)';
-        bypassLighting(index);
-        item.classList.add('active');
-        $('html,body').animate({
-            scrollTop: ($("#section1").offset().top) - 30
-        });
-    })
-})
-
-//action click service inter
-const controllerService = document.querySelector('.controllerService');
-const controllerServiceItem = document.querySelectorAll('.controllerService > .item');
-controllerServiceItem.forEach((item, index) => {
-    item.addEventListener('click', (e) => {
-        itemService.forEach((item, index) => {
-            itemService[index].classList.remove('active');
-            controllerServiceItem[index].classList.remove('active');
-            item.classList.remove('active');
-        })
-        bypassLighting(index);
-        itemService[index].classList.add('active');
-        item.classList.add('active');
-        $('html,body').animate({
-            scrollTop: ($("#section1").offset().top) - 30
-        });
-    })
-})
-
-//action click close service inter
-const closeService = document.querySelector('.closeService');
-closeService.addEventListener('click', (e) =>{
-    itemService.forEach((item, index) => {
-        itemService[index].classList.remove('active');
-        controllerServiceItem[index].classList.remove('active');
-        item.classList.remove('active');
-        bypassLighting(index);
-    })
-    controllerService.style.transform = 'translateX(120vw)';
-})
-
 //bypass Lighting
 function bypassLighting(index) {
     if( index === 2) {
@@ -209,7 +65,7 @@ function agregaid() {
         }
 
     });
-    let links = document.querySelectorAll("a");
+    /*let links = document.querySelectorAll("a");
 
     for (const link of links) {
         link.addEventListener("click", clickHandler);
@@ -224,7 +80,7 @@ function agregaid() {
             top: offsetTop,
             behavior: "smooth"
         });
-    }
+    }*/
 }
 
 function activeSection(i) {
@@ -373,27 +229,6 @@ $(window).resize(function () {
     responsive();
 });
 
-//jup to page
-/*$(window).on("scroll", function () {
-    let scrollHeight = $(document).height();
-    let scrollPosition = $(window).height() + $(window).scrollTop();
-    let identificador;
-    let URLJUMP = $("#URLJUMP").attr('href');
-    if (URLJUMP != undefined) {
-        if ((scrollHeight - scrollPosition) / scrollHeight === 0) {
-            if ($('.sectionUrljump').hasClass('activo')) {
-                $('.sectionUrljump').addClass('float');
-                $('.contExtra').addClass('activo');
-                clearTimeout(identificador);
-                identificador = setTimeout("window.location.href = URLJUMP;", 800);
-            } else {
-                $('.sectionUrljump').addClass('activo');
-            }
-        }
-    }
-});*/
-
-
 //Campos llenos
 let camposForm = $('.campo');
 $(camposForm).change(function () {
@@ -470,3 +305,4 @@ function generalActionsMenu(a, z) {
         }
     })
 }
+console.log()

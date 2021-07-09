@@ -11,6 +11,9 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 @section('headers')
 
 @endsection
+@section('body_tag')
+    <body class="body" id="body" onload="init();">
+@endsection
 @section('hook-top')
     <div class="intro">
         <div class="intro-text">
@@ -59,7 +62,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
             <div class="row W100 contServices">
                 <div class="column W50 item DW mousePadService">
                     <div class="contLeft">
-                        <span class="partnerElement mousePadService01">Web - App - e-commerce</span>
+                        <span class="partnerElement mousePadService01">Web - App - e-Commerce</span>
                         <h1 class="titleService"><span class="mousePadService02">Desarrollo de</span><br> <span class="mousePadService03">Software</span></h1>
                         <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
@@ -123,7 +126,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                 </div>
                 <div class="column W50 item AW mousePadService">
                     <div class="contLeft">
-                        <span class="partnerElement mousePadService01">html5 - JS - 2d - 3d - redes</span>
+                        <span class="partnerElement mousePadService01">html5 - JS - 2d - 3d - Juegos</span>
                         <h1 class="titleService"><span class="mousePadService02">Animación</span> <br><span class="mousePadService03">Web</span><br></h1>
                         <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
                     </div>
@@ -193,11 +196,6 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
         <div id="triggerTxt7" style="position: absolute; text-align: center; left: 44px; top: 170vh; width: 2px; height: 20vh;"></div>
         <div id="triggerTxt8" style="position: absolute; text-align: center; left: 46px; top: 200vh; width: 2px; height: 20vh;"></div>
         <div id="triggerTxt9" style="position: absolute; text-align: center; left: 48px; top: 230vh; width: 2px; height: 20vh;"></div>
-
-
-
-
-
 
         <div class="row sectionBoxed W100"  id="robotLottie">
             <div class="column W40" style="vertical-align: middle; display: inline-flex;justify-content: center;align-items: center;">

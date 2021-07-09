@@ -1,14 +1,23 @@
-Nombre:</br>
+<h1>Mensaje desde el sitio web</h1>
+
+<b>Nombre:</b></br>
 <i>{{ $creaContactMail->sender_name }}</i></br>
-Compañia:</br>
+</br>
+<b>Compañia:</b></br>
 <i>{{ $creaContactMail->sender_company }}</i></br>
-Correo:</br>
+</br>
+<b>Correo:</b></br>
 <i>{{ $creaContactMail->sender_mail }}</i></br>
-Telefono:</br>
+</br>
+<b>Telefono:</b></br>
 <i>{{ $creaContactMail->sender_phone }}</i></br>
-Asunto:</br>
+</br>
+<b>Asunto:</b></br>
 <i>{{ $creaContactMail->sender_subject }}</i></br>
-Mensaje: <p>{{ $creaContactMail->sender_mensaje }}</p></br>
+</br>
+<b>Mensaje:</b> </br>
+<p>{{ $creaContactMail->sender_mensaje }}</p></br>
+</br>
 
 --
 

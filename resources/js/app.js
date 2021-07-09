@@ -6,13 +6,16 @@ require('jquery-validation');
 require('jquery-confirm');
 
 require('./modules/intro');
+require('./modules/services');
 
 window.baseUrl = document.getElementsByTagName('base')[0].href;
 window.form = undefined;
 window.objValidator = undefined;
-//Intro
 
-window.intro.introAction();
+
+window.intro.introAction();//Intro
+
+window.services.setServices();//Services
 
 
 (function ($) {
