@@ -522,7 +522,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                                 <span class="colorBar"><span style="background: #dce3c2;"></span></span>
                                 <picture>
                                     <source srcset="{{asset('/img/portfolio/cover/coverWork-020.png')}}" media="(min-width: 600px)">
-                                    <img src="{{asset('/img/portfolio/cover/coverWork-001.png')}}" alt="">
+                                    <img src="{{asset('/img/portfolio/cover/coverWork-020.png')}}" alt="">
                                 </picture>
                             </div>
                             <div class="contenBox">

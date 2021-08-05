@@ -51,8 +51,8 @@
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
             <a href="/">
-                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo Grupo Arcia" width="145" height="50">
-                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo Grupo Arcia" width="145" height="50">
+                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo principal Grupo Arcia" width="145" height="50">
+                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo banco Grupo Arcia" width="145" height="50">
             </a>
         </div>
         <nav id="nav" class="menu1 responsive1">
