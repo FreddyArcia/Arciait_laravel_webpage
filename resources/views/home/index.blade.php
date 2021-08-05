@@ -335,6 +335,9 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
 
 
 @section('scripts')
+
+
+
 <script src="{{asset('js/views/home/home.js')}}" type="text/javascript"></script>
 <script src="{{asset('js/animate/createjs.min.js')}}" type="text/javascript"></script>
 <script async src="{{asset('js/animate/scrum/scrum.js')}}" type="text/javascript"></script>

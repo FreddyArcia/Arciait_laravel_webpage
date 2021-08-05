@@ -53,54 +53,31 @@ function funcionCamaleonica() {
 let startSections = 0;
 let bullets;
 function agregaid() {
+    if (secciones.length > 1){
     $(secciones).each(function (i){
-        $(secciones[i]).attr('id', 'section'+i);
-        $('.contBullet').append('<a href="#section'+i+'" class="bullet hoverDesign" id="Bsection'+i+'"></a>');
 
-        bullets = $('.bullet');
+            $(secciones[i]).attr('id', 'section'+i);
+            $('.contBullet').append('<a href="#section'+i+'" class="bullet hoverDesign" id="Bsection'+i+'"></a>');
 
-        if(i === startSections){
-            $(bullets[i]).addClass('active');
-            $(secciones[i]).addClass('active');
-        }
+            bullets = $('.bullet');
 
+            if(i === startSections){
+                $(bullets[i]).addClass('active');
+                $(secciones[i]).addClass('active');
+            }
     });
-    /*let links = document.querySelectorAll("a");
-
-    for (const link of links) {
-        link.addEventListener("click", clickHandler);
     }
-
-    function clickHandler(e) {
-        e.preventDefault();
-        const href = this.getAttribute("href");
-        const offsetTop = document.querySelector(href).offsetTop;
-
-        scroll({
-            top: offsetTop,
-            behavior: "smooth"
-        });
-    }*/
 }
 
 function activeSection(i) {
     $(secciones).removeClass('active');
     $(secciones[i]).addClass('active');
-    $(bullets).removeClass('active');
-    $(bullets[i]).addClass('active');
+    if (bullets){
+        $(bullets).removeClass('active');
+        $(bullets[i]).addClass('active');
+    }
+
 }
-
-
-
-
-
-/*function stikyHeader() {
-     if ($('#header').height() > 100) {
-         $('#header').addClass('transparent');
-     } else {
-         $('#header').removeClass('transparent');
-     }
-}*/
 
 //Animaciones
 
@@ -215,6 +192,41 @@ $(document).ready(function () {
     responsive();
     agregaid();
     funcionCamaleonica();
+    $('a[href*="#"]')
+        // Remove links that don't actually link to anything
+        .not('[href="#"]')
+        .not('[href="#0"]')
+        .click(function(event) {
+            // On-page links
+            if (
+                location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '')
+                &&
+                location.hostname == this.hostname
+            ) {
+                // Figure out element to scroll to
+                var target = $(this.hash);
+                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                // Does a scroll target exist?
+                if (target.length) {
+                    // Only prevent default if animation is actually gonna happen
+                    event.preventDefault();
+                    $('html, body').animate({
+                        scrollTop: target.offset().top
+                    }, 1000, function() {
+                        // Callback after animation
+                        // Must change focus!
+                        var $target = $(target);
+                        $target.focus();
+                        if ($target.is(":focus")) { // Checking if the target was focused
+                            return false;
+                        } else {
+                            $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
+                            $target.focus(); // Set focus again
+                        };
+                    });
+                }
+            }
+        });
 });
 
 $(window).scroll(function () {

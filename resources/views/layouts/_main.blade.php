@@ -93,6 +93,7 @@
                         <h2 class="small">Menú</h2>
                         <ul class="listaMenu">
                             <li class="item inicioBanner"><a href="/#section0">Inicio</a></li>
+                            <li class="item portafolio"><a href="/Portafolio">Portafolio</a></li>
                             <li class="item activeDesarSodft"><a href="/#section1">Desarrollo de software</a></li>
                             <li class="item activeMarkDigit"><a href="/#section1">Marketing digital</a></li>
                             <li class="item activeDisWeb"><a href="/#section1">Diseño web</a></li>
@@ -132,6 +133,8 @@
                                 <option value=""></option>
                                 @foreach($subjects as $subject)
                                     <option value="{{$subject->id}}">{{$subject->subject}}</option>
+                                    <opction>Hacer una consulta</opction>
+                                    <opction>Saber más</opction>
                                 @endforeach
                             </select>
                             <label class="titleCampo" for="contact_form_subject_id">¿Qué quieres hacer?</label>
@@ -177,14 +180,14 @@
                         <label for="">Colombia</label>
                         <div>
                             <label class="cargo">Comercial</label>
-                            <a class="hoverDesign" href="tel:+573188401450"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 318 840 1450</p></span></a>
+                            <a class="hoverDesign" href="tel:+573004016445"><img
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 300 401 6445</p></span></a>
                         </div>
-                        <div>
+                        {{--<div>
                             <label class="cargo">Product Owner</label>
                             <a class="hoverDesign" href="tel:+573004016445"><img
                                     src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Freddy Guerrero</span>+57 300 401 6445</p></span></a>
-                        </div>
+                        </div>--}}
                         <br>
                         <span class="linea"></span>
                         <div>
@@ -290,12 +293,11 @@
             <label class="itemListMenu"><a href="/#section2">Metodología</a></label>
             <label class="itemListMenu"><a href="/#section3">Casos de éxito</a></label>
             <label class="itemListMenu"><a href="/Portafolio">Portafolio</a></label>
-            <label class="itemListMenu"><a href="/Portafolio/Caso">Caso</a></label>
         </div>
         <div class="column W33">
             <h4>Datos de contacto</h4>
-            <label class="itemListMenu">Teléfono: <a href="tel:+573188401450">+57 318 840 1450</a></label>
-            <label class="itemListMenu">Correo: <a href="mailto:galvarez@arciait.com?subject=Email%20Subject">info@arciait.com</a></label>
+            <label class="itemListMenu">Teléfono: <a href="tel:+573188401450">+57 300 401 6445</a></label>
+            <label class="itemListMenu">Correo: <a href="mailto:galvarez@arciait.com?subject=Email%20Subject">galvarez@arciait.com</a></label>
             <label class="itemListMenu">Facebook: <a href="https://www.facebook.com/grupoarcia" target="_blank">@grupoarcia</a></label>
             <label class="itemListMenu">Intagram: <a href="https://www.instagram.com/grupoarcia/" target="_blank">@grupoarcia</a></label>
         </div>
@@ -306,14 +308,14 @@
 </footer>
 <span class="mascaraFooter"></span>
 </body>
+
+{{--<script src="{{ asset('js/externalTools/ScrollMagic.js') }}"></script>
+<script src="{{ asset('js/externalTools/animation.gsap.js') }}"></script>--}}
 <script
     src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js"
     integrity="sha512-IQLehpLoVS4fNzl7IfH8Iowfm5+RiMGtHykgZJl9AWMgqx0AmJ6cRWcB+GaGVtIsnC4voMfm8f2vwtY+6oPjpQ=="
     crossorigin="anonymous"
 ></script>
-{{--<script src="{{ asset('js/externalTools/ScrollMagic.js') }}"></script>
-<script src="{{ asset('js/externalTools/animation.gsap.js') }}"></script>--}}
-
 
 <script src="{{ asset('js/app.js') }}"></script>
 <script src="{{ asset('js/main.js') }}"></script>
