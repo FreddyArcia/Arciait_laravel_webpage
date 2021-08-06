@@ -1,6 +1,6 @@
 //bypass Lighting
 function bypassLighting(index) {
-    if( index === 2) {
+    if (index === 2) {
         body.classList.remove('dark');
         body.classList.add('light');
         sectionItems[1].classList.remove('dark');
@@ -34,12 +34,11 @@ function funcionCamaleonica() {
         let _thisOffset = $(this).offset();
         let _actPosition = _thisOffset.top - $(window).scrollTop();
         if (_actPosition <= nav.top && _actPosition + $(this).height() > 40) {
-            $("#fondoHeader").removeClass("light dark").addClass($(this).hasClass("light") ? "light" : "dark").css('background',$(this).attr('rel'));
-            $("#body").removeClass("light dark").addClass($(this).hasClass("light") ? "light" : "dark").css('background',$(this).attr('rel'));
-            if(nav.top>0&&nav.top<=1){
-                $("#fondoHeader").removeClass("transparent noTransparent").addClass($(this).hasClass("transparent") ? "transparent" : "noTransparent").css('background',$(this).css('background-color'));
-            }
-            else{
+            $("#fondoHeader").removeClass("light dark").addClass($(this).hasClass("light") ? "light" : "dark").css('background', $(this).attr('rel'));
+            $("#body").removeClass("light dark").addClass($(this).hasClass("light") ? "light" : "dark").css('background', $(this).attr('rel'));
+            if (nav.top > 0 && nav.top <= 1) {
+                $("#fondoHeader").removeClass("transparent noTransparent").addClass($(this).hasClass("transparent") ? "transparent" : "noTransparent").css('background', $(this).css('background-color'));
+            } else {
                 $("#fondoHeader").removeClass("transparent noTransparent");
             }
             $("#nav").removeClass("light dark").addClass($(this).hasClass("light") ? "light" : "dark");
@@ -52,27 +51,28 @@ function funcionCamaleonica() {
 
 let startSections = 0;
 let bullets;
-function agregaid() {
-    if (secciones.length > 1){
-    $(secciones).each(function (i){
 
-            $(secciones[i]).attr('id', 'section'+i);
-            $('.contBullet').append('<a href="#section'+i+'" class="bullet hoverDesign" id="Bsection'+i+'"></a>');
+function agregaid() {
+    if (secciones.length > 1) {
+        $(secciones).each(function (i) {
+
+            $(secciones[i]).attr('id', 'section' + i);
+            $('.contBullet').append('<a href="#section' + i + '" class="bullet hoverDesign" id="Bsection' + i + '"></a>');
 
             bullets = $('.bullet');
 
-            if(i === startSections){
+            if (i === startSections) {
                 $(bullets[i]).addClass('active');
                 $(secciones[i]).addClass('active');
             }
-    });
+        });
     }
 }
 
 function activeSection(i) {
     $(secciones).removeClass('active');
     $(secciones[i]).addClass('active');
-    if (bullets){
+    if (bullets) {
         $(bullets).removeClass('active');
         $(bullets[i]).addClass('active');
     }
@@ -101,7 +101,6 @@ function elementAnimate() {
     window.requestAnimationFrame(step);
 }
 */
-
 
 
 /*
@@ -173,10 +172,10 @@ function responsive() {
 }
 
 let lastScrollTop = 0;
-window.addEventListener("scroll", function(){
+window.addEventListener("scroll", function () {
     let st = window.pageYOffset || document.documentElement.scrollTop;
-    if (st > lastScrollTop){
-        if ($('#nav').hasClass('active')){
+    if (st > lastScrollTop) {
+        if ($('#nav').hasClass('active')) {
         } else {
             $('#header').addClass('hidden');
             $('#nav').removeClass('active');
@@ -192,41 +191,8 @@ $(document).ready(function () {
     responsive();
     agregaid();
     funcionCamaleonica();
-    $('a[href*="#"]')
-        // Remove links that don't actually link to anything
-        .not('[href="#"]')
-        .not('[href="#0"]')
-        .click(function(event) {
-            // On-page links
-            if (
-                location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '')
-                &&
-                location.hostname == this.hostname
-            ) {
-                // Figure out element to scroll to
-                var target = $(this.hash);
-                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
-                // Does a scroll target exist?
-                if (target.length) {
-                    // Only prevent default if animation is actually gonna happen
-                    event.preventDefault();
-                    $('html, body').animate({
-                        scrollTop: target.offset().top
-                    }, 1000, function() {
-                        // Callback after animation
-                        // Must change focus!
-                        var $target = $(target);
-                        $target.focus();
-                        if ($target.is(":focus")) { // Checking if the target was focused
-                            return false;
-                        } else {
-                            $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
-                            $target.focus(); // Set focus again
-                        };
-                    });
-                }
-            }
-        });
+    if (window.location.href.split('/')[1].includes('#'))
+        window.services.scrollToDiv(window.location.href.split('/')[1], 0);
 });
 
 $(window).scroll(function () {
@@ -284,19 +250,20 @@ itemMenuInt.forEach((item, index) => {
         contMenuItem[index].classList.add('active');
         itemMenuInt[index].classList.add('active');
         animeItemMenu.forEach((x, i) => {
-            if(x.style.animation){
+            if (x.style.animation) {
                 x.style.animation = '';
             } else {
-                x.style.animation = 'animeItemMenu .4s ease forwards '+(i / 7)+'s';
+                x.style.animation = 'animeItemMenu .4s ease forwards ' + (i / 7) + 's';
             }
         });
     });
 });
+
 function generalActionsMenu(a, z) {
     a.addEventListener('click', (e) => {
 
         $('#header').removeClass('hidden');
-        if (fatherMenu.classList.contains('active')){
+        if (fatherMenu.classList.contains('active')) {
             fatherMenu.classList.remove('active');
             contMenuItem.forEach((item, index) => {
                 item.classList.remove('active');
@@ -312,9 +279,10 @@ function generalActionsMenu(a, z) {
             contMenuItem[z].classList.add('active');
             itemMenuInt[z].classList.add('active');
             animeItemMenu.forEach((x, i) => {
-                x.style.animation = 'animeItemMenu .4s ease forwards '+(i / 7)+'s';
+                x.style.animation = 'animeItemMenu .4s ease forwards ' + (i / 7) + 's';
             });
         }
     })
 }
+
 console.log()

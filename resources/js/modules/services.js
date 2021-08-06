@@ -32,21 +32,14 @@ export class Services {
                 this.serviceMenu(2)
             })
             this.inicioBanner.addEventListener('click', (e) => {
-                $('html,body').animate({
-                    scrollTop: ($("#section0").offset().top) - 0
-                });
+                this.scrollToDiv(e.target.href.split('/')[1],0)
             })
             this.activeMet.addEventListener('click', (e) => {
-                $('html,body').animate({
-                    scrollTop: ($("#section2").offset().top) - 30
-                });
+                this.scrollToDiv(e.target.href.split('/')[1],30)
             })
             this.activeCasosEx.addEventListener('click', (e) => {
-                $('html,body').animate({
-                    scrollTop: ($("#section3").offset().top) - 30
-                });
+                this.scrollToDiv(e.target.href.split('/')[1],30)
             })
-
             //action click service
 
             this.itemService.forEach((item, index) => {
@@ -58,9 +51,7 @@ export class Services {
                     this.controllerService.style.transform = 'translateX(0vw)';
                     bypassLighting(index);
                     item.classList.add('active');
-                    $('html,body').animate({
-                        scrollTop: ($("#section1").offset().top) - 30
-                    });
+                    this.scrollToDiv("#section1",0);
                 })
             })
             //action click service inter
@@ -74,9 +65,7 @@ export class Services {
                     bypassLighting(index);
                     this.itemService[index].classList.add('active');
                     item.classList.add('active');
-                    $('html,body').animate({
-                        scrollTop: ($("#section1").offset().top) - 30
-                    });
+                    this.scrollToDiv("#section1",0);
                 })
             })
             //action click close service inter
@@ -90,6 +79,11 @@ export class Services {
                 this.controllerService.style.transform = 'translateX(120vw)';
             })
         }
+    }
+    scrollToDiv=($section,$dif)=>{
+        $('html,body').animate({
+            scrollTop: ($($section).offset().top) - $dif
+        });
     }
     serviceMenu = (i) => {
         if(document.querySelector('.controllerService')) {
