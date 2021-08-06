@@ -191,8 +191,9 @@ $(document).ready(function () {
     responsive();
     agregaid();
     funcionCamaleonica();
-    if (window.location.href.split('/')[1].includes('#'))
-        window.services.scrollToDiv(window.location.href.split('/')[1], 0);
+    let section=window.location.href.split('/');
+    if (section[section.length-1].includes('#'))
+        window.services.scrollToDiv(section[section.length-1], 0);
 });
 
 $(window).scroll(function () {
