@@ -17,11 +17,15 @@
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
     @yield('headers')
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-88173722-1"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
         gtag('js', new Date());
 
         gtag('config', 'UA-88173722-1');
@@ -43,7 +47,6 @@
 </head>
 
 
-
 @yield('body_tag')
 <span class="mascaraBody"></span>
 <span class="mascaraHeader"></span>
@@ -51,8 +54,10 @@
     <div class="contMenu">
         <div id="contLogo" class="contLogo">
             <a href="/">
-                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark" alt="logo principal Grupo Arcia" width="145" height="50">
-                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo banco Grupo Arcia" width="145" height="50">
+                <img src="{{asset(url('img/general/logoGrupoArcia01.png'))}}" class="dark"
+                     alt="logo principal Grupo Arcia" width="145" height="50">
+                <img src="{{asset(url('img/general/logoGrupoArcia02.png'))}}" class="light" alt="logo banco Grupo Arcia"
+                     width="145" height="50">
             </a>
         </div>
         <nav id="nav" class="menu1 responsive1">
@@ -84,6 +89,14 @@
                 <span class="itemMenu">
                         <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}" width="25" height="25">
                         <span class="text"><p>Chatear</p></span>
+                    </span>
+                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'es'])}}'">
+                        <img src="#" width="25" height="25" alt="Es">
+                        <span class="text"><p>Español</p></span>
+                    </span>
+                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'en'])}}'">
+                        <img src="#" width="25" height="25" alt="En">
+                        <span class="text"><p>English</p></span>
                     </span>
             </div>
             <div class="fatherList">
@@ -140,11 +153,13 @@
                             <label class="titleCampo" for="contact_form_subject_id">¿Qué quieres hacer?</label>
                         </div>
                         <div class="contCampo W100">
-                            <textarea class="campo" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
+                            <textarea class="campo" name="message" id="message" cols="30" rows="10"
+                                      data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
                             <label class="titleCampo" for="message">Cuéntanos tu idea</label>
                         </div>
                         <div class="contCampo W50">
-                            <input class="campo" type="checkbox" id="terms_and_conditions" name="terms_and_conditions" checked data-rule-required="true" data-msg-required="Este campo es requerido"
+                            <input class="campo" type="checkbox" id="terms_and_conditions" name="terms_and_conditions"
+                                   checked data-rule-required="true" data-msg-required="Este campo es requerido"
                                    data-rule-numbers="true" data-msg-numbers="ingrese solo digitos" value="1">
                             <label class="titleCampo" for="terms_and_conditions"><span class="checkbox"><svg
                                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01"
@@ -155,7 +170,7 @@
                             </label>
                         </div>
                         <div class="contCampo W50">
-                            <input id="news_letter" name="news_letter" value="1" class="campo" type="checkbox" >
+                            <input id="news_letter" name="news_letter" value="1" class="campo" type="checkbox">
                             <label class="titleCampo" for="news_letter"><span class="checkbox"><svg
                                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195.66 150.51"><g id="check01"
                                                                                                           data-name="check 01"><g
@@ -175,13 +190,15 @@
                     </form>
                     <div class="item cellphone">
                         <h2 class="small">Llámanos</h2>
-                        <p><span>Si deseas más información puedes llamarnos en nuestro horario de Lunes de Viernes, de 8am a 5pm.</span></p>
+                        <p><span>Si deseas más información puedes llamarnos en nuestro horario de Lunes de Viernes, de 8am a 5pm.</span>
+                        </p>
 
                         <label for="">Colombia</label>
                         <div>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+573004016445"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Gabriela Ravelo</span>+57 300 401 6445</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span
+                                    class="contentText"><p><span>Gabriela Ravelo</span>+57 300 401 6445</p></span></a>
                         </div>
                         {{--<div>
                             <label class="cargo">Product Owner</label>
@@ -194,13 +211,15 @@
                             <label for="">Chile</label>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+56981267473"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Joel Álvarez</span>+56 9 8126 7473</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span
+                                    class="contentText"><p><span>Joel Álvarez</span>+56 9 8126 7473</p></span></a>
                         </div>
                         <div>
                             <label for="">Panamá</label>
                             <label class="cargo">Comercial</label>
                             <a class="hoverDesign" href="tel:+50763494449"><img
-                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span class="contentText"><p><span>Jonathan Guzmán</span>+507 6349 4449</p></span></a>
+                                    src="{{asset(url('img/general/iconCell.svg'))}}" height="20" width="20"><span
+                                    class="contentText"><p><span>Jonathan Guzmán</span>+507 6349 4449</p></span></a>
                         </div>
                     </div>
                     {{--<div class="item instagramFeed">
@@ -215,9 +234,12 @@
                     <div class="item whatsappFeed">
                         <h2 class="small">Chatear</h2>
                         <form id="form-contact" class="item contactForm">
-                            <p><br>Estamos listos para crear. <br>Chatea con nosotros y empecemos a construir tu idea.</p>
+                            <p><br>Estamos listos para crear. <br>Chatea con nosotros y empecemos a construir tu idea.
+                            </p>
                             <div class="contCampo W100">
-                                <textarea class="campo doble" name="message" id="message" cols="30" rows="10" data-rule-required="true" data-msg-required="Este campo es requerido"></textarea>
+                                <textarea class="campo doble" name="message" id="message" cols="30" rows="10"
+                                          data-rule-required="true"
+                                          data-msg-required="Este campo es requerido"></textarea>
                                 <label class="titleCampo" for="message">Mensaje</label>
                             </div>
                             <div class="contCampo W100">
@@ -283,7 +305,8 @@
     <div class="sectionBoxed row W100" style="width: 100%;">
         <div class="column W100">
             <h2 style="font-weight: 900;">¡La experiencia <br>no termina acá!</h2>
-            <p style="margin-bottom: 1vw; font-weight: 600;">Este es el pricipio par empezar a crear una herramienta única.</p>
+            <p style="margin-bottom: 1vw; font-weight: 600;">Este es el pricipio par empezar a crear una herramienta
+                única.</p>
             <a class="activeContactForm btnGeneral" style="display: inline-flex; margin-bottom: 3vw;">Contáctanos</a>
         </div>
         <div class="column W33">

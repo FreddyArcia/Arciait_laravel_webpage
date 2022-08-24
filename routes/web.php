@@ -13,7 +13,8 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', 'App\Http\Controllers\Home\HomeController@index');
+Route::get('/', 'App\Http\Controllers\Home\HomeController@index')->middleware('Language')->name('home');
+Route::get('/change-language/{lang}','App\Http\Controllers\Home\HomeController@changeLang')->middleware('Language')->name('changeLang');
 Route::get('/Portafolio', 'App\Http\Controllers\Home\HomeController@indexPortfolio');
 Route::get('/Portafolio/Caso', 'App\Http\Controllers\Home\HomeController@portfoliosCase');
 

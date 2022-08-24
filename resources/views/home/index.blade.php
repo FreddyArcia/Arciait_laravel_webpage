@@ -18,13 +18,13 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
     <div class="intro">
         <div class="intro-text">
             <h1 class="hide big">
-                <span class="text" style="opacity: 0">Imaginamos</span>
+                <span class="text" style="opacity: 0">{{__("main.loader.p1")}}</span>
             </h1>
             <h1 class="hide big">
-                <span class="text" style="opacity: 0">Diseñamos</span>
+                <span class="text" style="opacity: 0">{{__("main.loader.p2")}}</span>
             </h1>
             <h1 class="hide big">
-                <span class="text" style="opacity: 0">Creamos</span>
+                <span class="text" style="opacity: 0">{{__("main.loader.p3")}}</span>
             </h1>
         </div>
     </div>
@@ -37,12 +37,11 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
         <div class="sectionBoxed contSections">
             <div class="row W100" style="padding: 10vh 0;">
                 <div class="column W50 elementBase1" style="">
-                    <h1 class="interElement1Z1 small"><span>Transformamos</span> </h1>
-                    <h1 class="interElement1Z2 small"><b>ideas</b> en </h1>
-                    <h1 class="small"><span class="interElement1Z3">realidades.</span></h1>
-                    <p class="interElement1Z2">Creemos en las ideas de nuestros clientes, les damos formas y trabajando con
-                        herramientas con altos estándares de tecnología, las llevamos a la realidad en el menor tiempo posible.</p>
-                    <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
+                    <h1 class="interElement1Z1 small"><span>{{__("main.heading.p1")}}</span> </h1>
+                    <h1 class="interElement1Z2 small"><b>{{__("main.heading.p2")}}</b> {{__("main.heading.p3")}} </h1>
+                    <h1 class="small"><span class="interElement1Z3">{{__("main.heading.p4")}}</span></h1>
+                    <p class="interElement1Z2">{{__("main.subheading")}}</p>
+                    <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
                 </div>
                 <div class="column W50">
                     <div class="contBanner" id="animateExampleDos">
@@ -64,7 +63,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">Web - App - e-Commerce</span>
                         <h1 class="titleService"><span class="mousePadService02">Desarrollo de</span><br> <span class="mousePadService03">Software</span></h1>
-                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -106,7 +105,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">Google - facebook - twitter - linkedin</span>
                         <h1 class="titleService"><span class="mousePadService02">Marketing</span><br><span class="mousePadService03">Digital</span></h1>
-                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -128,7 +127,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">html5 - JS - 2d - 3d - Juegos</span>
                         <h1 class="titleService"><span class="mousePadService02">Animación</span> <br><span class="mousePadService03">Web</span><br></h1>
-                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -148,7 +147,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <div class="contLeft">
                         <span class="partnerElement mousePadService01">UX - UI - Redes - WEB - Apps</span>
                         <h1 class="titleService"><span class="mousePadService02">Diseño</span> <br><span class="mousePadService03">Web</span></h1>
-                        <a class="btnGeneral interElement1Z4 activeContactForm">Contáctanos</a>
+                        <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
                     </div>
                     <div class="contRight">
                         <div class="textBox">
@@ -209,55 +208,55 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     </p>
                 </duv>
                 <duv class="item" id=""  style="text-align: right; display: none">
-                    <h4><span style="font-size: 1em">Planeación</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p1")}}</span></h4>
                     <p>
                         Escuchamos el requerimiento, Analizamos y te guiamos en los mejor camino presentado varias alternativas.
                     </p>
                 </duv>
 
                 <duv class="item " style="display: none">
-                    <h4><span style="font-size: 1em">Diseño</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p2")}}</span></h4>
                     <p>
                         Un diseño UX objetivo, bien estructurado y sercano a tu modelo de negocio.
                     </p>
                 </duv>
                 <duv class="item " style="text-align: right; display: none">
-                    <h4><span style="font-size: 1em">Desarrollo</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p3")}}</span></h4>
                     <p>
                         Ponemos tu desarrollo en manos de expertos.
                     </p>
                 </duv>
                 <duv class="item " style="display: none">
-                    <h4><span style="font-size: 1em">Pruebas</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p4")}}</span></h4>
                     <p>
-                        El proseso de QA es lo más importante del proseso, en este momento, nuestro
+                        El proceso de QA es lo más importante del proceso, en este momento, nuestro
                         equipo valida que todo funcione a la perfección
                     </p>
                 </duv>
                 <duv class="item " style="text-align: right; display: none">
-                    <h4><span style="font-size: 1em">Despliegue</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p5")}}</span></h4>
                     <p>
-                        Una vez terminado el proseso de pruebas, desplegamos el desarrollo en un habiente de peubas,
+                        Una vez terminado el proceso de pruebas, desplegamos el desarrollo en un habiente de pruebas,
                         esto ayuda a que el usuario final, hasta que estás listo.
                     </p>
                 </duv>
                 <duv class="item " style="display: none">
-                    <h4><span style="font-size: 1em">Evaluación</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p6")}}</span></h4>
                     <p>
-                        En este proseso evaluamos las funciones basados en el modelo de negocio.
+                        En este proceso evaluamos las funciones basados en el modelo de negocio.
                     </p>
                 </duv>
                 <duv class="item "style="text-align: right; display: none">
-                    <h4><span style="font-size: 1em">Producción</span></h4>
+                    <h4><span style="font-size: 1em">{{__("common.scrumSteps.p7")}}</span></h4>
                     <p>
                         Es hora de pasar a productivo en con este paso, ya estamos listos para el el cliente pueda
-                        disfrutar de un producto único y 100% diseñado para mostrar las bondades de tu modeto de negocio.
+                        disfrutar de un producto único y 100% diseñado para mostrar las bondades de tu modelo de negocio.
                     </p>
                 </duv>
                 <duv class="item textBoxAnimate09" style="text-align: left">
                     <h3><span style="font-size: 1em">Estamos listos para empezar!!!</span></h3>
                     <p>
-                        <a class="btnGeneral interElement1Z4 activeContactForm" style="color: #ffffff">Contáctanos</a>
+                        <a class="btnGeneral interElement1Z4 activeContactForm" style="color: #ffffff">{{__("common.contactUs")}}</a>
                     </p>
                 </duv>
 
@@ -265,13 +264,13 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
             <div class="column W60" style="vertical-align: middle;">
                 <div class="graphicMS">
                     <div class="pointOut">
-                        <span class="desplegar written textBoxAnimate06"><h3>Despliegue</h3></span>
-                        <span class="pruebas written textBoxAnimate05"><h3>Pruebas</h3></span>
-                        <span class="desarollo written textBoxAnimate04"><h3>Desarrollo</h3></span>
-                        <span class="productivo written textBoxAnimate08"><h3>Producción</h3></span>
-                        <span class="evaluacion written textBoxAnimate07"><h3>Evaluación</h3></span>
-                        <span class="planeacion written textBoxAnimate02"><h3>Planeación</h3></span>
-                        <span class="diseno written textBoxAnimate03"><h3>Diseño</h3></span>
+                        <span class="desplegar written textBoxAnimate06"><h3>{{__("common.scrumSteps.p5")}}</h3></span>
+                        <span class="pruebas written textBoxAnimate05"><h3>{{__("common.scrumSteps.p4")}}</h3></span>
+                        <span class="desarollo written textBoxAnimate04"><h3>{{__("common.scrumSteps.p3")}}</h3></span>
+                        <span class="productivo written textBoxAnimate08"><h3>{{__("common.scrumSteps.p7")}}</h3></span>
+                        <span class="evaluacion written textBoxAnimate07"><h3>{{__("common.scrumSteps.p6")}}</h3></span>
+                        <span class="planeacion written textBoxAnimate02"><h3>{{__("common.scrumSteps.p1")}}</h3></span>
+                        <span class="diseno written textBoxAnimate03"><h3>{{__("common.scrumSteps.p2")}}</h3></span>
                     </div>
                     <div class="contMask">
                         <div id="animation_container" style=" width:960px; height:960px">

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\ClientContactFormSubmit;
 use Illuminate\Http\Request;
 use App\Mail\ContacFrom;
+use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Mail;
 
 class HomeController extends Controller
@@ -59,5 +60,12 @@ class HomeController extends Controller
             'error' => $error,
             'redirect' => $redirect
         ]);
+    }
+
+    public function changeLang($langCode): \Illuminate\Http\RedirectResponse
+    {
+        App::setLocale($langCode);
+        session()->put("lang_code",$langCode);
+        return redirect()->back();
     }
 }
