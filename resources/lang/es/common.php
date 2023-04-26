@@ -1,6 +1,7 @@
 <?php
 return [
     'contactUs'=>'Contáctanos',
+    'goPortfolio'=>'Ver portafolio',
     'viewMore'=>'Ver Más',
     'scrumSteps'=>[
         'p1'=>'Planeación',

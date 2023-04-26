@@ -41,7 +41,8 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <h1 class="interElement1Z2 small"><b>{{__("main.heading.p2")}}</b> {{__("main.heading.p3")}} </h1>
                     <h1 class="small"><span class="interElement1Z3">{{__("main.heading.p4")}}</span></h1>
                     <p class="interElement1Z2">{{__("main.subheading")}}</p>
-                    <a class="btnGeneral interElement1Z4 activeContactForm">{{__("common.contactUs")}}</a>
+                    <a class="btnGeneral interElement1Z4 activeContactForm" style="margin-right: 20px;">{{__("common.contactUs")}}</a>
+                    <a href="/Portafolio" class="btnGeneral dos interElement1Z4">{{__("common.goPortfolio")}}</a>
                 </div>
                 <div class="column W50">
                     <div class="contBanner" id="animateExampleDos">
@@ -286,39 +287,49 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
     <section class="sectionFullWidth flexBoxCenterCenter noTransparent technology light" rel="#f0f0f0" style="min-height: 100vh">
         <div class="row sectionBoxed W100">
             <div class="column W100" style="vertical-align: middle;">
-                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">Algunos</span><span style="font-size: 1em">casos de éxito</span></h2>
+                <h2 style="margin-bottom: 3vw; font-weight: 900;"><span style="font-size: 1em">¡Ellos nos</span><span style="font-size: 1em">recomiendan!</span></h2>
                 <div class="contLogoClients">
                     <span class="contLineLogo">
                        <a href="https://eventosyferias.lasalle.edu.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Univercidad de Lasalle" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoDataqg.webp')}}" alt="Logo DataQG" width="220" height="220"></a>
+                       <a href="https://eventosyferias.lasalle.edu.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoOrbita.png')}}" alt="Logo Órbita" width="220" height="220"></a>
+                       <a href="https://eventosyferias.lasalle.edu.co/" target="_blank">
+                           <img src="{{asset('img/clientes/logoUniversidadaDeLasalle.png')}}" alt="Logo Univercidad de Lasalle" width="220" height="220"></a>
                        <a href="https://www.rolostudios.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoRoloStudios.png')}}" alt="RoloStudios USA" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoRoloStudios.png')}}" alt="Logo RoloStudios USA" width="220" height="220"></a>
                        <a href="https://multisprachen.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoMultiSpracheng.png')}}" alt="Multisprachen" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoMultiSpracheng.png')}}" alt="Logo Multisprachen" width="220" height="220"></a>
                        <a href="https://ofertshop.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoClubOfertShop.png')}}" alt="Club OfertShop" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoClubOfertShop.png')}}" alt="Logo Club OfertShop" width="220" height="220"></a>
                        <a href="https://fmhub4u.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoFMHUB4U.png')}}" alt="FMHUB4U" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoFMHUB4U.png')}}" alt="Logo FMHUB4U" width="220" height="220"></a>
                        <a href="https://cooinpaz.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoCooinpaz.png')}}" alt="Cooinpaz" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoCooinpaz.png')}}" alt="Logo Cooinpaz" width="220" height="220"></a>
                        <a href="https://creartemarket.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoCrearte.png')}}" alt="Crearte Market" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoCrearte.png')}}" alt="Logo Crearte Market" width="220" height="220"></a>
                        <a href="https://www.prelegalassist.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoPrelegalAssist.png')}}" alt="Univercidad de Lasalle" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoPrelegalAssist.png')}}" alt="Logo Univercidad de Lasalle" width="220" height="220"></a>
                        <a href="https://tienda.lasalle.edu.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoTiendaUniSalle.png')}}" alt="Tienda Unisalle" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoTiendaUniSalle.png')}}" alt="Logo Tienda Unisalle" width="220" height="220"></a>
                        <a href="https://eucarboncolombia.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoEucarbon.png')}}" alt="Eucarbon colombia" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoEucarbon.png')}}" alt="Logo Eucarbon colombia" width="220" height="220"></a>
                        <a href="https://inventivaaudiovisual.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoInventivaAudiovisual.png')}}" alt="Inventiva audiovisual" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoInventivaAudiovisual.png')}}" alt="Logo Inventiva audiovisual" width="220" height="220"></a>
                        <a href="https://distrivelez.com.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="DistriVelez" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoDistriVelez.png')}}" alt="Logo DistriVelez" width="220" height="220"></a>
                        <a href="https://artegelitalia.com.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Artegel Italia" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoArtegelItalia.png')}}" alt="Logo Artegel Italia" width="220" height="220"></a>
                        <a href="https://blips.com.co/" target="_blank">
-                           <img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Blips" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoBLIPS.png')}}" alt="Logo Blips" width="220" height="220"></a>
                        <a href="https://bellnut.com/" target="_blank">
-                           <img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Blips" width="220" height="220"></a>
+                           <img src="{{asset('img/clientes/logoBellNut.png')}}" alt="Logo BellNut" width="220" height="220"></a>
+                       <a href="https://bellnut.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoMRT.png')}}" alt="Logo MRT" width="220" height="220"></a>
+                       <a href="https://bellnut.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoZeroC.png')}}" alt="Logo Zero Contadores" width="220" height="220"></a>
+                       <a href="https://bellnut.com/" target="_blank">
+                           <img src="{{asset('img/clientes/logoBVP.png')}}" alt="Logo BVP" width="220" height="220"></a>
                     </span>
                 </div>
             </div>

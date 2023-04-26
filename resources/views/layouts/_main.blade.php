@@ -12,7 +12,7 @@
     <link href="" rel="canonical">
     <meta name="referrer" content="origin-when-cross-origin"/>
     <meta name="description" content="@yield('description')">
-    <meta name="keywords" content="@yield('keywords')">
+    <meta name="keywords" content="@yield('keywords')">Es
     <base href="{!! URL::to('/').'/' !!}"/>
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
     @yield('headers')
@@ -90,14 +90,14 @@
                         <img src="{{asset(url('img/general/iconWhatsapp.svg'))}}" width="25" height="25">
                         <span class="text"><p>Chatear</p></span>
                     </span>
-                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'es'])}}'">
-                        <img src="#" width="25" height="25" alt="Es">
-                        <span class="text"><p>Español</p></span>
-                    </span>
-                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'en'])}}'">
-                        <img src="#" width="25" height="25" alt="En">
-                        <span class="text"><p>English</p></span>
-                    </span>
+{{--                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'es'])}}'">--}}
+{{--                        <img src="#" width="25" height="25" alt="Es">--}}
+{{--                        <span class="text"><p>Español</p></span>--}}
+{{--                    </span>--}}
+{{--                <span class="itemMenu" onclick="window.location.href='{{route('changeLang',['lang'=>'en'])}}'">--}}
+{{--                        <img src="#" width="25" height="25" alt="En">--}}
+{{--                        <span class="text"><p>English</p></span>--}}
+{{--                    </span>--}}
             </div>
             <div class="fatherList">
                 {{--<img class="BgMenu" src="{{asset(url('img/general/gbMenu02.svg'))}}" alt="">--}}
