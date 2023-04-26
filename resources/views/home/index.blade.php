@@ -41,7 +41,7 @@ desarrollo de software, desarrollo de app, desarrollo de apps, crear software, s
                     <h1 class="interElement1Z2 small"><b>{{__("main.heading.p2")}}</b> {{__("main.heading.p3")}} </h1>
                     <h1 class="small"><span class="interElement1Z3">{{__("main.heading.p4")}}</span></h1>
                     <p class="interElement1Z2">{{__("main.subheading")}}</p>
-                    <a class="btnGeneral interElement1Z4 activeContactForm" style="margin-right: 20px;">{{__("common.contactUs")}}</a>
+                    <a class="btnGeneral interElement1Z4 activeContactForm" style="margin-right: 20px; margin-bottom: 20px;">{{__("common.contactUs")}}</a>
                     <a href="/Portafolio" class="btnGeneral dos interElement1Z4">{{__("common.goPortfolio")}}</a>
                 </div>
                 <div class="column W50">
