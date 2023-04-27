@@ -12,7 +12,7 @@
     <link href="" rel="canonical">
     <meta name="referrer" content="origin-when-cross-origin"/>
     <meta name="description" content="@yield('description')">
-    <meta name="keywords" content="@yield('keywords')">Es
+    <meta name="keywords" content="@yield('keywords')">
     <base href="{!! URL::to('/').'/' !!}"/>
     <link href="{{ asset('css/app.css') }}" rel="stylesheet" type="text/css"/>
     @yield('headers')
